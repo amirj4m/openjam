@@ -19,7 +19,14 @@ Public, read-only HTTP API for the Openjam multilingual vocabulary database.
 | GET | `/v1/categories` | All categories + word counts |
 | GET | `/v1/categories/:slug/words?lang=fa&limit=100` | Words in a category |
 
-CORS: `*`. Cache: `public, max-age=300, s-maxage=300`. No auth.
+CORS: `*`. No auth. Successful GET responses are edge-cached
+(`public, max-age=300, s-maxage=86400, stale-while-revalidate=604800`);
+`/v1/random` and errors are `no-store`. The dataset is static between
+releases, and D1 bills by rows read, so list/search queries are written to
+use covering indexes and precomputed counts (`dataset_meta.word_count`,
+`level_count:*`, `categories.word_count`) instead of table scans.
+Note: `mode=contains` search is a substring match and necessarily scans;
+prefer `mode=prefix` (index range scan) where possible.
 
 ## Deploying (first-time setup)
 

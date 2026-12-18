@@ -44,12 +44,64 @@ app.use("/v1/*", async (c, next) => {
   await next();
 });
 
-// Cache responses at the edge for 5 minutes; long enough to be useful,
-// short enough that a dataset re-deploy is reflected quickly.
+// The dataset is static between releases, so successful GET responses are
+// cached at the edge for a day (stale-while-revalidate for a week). This is
+// what keeps repeated list/search queries from re-scanning D1: D1 bills by
+// rows read, and an uncached list/search query used to visit ~20-35k rows.
+// /v1/random is never cached, and neither are error responses.
 app.use("/v1/*", async (c, next) => {
+  const cacheable =
+    c.req.method === "GET" && c.req.path !== "/v1/random";
+  const cache =
+    cacheable && typeof caches !== "undefined" ? caches.default : null;
+  const cacheKey = cache ? new Request(c.req.url) : null;
+
+  if (cache && cacheKey) {
+    const hit = await cache.match(cacheKey);
+    if (hit) return hit;
+  }
+
   await next();
-  c.header("Cache-Control", "public, max-age=300, s-maxage=300");
+
+  if (c.res.status === 200 && cacheable) {
+    c.header(
+      "Cache-Control",
+      "public, max-age=300, s-maxage=86400, stale-while-revalidate=604800",
+    );
+    if (cache && cacheKey) {
+      try {
+        c.executionCtx.waitUntil(cache.put(cacheKey, c.res.clone()));
+      } catch {
+        // No execution context (local tests): skip storing, still serve.
+      }
+    }
+  } else {
+    c.header("Cache-Control", "no-store");
+  }
 });
+
+// Inclusive/exclusive bounds for an index range scan equivalent to
+// `col LIKE 'q%'`, without LIKE's full scan (SQLite only uses an index for
+// LIKE under COLLATE NOCASE / case_sensitive_like, neither of which applies
+// here). English values are stored lowercase and callers lowercase `q`, so
+// the case-sensitive range matches the old case-insensitive LIKE results.
+function prefixBounds(q: string): [string, string] {
+  return [q, q + "\u{10FFFF}"];
+}
+
+// Precomputed aggregate counts live in dataset_meta (word_count,
+// level_count:<level>) so list totals don't COUNT(*) over the whole table.
+// Returns null when the key is absent (older database), letting callers
+// fall back to a COUNT query.
+async function metaCount(db: D1Database, key: string): Promise<number | null> {
+  const row = await db
+    .prepare("SELECT value FROM dataset_meta WHERE key = ?")
+    .bind(key)
+    .first<{ value: string }>();
+  if (!row) return null;
+  const n = parseInt(row.value, 10);
+  return Number.isFinite(n) ? n : null;
+}
 
 // --- Root: human-readable index of the API ---
 app.get("/", (c) =>
@@ -118,15 +170,37 @@ app.get("/v1/words", async (c) => {
 
   const whereSql = wheres.length ? "WHERE " + wheres.join(" AND ") : "";
 
-  const countRow = await c.env.DB
-    .prepare(`SELECT COUNT(DISTINCT w.id) AS total ${from} ${whereSql}`)
-    .bind(...params)
-    .first<{ total: number }>();
-  const total = countRow?.total ?? 0;
+  // Total from precomputed counts when possible: COUNT(*) here used to scan
+  // the whole words table (or a whole level/category) on every request.
+  // The join cannot duplicate a word (word_categories PK is
+  // (word_id, category_id) and we filter on one category), so no DISTINCT.
+  let total: number | null = null;
+  if (!level && !category) {
+    total = await metaCount(c.env.DB, "word_count");
+  } else if (level && !category) {
+    total = await metaCount(c.env.DB, `level_count:${level}`);
+  } else if (category && !level) {
+    try {
+      const row = await c.env.DB
+        .prepare("SELECT word_count FROM categories WHERE slug = ?")
+        .bind(category)
+        .first<{ word_count: number | null }>();
+      total = row?.word_count ?? null;
+    } catch {
+      total = null; // word_count column not migrated yet
+    }
+  }
+  if (total === null) {
+    const countRow = await c.env.DB
+      .prepare(`SELECT COUNT(*) AS total ${from} ${whereSql}`)
+      .bind(...params)
+      .first<{ total: number }>();
+    total = countRow?.total ?? 0;
+  }
 
   const { results: wordRows } = await c.env.DB
     .prepare(
-      `SELECT DISTINCT w.id, w.english, w.frequency_rank, w.level
+      `SELECT w.id, w.english, w.frequency_rank, w.level
        ${from} ${whereSql}
        ORDER BY w.frequency_rank IS NULL, w.frequency_rank ASC
        LIMIT ? OFFSET ?`,
@@ -420,10 +494,56 @@ app.get("/v1/random", async (c) => {
   }
   const whereSql = wheres.length ? "WHERE " + wheres.join(" AND ") : "";
 
-  const row = await c.env.DB
-    .prepare(`SELECT w.english ${from} ${whereSql} ORDER BY RANDOM() LIMIT 1`)
-    .bind(...params)
-    .first<{ english: string }>();
+  // ORDER BY RANDOM() scans and sorts the whole table (~20k rows read per
+  // request). Instead sample by rowid: rowids are dense (1..word_count),
+  // so a random rowid probe reads ~1 row. With filters, probe batches of
+  // random rowids (kept under D1's ~100 bound-parameter limit) and keep a
+  // match; only if sampling keeps missing (very rare filter, or no match
+  // at all) fall back to the original ORDER BY RANDOM() query, which also
+  // preserves the 404 behaviour for filters that match nothing.
+  const maxRow = await c.env.DB
+    .prepare("SELECT MAX(rowid) AS m FROM words")
+    .first<{ m: number | null }>();
+  const maxRowid = maxRow?.m ?? 0;
+  if (!maxRowid) return c.json({ error: "no matching word" }, 404);
+  const randomRowid = () => 1 + Math.floor(Math.random() * maxRowid);
+
+  let row: { english: string } | null = null;
+  if (!level && !category) {
+    row = await c.env.DB
+      .prepare(
+        "SELECT english FROM words WHERE rowid >= ? ORDER BY rowid LIMIT 1",
+      )
+      .bind(randomRowid())
+      .first<{ english: string }>();
+    if (!row) {
+      row = await c.env.DB
+        .prepare("SELECT english FROM words ORDER BY rowid LIMIT 1")
+        .first<{ english: string }>();
+    }
+  } else {
+    for (let attempt = 0; attempt < 4 && !row; attempt++) {
+      const ids = Array.from({ length: 90 }, randomRowid);
+      const placeholders = ids.map(() => "?").join(",");
+      const { results } = await c.env.DB
+        .prepare(
+          `SELECT w.english ${from}
+           WHERE w.rowid IN (${placeholders})${wheres.length ? " AND " + wheres.join(" AND ") : ""}
+           LIMIT 16`,
+        )
+        .bind(...ids, ...params)
+        .all<{ english: string }>();
+      if (results.length) {
+        row = results[Math.floor(Math.random() * results.length)];
+      }
+    }
+    if (!row) {
+      row = await c.env.DB
+        .prepare(`SELECT w.english ${from} ${whereSql} ORDER BY RANDOM() LIMIT 1`)
+        .bind(...params)
+        .first<{ english: string }>();
+    }
+  }
 
   if (!row) return c.json({ error: "no matching word" }, 404);
 
@@ -565,15 +685,35 @@ const CATEGORY_GROUPS: {
 // --- /v1/categories/groups (hierarchical: 12 groups -> 35 leaves) ---
 // Built for vocab-learning UX: home screen shows the 12 groups; tap a group
 // to reveal its 2-5 leaf categories with their word counts.
-app.get("/v1/categories/groups", async (c) => {
-  const { results: counts } = await c.env.DB
+// Category word counts are precomputed into categories.word_count at build
+// time; the GROUP BY over word_categories scanned ~41k rows per request.
+// Falls back to the aggregate query on databases without the column/values.
+async function categoryCounts(
+  db: D1Database,
+): Promise<{ slug: string; name_en: string; word_count: number }[]> {
+  try {
+    const { results } = await db
+      .prepare(
+        "SELECT slug, name_en, word_count FROM categories WHERE word_count IS NOT NULL",
+      )
+      .all<{ slug: string; name_en: string; word_count: number }>();
+    if (results.length) return results;
+  } catch {
+    // word_count column not migrated yet: fall through to the aggregate.
+  }
+  const { results } = await db
     .prepare(
-      `SELECT c.slug, COUNT(wc.word_id) AS word_count
+      `SELECT c.slug, c.name_en, COUNT(wc.word_id) AS word_count
        FROM categories c
        LEFT JOIN word_categories wc ON wc.category_id = c.id
        GROUP BY c.id`,
     )
-    .all<{ slug: string; word_count: number }>();
+    .all<{ slug: string; name_en: string; word_count: number }>();
+  return results;
+}
+
+app.get("/v1/categories/groups", async (c) => {
+  const counts = await categoryCounts(c.env.DB);
   const countBySlug = new Map(counts.map((r) => [r.slug, r.word_count]));
 
   const groups = CATEGORY_GROUPS.map((g) => {
@@ -598,16 +738,9 @@ app.get("/v1/categories/groups", async (c) => {
 
 // --- /v1/categories ---
 app.get("/v1/categories", async (c) => {
-  const { results } = await c.env.DB
-    .prepare(
-      `SELECT c.slug, c.name_en, COUNT(wc.word_id) AS word_count
-       FROM categories c
-       LEFT JOIN word_categories wc ON wc.category_id = c.id
-       GROUP BY c.id
-       ORDER BY word_count DESC`,
-    )
-    .all();
-  return c.json({ data: results });
+  const counts = await categoryCounts(c.env.DB);
+  const data = [...counts].sort((a, b) => b.word_count - a.word_count);
+  return c.json({ data });
 });
 
 // --- /v1/categories/:slug/words ---
@@ -688,25 +821,44 @@ app.get("/v1/search", async (c) => {
     return c.json({ error: "mode must be prefix, contains, or exact" }, 400);
   }
 
-  const pattern =
-    mode === "exact" ? q : mode === "contains" ? `%${q}%` : `${q}%`;
-  const op = mode === "exact" ? "=" : "LIKE";
-
+  // Prefix mode uses an index range scan (see prefixBounds). Contains mode
+  // is a substring LIKE and necessarily scans the table (~20k words /
+  // ~35k translations); it is kept for compatibility, capped by `limit`,
+  // and repeated queries are absorbed by the edge cache. Prefer prefix.
   if (from === "en") {
+    const ql = q.toLowerCase();
+    const [lo, hi] = prefixBounds(ql);
+    const where =
+      mode === "exact"
+        ? "english = ?"
+        : mode === "prefix"
+          ? "english >= ? AND english < ?"
+          : "english LIKE ?";
+    const binds =
+      mode === "exact" ? [ql] : mode === "prefix" ? [lo, hi] : [`%${ql}%`];
     const { results } = await c.env.DB
       .prepare(
         `SELECT english, frequency_rank, level
          FROM words
-         WHERE english ${op} ?
+         WHERE ${where}
          ORDER BY frequency_rank IS NULL, frequency_rank ASC
          LIMIT ?`,
       )
-      .bind(pattern.toLowerCase(), limit)
+      .bind(...binds, limit)
       .all();
     return c.json({ query: q, from, mode, count: results.length, results });
   }
 
   // Reverse search: query against sense_translations.meaning for given language.
+  const [lo, hi] = prefixBounds(q);
+  const where =
+    mode === "exact"
+      ? "t.meaning = ?"
+      : mode === "prefix"
+        ? "t.meaning >= ? AND t.meaning < ?"
+        : "t.meaning LIKE ?";
+  const binds =
+    mode === "exact" ? [q] : mode === "prefix" ? [lo, hi] : [`%${q}%`];
   const { results } = await c.env.DB
     .prepare(
       `SELECT DISTINCT w.english, w.frequency_rank, w.level,
@@ -715,11 +867,11 @@ app.get("/v1/search", async (c) => {
        FROM sense_translations t
        JOIN word_senses s ON s.id = t.sense_id
        JOIN words w ON w.id = s.word_id
-       WHERE t.language_code = ? AND t.meaning ${op} ?
+       WHERE t.language_code = ? AND ${where}
        ORDER BY w.frequency_rank IS NULL, w.frequency_rank ASC
        LIMIT ?`,
     )
-    .bind(from, pattern, limit)
+    .bind(from, ...binds, limit)
     .all();
   return c.json({ query: q, from, mode, count: results.length, results });
 });
@@ -733,27 +885,29 @@ app.get("/v1/autocomplete", async (c) => {
   const limit = Math.min(parseInt(c.req.query("limit") ?? "10", 10), 50);
 
   if (lang === "en") {
+    const [lo, hi] = prefixBounds(q.toLowerCase());
     const { results } = await c.env.DB
       .prepare(
         `SELECT english
          FROM words
-         WHERE english LIKE ?
+         WHERE english >= ? AND english < ?
          ORDER BY frequency_rank IS NULL, frequency_rank ASC
          LIMIT ?`,
       )
-      .bind(`${q.toLowerCase()}%`, limit)
+      .bind(lo, hi, limit)
       .all<{ english: string }>();
     return c.json({ suggestions: results.map((r) => r.english) });
   }
 
+  const [lo, hi] = prefixBounds(q);
   const { results } = await c.env.DB
     .prepare(
       `SELECT DISTINCT t.meaning
        FROM sense_translations t
-       WHERE t.language_code = ? AND t.meaning LIKE ?
+       WHERE t.language_code = ? AND t.meaning >= ? AND t.meaning < ?
        LIMIT ?`,
     )
-    .bind(lang, `${q}%`, limit)
+    .bind(lang, lo, hi, limit)
     .all<{ meaning: string }>();
   return c.json({ suggestions: results.map((r) => r.meaning) });
 });

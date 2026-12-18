@@ -18,6 +18,16 @@ CREATE TABLE IF NOT EXISTS words (
 CREATE INDEX IF NOT EXISTS idx_words_frequency_rank ON words (frequency_rank);
 CREATE INDEX IF NOT EXISTS idx_words_level          ON words (level);
 CREATE INDEX IF NOT EXISTS idx_words_source_list    ON words (source_list);
+-- Covering indexes for the API's list ordering
+-- (ORDER BY frequency_rank IS NULL, frequency_rank). Without them D1 scans
+-- and sorts the whole words table per request, which is billed as ~20k
+-- rows read; with them a LIMIT 50 page reads ~50 rows.
+CREATE INDEX IF NOT EXISTS idx_words_freq_english
+    ON words (frequency_rank, english, level, id);
+CREATE INDEX IF NOT EXISTS idx_words_freq_order
+    ON words ((frequency_rank IS NULL), frequency_rank, english, level, id);
+CREATE INDEX IF NOT EXISTS idx_words_level_freq_order
+    ON words (level, (frequency_rank IS NULL), frequency_rank, english, id);
 
 CREATE TABLE IF NOT EXISTS word_senses (
     id              TEXT PRIMARY KEY,
@@ -50,6 +60,9 @@ CREATE TABLE IF NOT EXISTS sense_translations (
 
 CREATE INDEX IF NOT EXISTS idx_sense_translations_sense_id      ON sense_translations (sense_id);
 CREATE INDEX IF NOT EXISTS idx_sense_translations_language_code ON sense_translations (language_code);
+-- Reverse prefix search / autocomplete by meaning within a language.
+CREATE INDEX IF NOT EXISTS idx_sense_translations_lang_meaning
+    ON sense_translations (language_code, meaning, sense_id);
 
 CREATE TABLE IF NOT EXISTS word_phonetics (
     word_id     TEXT NOT NULL REFERENCES words(id) ON DELETE CASCADE,
@@ -76,6 +89,9 @@ CREATE TABLE IF NOT EXISTS categories (
     slug        TEXT NOT NULL UNIQUE,
     name_en     TEXT NOT NULL,
     parent_id   TEXT REFERENCES categories(id) ON DELETE SET NULL,
+    -- Precomputed at build time (build-data.py) so /v1/categories does not
+    -- GROUP BY over all of word_categories on every request.
+    word_count  INTEGER,
     created_at  TEXT NOT NULL DEFAULT (datetime('now'))
 );
 

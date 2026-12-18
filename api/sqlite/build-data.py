@@ -27,12 +27,12 @@ def lit(s) -> str:
     return "'" + str(s).replace("'", "''") + "'"
 
 
-def batched_insert(rows: list[str], header: str) -> list[str]:
+def batched_insert(rows: list[str], header: str, suffix: str = "") -> list[str]:
     """Return a list of complete INSERT statements, each with up to BATCH rows."""
     statements = []
     for i in range(0, len(rows), BATCH):
         chunk = rows[i : i + BATCH]
-        statements.append(header + "\n" + ",\n".join(chunk) + ";\n")
+        statements.append(header + "\n" + ",\n".join(chunk) + suffix + ";\n")
     return statements
 
 
@@ -89,13 +89,22 @@ def main() -> None:
 
     statements: list[str] = []
 
-    # categories
+    # categories (word_count precomputed so the API never has to
+    # GROUP BY over word_categories at request time)
+    cat_counts: dict[str, int] = {}
+    for wc in word_categories:
+        cat_counts[wc["category_id"]] = cat_counts.get(wc["category_id"], 0) + 1
     cat_rows = [
-        f"  ('{c['id']}', {lit(c['slug'])}, {lit(c['name_en'])})" for c in categories
+        f"  ('{c['id']}', {lit(c['slug'])}, {lit(c['name_en'])}, "
+        f"{cat_counts.get(c['id'], 0)})"
+        for c in categories
     ]
     statements += batched_insert(
         cat_rows,
-        "INSERT OR IGNORE INTO categories (id, slug, name_en) VALUES",
+        "INSERT INTO categories (id, slug, name_en, word_count) VALUES",
+        # Refresh the precomputed count on re-import without REPLACE
+        # (which would cascade-delete word_categories rows).
+        suffix="\nON CONFLICT(id) DO UPDATE SET word_count = excluded.word_count",
     )
 
     # words
@@ -207,7 +216,12 @@ def main() -> None:
             "(book_slug, english, word_id, group_name, sort_order) VALUES",
         )
 
-    # dataset_meta
+    # dataset_meta (word_count / level_count:* are precomputed aggregates
+    # the API reads instead of COUNT(*) over the words table per request)
+    level_counts: dict[str, int] = {}
+    for w in words:
+        if w.get("level"):
+            level_counts[w["level"]] = level_counts.get(w["level"], 0) + 1
     meta = [
         ("schema_version", "1.0.0"),
         ("dataset_version", "0.8.1"),
@@ -217,6 +231,10 @@ def main() -> None:
             "source_attribution",
             "WordNet 3.1 (Princeton), wordfreq, AI translations (Claude)",
         ),
+        ("word_count", str(len(words))),
+    ] + [
+        (f"level_count:{level}", str(count))
+        for level, count in sorted(level_counts.items())
     ]
     meta_rows = [f"  ({lit(k)}, {lit(v)})" for k, v in meta]
     statements += batched_insert(
