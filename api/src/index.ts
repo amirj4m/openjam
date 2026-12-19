@@ -214,6 +214,9 @@ app.get("/v1/words", async (c) => {
     }>();
 
   // Optional: translations + categories per word when lang is given.
+  // CROSS JOIN pins the join order (senses by word_id, then translations
+  // by sense_id): left to itself the planner scans all ~35k translations
+  // for the language and probes senses, ~70k rows read per request.
   let translationMap: Record<string, unknown[]> = {};
   if (lang && wordRows.length) {
     const ids = wordRows.map((w) => w.id);
@@ -222,8 +225,8 @@ app.get("/v1/words", async (c) => {
       .prepare(
         `SELECT t.sense_id, t.meaning, t.example,
                 s.word_id, s.part_of_speech, s.sense_order, s.definition_en
-         FROM sense_translations t
-         JOIN word_senses s ON s.id = t.sense_id
+         FROM word_senses s
+         CROSS JOIN sense_translations t ON t.sense_id = s.id
          WHERE s.word_id IN (${placeholders}) AND t.language_code = ?
          ORDER BY s.part_of_speech, s.sense_order`,
       )
@@ -775,8 +778,8 @@ app.get("/v1/categories/:slug/words", async (c) => {
     const { results: tRows } = await c.env.DB
       .prepare(
         `SELECT t.meaning, t.example, s.word_id, s.part_of_speech, s.sense_order
-         FROM sense_translations t
-         JOIN word_senses s ON s.id = t.sense_id
+         FROM word_senses s
+         CROSS JOIN sense_translations t ON t.sense_id = s.id
          WHERE s.word_id IN (${ph}) AND t.language_code = ?
          ORDER BY s.part_of_speech, s.sense_order`,
       )
@@ -1136,8 +1139,8 @@ app.get("/v1/books/:slug/words", async (c) => {
       const { results: trs } = await c.env.DB
         .prepare(
           `SELECT s.word_id, s.part_of_speech, s.sense_order, t.meaning, t.example
-           FROM sense_translations t
-           JOIN word_senses s ON s.id = t.sense_id
+           FROM word_senses s
+           CROSS JOIN sense_translations t ON t.sense_id = s.id
            WHERE s.word_id IN (${ph}) AND t.language_code = ?
            ORDER BY s.word_id, s.part_of_speech, s.sense_order`,
         )
