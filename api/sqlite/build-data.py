@@ -148,16 +148,21 @@ def main() -> None:
     # word_categories
     # frequency_rank is denormalized from words so category lists can be
     # served in frequency order from idx_wc_cat_freq without reading and
-    # sorting the whole category on every page.
+    # sorting the whole category on every page. level + english are
+    # denormalized for the same reason for level+category lists
+    # (idx_wc_cat_level_freq; english reproduces the old tie order).
     rank_by_word = {w["id"]: w.get("frequency_rank") for w in words}
+    level_by_word = {w["id"]: w.get("level") for w in words}
+    english_by_word = {w["id"]: w["english"] for w in words}
     wc_rows = [
         f"  ('{wc['word_id']}', '{wc['category_id']}', "
-        f"{rank_by_word.get(wc['word_id']) if rank_by_word.get(wc['word_id']) is not None else 'NULL'})"
+        f"{rank_by_word.get(wc['word_id']) if rank_by_word.get(wc['word_id']) is not None else 'NULL'}, "
+        f"{lit(level_by_word.get(wc['word_id']))}, {lit(english_by_word.get(wc['word_id']))})"
         for wc in word_categories
     ]
     statements += batched_insert(
         wc_rows,
-        "INSERT OR IGNORE INTO word_categories (word_id, category_id, frequency_rank) VALUES",
+        "INSERT OR IGNORE INTO word_categories (word_id, category_id, frequency_rank, level, english) VALUES",
     )
 
     # word_phonetics (audio URLs + optional IPA)
@@ -228,6 +233,19 @@ def main() -> None:
     for w in words:
         if w.get("level"):
             level_counts[w["level"]] = level_counts.get(w["level"], 0) + 1
+    # level_category_count:<level>:<slug> for every level x category
+    # combination (zero-filled, so the API can tell "known zero" apart
+    # from "not built") -- /v1/words?level&category reads these instead
+    # of COUNTing the join per request.
+    slug_by_cat_id = {c["id"]: c["slug"] for c in categories}
+    lc_counts: dict[tuple[str, str], int] = {
+        (level, c["slug"]): 0 for level in level_counts for c in categories
+    }
+    for wc in word_categories:
+        level = level_by_word.get(wc["word_id"])
+        if level:
+            key = (level, slug_by_cat_id[wc["category_id"]])
+            lc_counts[key] = lc_counts.get(key, 0) + 1
     meta = [
         ("schema_version", "1.0.0"),
         ("dataset_version", "0.8.1"),
@@ -241,12 +259,22 @@ def main() -> None:
     ] + [
         (f"level_count:{level}", str(count))
         for level, count in sorted(level_counts.items())
+    ] + [
+        (f"level_category_count:{level}:{slug}", str(count))
+        for (level, slug), count in sorted(lc_counts.items())
     ]
     meta_rows = [f"  ({lit(k)}, {lit(v)})" for k, v in meta]
     statements += batched_insert(
         meta_rows,
         "INSERT OR REPLACE INTO dataset_meta (key, value) VALUES",
     )
+
+    # FTS5 trigram indexes for /v1/search mode=contains (the tables are
+    # created by schema.sql; 'rebuild' fills them from the base tables).
+    statements += [
+        "INSERT INTO words_fts(words_fts) VALUES('rebuild');\n",
+        "INSERT INTO sense_translations_fts(sense_translations_fts) VALUES('rebuild');\n",
+    ]
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     with OUT.open("w", encoding="utf-8", newline="\n") as f:

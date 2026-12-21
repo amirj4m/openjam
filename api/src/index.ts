@@ -89,6 +89,29 @@ function prefixBounds(q: string): [string, string] {
   return [q, q + "\u{10FFFF}"];
 }
 
+// Contains (substring) search: an FTS5 trigram index narrows the scan to
+// candidate rows and the original LIKE is kept as an exact filter over
+// those candidates, so results are identical to the old full scan while
+// reading ~candidate rows instead of ~20k words / ~35k translations.
+// Queries the trigram index cannot represent faithfully keep the scan:
+// under 3 characters (no trigram to look up), LIKE wildcards in the query
+// (% and _ act as wildcards in the LIKE pattern, not literals), and
+// combining marks (the trigram tokenizer folds them away, which could
+// shrink a query under 3 effective characters and silently drop matches).
+const COMBINING_MARK =
+  /[\u0300-\u036F\u064B-\u065F\u0670\u06D6-\u06ED\u20D0-\u20FF\uFE20-\uFE2F]/;
+function containsFtsOk(q: string): boolean {
+  return (
+    [...q].length >= 3 &&
+    !q.includes("%") &&
+    !q.includes("_") &&
+    !COMBINING_MARK.test(q)
+  );
+}
+function ftsPhrase(q: string): string {
+  return `"${q.replace(/"/g, '""')}"`;
+}
+
 // Precomputed aggregate counts live in dataset_meta (word_count,
 // level_count:<level>) so list totals don't COUNT(*) over the whole table.
 // Returns null when the key is absent (older database), letting callers
@@ -189,6 +212,13 @@ app.get("/v1/words", async (c) => {
     } catch {
       total = null; // word_count column not migrated yet
     }
+  } else if (level && category) {
+    // Precomputed into dataset_meta by build-data.py / migration. Null
+    // (database not migrated yet) falls through to the COUNT below.
+    total = await metaCount(
+      c.env.DB,
+      `level_category_count:${level}:${category}`,
+    );
   }
   if (total === null) {
     // level+category: count category-first. The generic join lets the
@@ -213,12 +243,16 @@ app.get("/v1/words", async (c) => {
     total = countRow?.total ?? 0;
   }
 
-  // Category-only list: walk word_categories in frequency order via the
-  // denormalized idx_wc_cat_freq index, so a page reads ~offset+limit
-  // index rows. The generic join reads the WHOLE category (every
-  // word_categories row + a words probe each, ~11k rows for `quality`)
-  // on every page, then sorts -- paging a category at limit=50 was the
-  // remaining D1 rows_read blowup (~4.3M rows to page all 35 categories).
+  // Category lists walk word_categories in frequency order via the
+  // denormalized indexes, so a page reads ~offset+limit index rows. The
+  // generic join reads the WHOLE category (every word_categories row + a
+  // words probe each, ~11k rows for `quality`) on every page, then sorts
+  // -- paging a category at limit=50 was the remaining D1 rows_read
+  // blowup (~4.3M rows to page all 35 categories). The level+category
+  // variant filters on the denormalized wc.level and orders by
+  // (frequency_rank, wc.english, wc.word_id): the english key reproduces
+  // the old plan's tie order (idx_words_level_freq_order), so responses
+  // are unchanged.
   const { results: wordRows } =
     category && !level
       ? await c.env.DB
@@ -238,20 +272,40 @@ app.get("/v1/words", async (c) => {
             frequency_rank: number | null;
             level: string | null;
           }>()
-      : await c.env.DB
-          .prepare(
-            `SELECT w.id, w.english, w.frequency_rank, w.level
+      : category && level
+        ? await c.env.DB
+            .prepare(
+              `SELECT w.id, w.english, w.frequency_rank, w.level
+               FROM word_categories wc
+               JOIN words w ON w.id = wc.word_id
+               WHERE wc.category_id =
+                 (SELECT id FROM categories WHERE slug = ?)
+                 AND wc.level = ?
+               ORDER BY wc.frequency_rank IS NULL, wc.frequency_rank ASC,
+                        wc.english ASC, wc.word_id ASC
+               LIMIT ? OFFSET ?`,
+            )
+            .bind(category, level, limit, offset)
+            .all<{
+              id: string;
+              english: string;
+              frequency_rank: number | null;
+              level: string | null;
+            }>()
+        : await c.env.DB
+            .prepare(
+              `SELECT w.id, w.english, w.frequency_rank, w.level
              ${from} ${whereSql}
              ORDER BY w.frequency_rank IS NULL, w.frequency_rank ASC
              LIMIT ? OFFSET ?`,
-          )
-          .bind(...params, limit, offset)
-    .all<{
-      id: string;
-      english: string;
-      frequency_rank: number | null;
-      level: string | null;
-    }>();
+            )
+            .bind(...params, limit, offset)
+            .all<{
+              id: string;
+              english: string;
+              frequency_rank: number | null;
+              level: string | null;
+            }>();
 
   // Optional: translations + categories per word when lang is given.
   // CROSS JOIN pins the join order (senses by word_id, then translations
@@ -866,21 +920,31 @@ app.get("/v1/search", async (c) => {
     return c.json({ error: "mode must be prefix, contains, or exact" }, 400);
   }
 
-  // Prefix mode uses an index range scan (see prefixBounds). Contains mode
-  // is a substring LIKE and necessarily scans the table (~20k words /
-  // ~35k translations); it is kept for compatibility, capped by `limit`,
-  // and repeated queries are absorbed by the edge cache. Prefer prefix.
+  // Prefix mode uses an index range scan (see prefixBounds). Contains
+  // mode narrows to FTS5 trigram candidates and keeps the substring LIKE
+  // as an exact filter (see containsFtsOk); queries that cannot use the
+  // index keep the LIKE scan (~20k words / ~35k translations), capped by
+  // `limit`, with repeats absorbed by the edge cache. Prefer prefix.
   if (from === "en") {
     const ql = q.toLowerCase();
     const [lo, hi] = prefixBounds(ql);
+    const fts = mode === "contains" && containsFtsOk(ql);
     const where =
       mode === "exact"
         ? "english = ?"
         : mode === "prefix"
           ? "english >= ? AND english < ?"
-          : "english LIKE ?";
+          : fts
+            ? "rowid IN (SELECT rowid FROM words_fts WHERE words_fts MATCH ?) AND english LIKE ?"
+            : "english LIKE ?";
     const binds =
-      mode === "exact" ? [ql] : mode === "prefix" ? [lo, hi] : [`%${ql}%`];
+      mode === "exact"
+        ? [ql]
+        : mode === "prefix"
+          ? [lo, hi]
+          : fts
+            ? [ftsPhrase(ql), `%${ql}%`]
+            : [`%${ql}%`];
     const { results } = await c.env.DB
       .prepare(
         `SELECT english, frequency_rank, level
@@ -896,6 +960,34 @@ app.get("/v1/search", async (c) => {
 
   // Reverse search: query against sense_translations.meaning for given language.
   const [lo, hi] = prefixBounds(q);
+  if (mode === "contains" && containsFtsOk(q)) {
+    // FTS-driven variant: the trigram index supplies candidate
+    // translations and CROSS JOIN pins that drive order, so D1 probes
+    // sense_translations by rowid instead of scanning the whole
+    // language (a plain IN-subquery filter does not do this -- the
+    // planner still scans). The LIKE stays as the exact filter, and
+    // the extra ORDER BY keys (meaning, sense_id) reproduce the old
+    // scan's tie order, so results are identical.
+    const { results } = await c.env.DB
+      .prepare(
+        `SELECT DISTINCT w.english, w.frequency_rank, w.level,
+                t.meaning AS matched_meaning,
+                s.part_of_speech, s.definition_en
+         FROM sense_translations_fts
+         CROSS JOIN sense_translations t
+           ON t.rowid = sense_translations_fts.rowid
+         JOIN word_senses s ON s.id = t.sense_id
+         JOIN words w ON w.id = s.word_id
+         WHERE sense_translations_fts MATCH ?
+           AND t.language_code = ? AND t.meaning LIKE ?
+         ORDER BY w.frequency_rank IS NULL, w.frequency_rank ASC,
+                  t.meaning ASC, t.sense_id ASC
+         LIMIT ?`,
+      )
+      .bind(ftsPhrase(q), from, `%${q}%`, limit)
+      .all();
+    return c.json({ query: q, from, mode, count: results.length, results });
+  }
   const where =
     mode === "exact"
       ? "t.meaning = ?"

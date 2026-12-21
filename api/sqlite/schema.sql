@@ -101,6 +101,11 @@ CREATE TABLE IF NOT EXISTS word_categories (
     word_id     TEXT NOT NULL REFERENCES words(id) ON DELETE CASCADE,
     category_id TEXT NOT NULL REFERENCES categories(id) ON DELETE CASCADE,
     frequency_rank INTEGER,
+    -- level + english are denormalized from words (build-data.py) so
+    -- level+category lists can be served from idx_wc_cat_level_freq in
+    -- the old plan's exact order (frequency_rank, then english ties).
+    level       TEXT,
+    english     TEXT,
     created_at  TEXT NOT NULL DEFAULT (datetime('now')),
     PRIMARY KEY (word_id, category_id)
 );
@@ -113,6 +118,21 @@ CREATE INDEX IF NOT EXISTS idx_word_categories_category_id ON word_categories (c
 -- time (build-data.py); the dataset is static between releases.
 CREATE INDEX IF NOT EXISTS idx_wc_cat_freq
     ON word_categories (category_id, (frequency_rank IS NULL), frequency_rank, word_id);
+-- Level+category lists: same idea, filtered by the denormalized level.
+-- english is in the key because the previous (words-driven) plan broke
+-- frequency_rank ties by english; without it tied pairs would swap.
+CREATE INDEX IF NOT EXISTS idx_wc_cat_level_freq
+    ON word_categories (category_id, level, (frequency_rank IS NULL), frequency_rank, english, word_id);
+
+-- FTS5 trigram indexes for /v1/search mode=contains. External-content
+-- tables; the API narrows to FTS candidates and keeps the original LIKE
+-- as an exact filter, so results match the old scan. Populated by
+-- build-data.py ('rebuild'); see migrate-wc-level-and-search-fts.sql
+-- for existing databases.
+CREATE VIRTUAL TABLE IF NOT EXISTS words_fts USING fts5(
+    english, content='words', content_rowid='rowid', tokenize='trigram');
+CREATE VIRTUAL TABLE IF NOT EXISTS sense_translations_fts USING fts5(
+    meaning, content='sense_translations', content_rowid='rowid', tokenize='trigram');
 
 -- --- Books layer (optional, droppable without affecting core) ---
 CREATE TABLE IF NOT EXISTS book_lists (
