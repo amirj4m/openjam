@@ -146,12 +146,18 @@ def main() -> None:
     )
 
     # word_categories
+    # frequency_rank is denormalized from words so category lists can be
+    # served in frequency order from idx_wc_cat_freq without reading and
+    # sorting the whole category on every page.
+    rank_by_word = {w["id"]: w.get("frequency_rank") for w in words}
     wc_rows = [
-        f"  ('{wc['word_id']}', '{wc['category_id']}')" for wc in word_categories
+        f"  ('{wc['word_id']}', '{wc['category_id']}', "
+        f"{rank_by_word.get(wc['word_id']) if rank_by_word.get(wc['word_id']) is not None else 'NULL'})"
+        for wc in word_categories
     ]
     statements += batched_insert(
         wc_rows,
-        "INSERT OR IGNORE INTO word_categories (word_id, category_id) VALUES",
+        "INSERT OR IGNORE INTO word_categories (word_id, category_id, frequency_rank) VALUES",
     )
 
     # word_phonetics (audio URLs + optional IPA)

@@ -191,21 +191,61 @@ app.get("/v1/words", async (c) => {
     }
   }
   if (total === null) {
-    const countRow = await c.env.DB
-      .prepare(`SELECT COUNT(*) AS total ${from} ${whereSql}`)
-      .bind(...params)
-      .first<{ total: number }>();
+    // level+category: count category-first. The generic join lets the
+    // planner scan the whole level (C2 = 16,321 words) probing
+    // word_categories; category-first probes only the category's words.
+    const countRow =
+      level && category
+        ? await c.env.DB
+            .prepare(
+              `SELECT COUNT(*) AS total
+               FROM categories c
+               CROSS JOIN word_categories wc ON wc.category_id = c.id
+               CROSS JOIN words w ON w.id = wc.word_id
+               WHERE c.slug = ? AND w.level = ?`,
+            )
+            .bind(category, level)
+            .first<{ total: number }>()
+        : await c.env.DB
+            .prepare(`SELECT COUNT(*) AS total ${from} ${whereSql}`)
+            .bind(...params)
+            .first<{ total: number }>();
     total = countRow?.total ?? 0;
   }
 
-  const { results: wordRows } = await c.env.DB
-    .prepare(
-      `SELECT w.id, w.english, w.frequency_rank, w.level
-       ${from} ${whereSql}
-       ORDER BY w.frequency_rank IS NULL, w.frequency_rank ASC
-       LIMIT ? OFFSET ?`,
-    )
-    .bind(...params, limit, offset)
+  // Category-only list: walk word_categories in frequency order via the
+  // denormalized idx_wc_cat_freq index, so a page reads ~offset+limit
+  // index rows. The generic join reads the WHOLE category (every
+  // word_categories row + a words probe each, ~11k rows for `quality`)
+  // on every page, then sorts -- paging a category at limit=50 was the
+  // remaining D1 rows_read blowup (~4.3M rows to page all 35 categories).
+  const { results: wordRows } =
+    category && !level
+      ? await c.env.DB
+          .prepare(
+            `SELECT w.id, w.english, w.frequency_rank, w.level
+             FROM word_categories wc
+             JOIN words w ON w.id = wc.word_id
+             WHERE wc.category_id =
+               (SELECT id FROM categories WHERE slug = ?)
+             ORDER BY wc.frequency_rank IS NULL, wc.frequency_rank ASC
+             LIMIT ? OFFSET ?`,
+          )
+          .bind(category, limit, offset)
+          .all<{
+            id: string;
+            english: string;
+            frequency_rank: number | null;
+            level: string | null;
+          }>()
+      : await c.env.DB
+          .prepare(
+            `SELECT w.id, w.english, w.frequency_rank, w.level
+             ${from} ${whereSql}
+             ORDER BY w.frequency_rank IS NULL, w.frequency_rank ASC
+             LIMIT ? OFFSET ?`,
+          )
+          .bind(...params, limit, offset)
     .all<{
       id: string;
       english: string;
@@ -753,14 +793,16 @@ app.get("/v1/categories/:slug/words", async (c) => {
   const offset = parseInt(c.req.query("offset") || "0", 10);
   const lang = c.req.query("lang");
 
+  // Denormalized frequency order (see /v1/words): a page reads
+  // ~offset+limit index rows instead of the whole category.
   const { results: wordRows } = await c.env.DB
     .prepare(
       `SELECT w.id, w.english, w.frequency_rank, w.level
-       FROM words w
-       JOIN word_categories wc ON wc.word_id = w.id
-       JOIN categories c ON c.id = wc.category_id
-       WHERE c.slug = ?
-       ORDER BY w.frequency_rank IS NULL, w.frequency_rank ASC
+       FROM word_categories wc
+       JOIN words w ON w.id = wc.word_id
+       WHERE wc.category_id =
+         (SELECT id FROM categories WHERE slug = ?)
+       ORDER BY wc.frequency_rank IS NULL, wc.frequency_rank ASC
        LIMIT ? OFFSET ?`,
     )
     .bind(slug, limit, offset)

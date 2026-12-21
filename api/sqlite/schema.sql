@@ -100,11 +100,19 @@ CREATE INDEX IF NOT EXISTS idx_categories_parent_id ON categories (parent_id);
 CREATE TABLE IF NOT EXISTS word_categories (
     word_id     TEXT NOT NULL REFERENCES words(id) ON DELETE CASCADE,
     category_id TEXT NOT NULL REFERENCES categories(id) ON DELETE CASCADE,
+    frequency_rank INTEGER,
     created_at  TEXT NOT NULL DEFAULT (datetime('now')),
     PRIMARY KEY (word_id, category_id)
 );
 
 CREATE INDEX IF NOT EXISTS idx_word_categories_category_id ON word_categories (category_id);
+-- Denormalized frequency order for category word lists. Without it every
+-- category page reads the whole category and sorts (~11k rows for the
+-- largest); with it a page reads ~offset+limit index rows.
+-- word_categories.frequency_rank is copied from words at build/migration
+-- time (build-data.py); the dataset is static between releases.
+CREATE INDEX IF NOT EXISTS idx_wc_cat_freq
+    ON word_categories (category_id, (frequency_rank IS NULL), frequency_rank, word_id);
 
 -- --- Books layer (optional, droppable without affecting core) ---
 CREATE TABLE IF NOT EXISTS book_lists (
