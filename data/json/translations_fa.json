@@ -246363,5 +246363,1174 @@
     "language_code": "fa",
     "meaning": "سفت و منجمد شدن در یک الگوی معمول",
     "example": "اگر به یک روال معین عادت کنیم، تفکرمان ممکن است سفت و منجمد شود."
+  },
+  {
+    "id": "17bd012a-e758-579e-8cb6-573a068f555f",
+    "sense_id": "c0cc51bf-f005-581c-8d78-e652a20c5f5e",
+    "language_code": "fa",
+    "meaning": "حرف تعریف معین؛ برای اسم مشخص",
+    "example": "خورشید از شرق طلوع می‌کند."
+  },
+  {
+    "id": "35ed64f3-03f2-549f-b0ed-c13bcb8a7510",
+    "sense_id": "b480f1ab-9eb3-5b5e-8566-e0b965aa159b",
+    "language_code": "fa",
+    "meaning": "به؛ به سوی",
+    "example": "با هم تا ایستگاه پیاده رفتیم."
+  },
+  {
+    "id": "28616483-65a7-5948-a5ab-b53c1a1ebb34",
+    "sense_id": "9f31c851-89f8-556d-b0eb-f7ec5e06b0c2",
+    "language_code": "fa",
+    "meaning": "ـَن (مصدر)",
+    "example": "می‌خواهم انگلیسی یاد بگیرم."
+  },
+  {
+    "id": "2febebaa-ea8c-55d4-a0a7-d6e1732f08f8",
+    "sense_id": "6c1358b1-4168-56e4-a81e-d9b7f358aa15",
+    "language_code": "fa",
+    "meaning": "و",
+    "example": "نان و پنیر خریدم."
+  },
+  {
+    "id": "2c78f1ba-af6b-5298-aa19-1dd8a7a5a332",
+    "sense_id": "a885b650-ea99-5e36-98cd-41f078c7fec0",
+    "language_code": "fa",
+    "meaning": "ـِ؛ از",
+    "example": "پایتخت یونان آتن است."
+  },
+  {
+    "id": "6e60d868-81ed-5631-81de-2c8c2923e260",
+    "sense_id": "f7c19e96-4a99-58c0-b56a-abe33f14de6f",
+    "language_code": "fa",
+    "meaning": "یک",
+    "example": "یک پرنده روی درخت دیدم."
+  },
+  {
+    "id": "94c8cbf3-c3a3-5e5f-9058-985e1971e59e",
+    "sense_id": "9c96dbee-9710-5836-ae0a-266ec0524d4c",
+    "language_code": "fa",
+    "meaning": "من",
+    "example": "من در آتن زندگی می‌کنم."
+  },
+  {
+    "id": "a08cc6a2-dd4e-5f8f-90a4-08df10e899e5",
+    "sense_id": "5eaa9392-7174-53a4-b7b7-f1a3691d923d",
+    "language_code": "fa",
+    "meaning": "است؛ هست",
+    "example": "او معلم خوبی است."
+  },
+  {
+    "id": "89836e95-f8b8-5d1a-a651-5c79e8f725f2",
+    "sense_id": "9346734d-4c5d-5229-8955-31de013de64a",
+    "language_code": "fa",
+    "meaning": "برای",
+    "example": "این هدیه برای توست."
+  },
+  {
+    "id": "9af17b14-74df-50ce-9852-f6899635627b",
+    "sense_id": "491e2fb6-ef7f-5ddc-be4b-8486d680c494",
+    "language_code": "fa",
+    "meaning": "به مدتِ",
+    "example": "دو ساعت منتظر ماندیم."
+  },
+  {
+    "id": "a01ea025-be91-5bd2-9b0d-6b85931cdc42",
+    "sense_id": "50dc8c92-8ba7-5087-8907-3a4a8091f129",
+    "language_code": "fa",
+    "meaning": "آن",
+    "example": "آن خانه روی تپه خیلی قدیمی است."
+  },
+  {
+    "id": "b24089a8-9f1d-54d8-bb1a-fe15ca89ef26",
+    "sense_id": "fe07378b-a3de-537f-85c2-376729581d6e",
+    "language_code": "fa",
+    "meaning": "که؛ آن",
+    "example": "ماشینی که خریدم قرمز است."
+  },
+  {
+    "id": "47c34cdc-d5c6-552d-bc3d-d067013367bc",
+    "sense_id": "b9eba2d7-b14b-5690-87ce-3081b0c54218",
+    "language_code": "fa",
+    "meaning": "که",
+    "example": "او گفت که خسته است."
+  },
+  {
+    "id": "ea7105b3-29c0-530c-953c-03ef665e29cd",
+    "sense_id": "ad95e4ae-53d6-5839-9584-d0bb2bcbd02f",
+    "language_code": "fa",
+    "meaning": "تو؛ شما",
+    "example": "تو بهترین دوست من هستی."
+  },
+  {
+    "id": "6a0b5a05-371f-531d-ae32-ae868a50dd16",
+    "sense_id": "242cac2e-0d60-5d5f-9c35-b6192a35dd57",
+    "language_code": "fa",
+    "meaning": "با؛ همراهِ",
+    "example": "با دوستانم به سینما رفتم."
+  },
+  {
+    "id": "9cf17b9a-9a0d-5cab-aa4c-45105af4d3c9",
+    "sense_id": "c5758a0a-505a-50f8-866e-3a5c9f12eaed",
+    "language_code": "fa",
+    "meaning": "این",
+    "example": "این کتاب خیلی جالب است."
+  },
+  {
+    "id": "f92a4dbb-f8f1-509c-951a-156688d0b151",
+    "sense_id": "a9faa59f-7524-5846-8059-922361a7e273",
+    "language_code": "fa",
+    "meaning": "این",
+    "example": "این برادر من، علی، است."
+  },
+  {
+    "id": "9adeeaaa-98b1-53dc-83a0-10b7a70cb103",
+    "sense_id": "1c290787-1fac-52cd-b383-8dd3e930b67b",
+    "language_code": "fa",
+    "meaning": "بود",
+    "example": "او دیروز خانه بود."
+  },
+  {
+    "id": "4b5136af-b01a-5710-9227-c9a984a9adc0",
+    "sense_id": "a713d71f-9c1b-5503-8b36-1e05cf9aae7b",
+    "language_code": "fa",
+    "meaning": "به عنوانِ",
+    "example": "او به عنوان پرستار در بیمارستان کار می‌کند."
+  },
+  {
+    "id": "0cb22b0b-0a1c-594f-a22c-08f7a5370640",
+    "sense_id": "60871f02-caa7-58e7-b958-2136b516f4ab",
+    "language_code": "fa",
+    "meaning": "وقتی که؛ همان‌طور که",
+    "example": "وقتی داشتم می‌رفتم، تلفن زنگ خورد."
+  },
+  {
+    "id": "1b8a08b6-fa60-51d5-a9dd-4e024df31679",
+    "sense_id": "2792e370-487c-5d7c-9d52-5db49cb3efd8",
+    "language_code": "fa",
+    "meaning": "در؛ سرِ (زمان)",
+    "example": "ساعت شش در فرودگاه همدیگر را دیدیم."
+  },
+  {
+    "id": "b1a44ee2-b5ce-5e89-9eaa-667b689b76fd",
+    "sense_id": "d829ad13-c3bc-5855-bddc-8f9fa342836a",
+    "language_code": "fa",
+    "meaning": "توسط؛ با",
+    "example": "این کتاب توسط نویسنده معروفی نوشته شده است."
+  },
+  {
+    "id": "de71066e-9172-595a-9434-892209c5aa56",
+    "sense_id": "7c8a1447-3e9b-5df9-abec-194fe7d7a977",
+    "language_code": "fa",
+    "meaning": "کنار؛ پهلوی",
+    "example": "او کنار پنجره نشست و کتاب خواند."
+  },
+  {
+    "id": "4aa072c5-d9be-5718-89c9-490322fa324a",
+    "sense_id": "62b1297a-30a9-5c93-8e66-5750174abd82",
+    "language_code": "fa",
+    "meaning": "از",
+    "example": "او از شهر کوچکی در ایران می‌آید."
+  },
+  {
+    "id": "370970bd-133e-5ecf-a703-a2e36ef1bc16",
+    "sense_id": "e0e27f00-ee89-5ff6-af9d-4469b57d45d2",
+    "language_code": "fa",
+    "meaning": "ـِ من؛ مال من",
+    "example": "پدرم پزشک است."
+  },
+  {
+    "id": "2948c064-9e13-5794-8792-ff9c7f14ca88",
+    "sense_id": "73564fdd-7fc6-51fd-837f-a3ecf10c4a98",
+    "language_code": "fa",
+    "meaning": "ما",
+    "example": "ما امشب به سینما می‌رویم."
+  },
+  {
+    "id": "a68f17c4-2861-512c-9719-36a02449567d",
+    "sense_id": "d3ae8165-8434-52aa-ba39-b4ef5cbdd074",
+    "language_code": "fa",
+    "meaning": "یک (پیش از صدای واکه)",
+    "example": "او برای ناهار یک سیب خورد."
+  },
+  {
+    "id": "621b1145-d8ed-5d1f-a9e8-d33adf5a085b",
+    "sense_id": "18e9d468-4a9f-5b00-8cc6-957ea9ef58ef",
+    "language_code": "fa",
+    "meaning": "ـِ تو؛ ـِ شما",
+    "example": "آدرست چیست؟"
+  },
+  {
+    "id": "d1d55787-433d-5e8b-b1a5-d90f01851a94",
+    "sense_id": "484b6485-d5dc-50ee-8eaf-f4e82cd432dd",
+    "language_code": "fa",
+    "meaning": "ـِ او (مرد)",
+    "example": "ماشینش بیرون پارک شده است."
+  },
+  {
+    "id": "5833ef64-8461-545b-ab0e-d90924aa8b88",
+    "sense_id": "aac6006c-5a11-5f77-9834-ed5945e135a6",
+    "language_code": "fa",
+    "meaning": "مال او (مرد)",
+    "example": "این کتاب مال اوست، نه مال من."
+  },
+  {
+    "id": "7c4a71c6-fd0e-594e-84de-65b7a1e703ca",
+    "sense_id": "e90d7223-3693-5e37-a7f7-346caa4038af",
+    "language_code": "fa",
+    "meaning": "آن‌ها",
+    "example": "آن‌ها در روستای کوچکی زندگی می‌کنند."
+  },
+  {
+    "id": "fe4daef0-c838-51ed-be0a-564a905940a7",
+    "sense_id": "9e5157b7-7a5f-552a-a4f8-fb6aeb69f834",
+    "language_code": "fa",
+    "meaning": "اگر",
+    "example": "اگر باران بیاید، خانه می‌مانیم."
+  },
+  {
+    "id": "fc963aa1-8074-56e7-abba-76c6b16baf3f",
+    "sense_id": "2c48556f-a283-5fca-9fa2-29941129271a",
+    "language_code": "fa",
+    "meaning": "بالا؛ به بالا",
+    "example": "او بلند شد و به طرف در رفت."
+  },
+  {
+    "id": "887b3618-68be-56eb-aefd-fc3eaa29710b",
+    "sense_id": "86fea257-f7ea-515e-a6b6-e9f7669a8ef6",
+    "language_code": "fa",
+    "meaning": "بالایِ؛ از ... بالا",
+    "example": "از تپه بالا رفتیم."
+  },
+  {
+    "id": "3970b3d6-6b91-5cee-8413-3eaed35fffc2",
+    "sense_id": "19ab77d4-be93-5050-8d64-4341abe878fa",
+    "language_code": "fa",
+    "meaning": "چه؛ چی",
+    "example": "اسمت چیست؟"
+  },
+  {
+    "id": "56199be6-6047-5080-b5dc-75974b7e6425",
+    "sense_id": "213ab5e2-4533-5384-b789-2ad0f2bfcee4",
+    "language_code": "fa",
+    "meaning": "چه",
+    "example": "چه رنگی را بیشتر دوست داری؟"
+  },
+  {
+    "id": "544f564d-2f92-5f53-aa7b-acea9fd2f513",
+    "sense_id": "0f497333-9272-501b-9c63-5a9927422424",
+    "language_code": "fa",
+    "meaning": "دارد",
+    "example": "او دو برادر دارد."
+  },
+  {
+    "id": "8cea123b-189e-555e-9cd2-4726671f67db",
+    "sense_id": "f6b3d514-1dda-5d35-9fcf-a0b3344aab6f",
+    "language_code": "fa",
+    "meaning": "کی؛ چه وقت",
+    "example": "قطار کی حرکت می‌کند؟"
+  },
+  {
+    "id": "2e18f83c-2ea7-53f9-9795-ab814222db32",
+    "sense_id": "d8c2f787-9634-54fc-bc5d-b1507044a737",
+    "language_code": "fa",
+    "meaning": "وقتی که؛ زمانی که",
+    "example": "وقتی خبر را شنیدم، خوشحال شدم."
+  },
+  {
+    "id": "b5f8108d-92a3-5cc0-9fbd-d3a29eb1d6bc",
+    "sense_id": "aa86c073-3cbd-501d-93bf-d494f0f817e2",
+    "language_code": "fa",
+    "meaning": "بودند؛ بودی",
+    "example": "آن‌ها خیلی خوشحال بودند."
+  },
+  {
+    "id": "2ba96851-777c-5ff8-87a7-830c6ec93ab5",
+    "sense_id": "901f7992-469a-51a1-8cc5-4ef119934edb",
+    "language_code": "fa",
+    "meaning": "که؛ کی",
+    "example": "زنی که به تو زنگ زد معلم من است."
+  },
+  {
+    "id": "581062f9-eebf-54f9-8014-b02836e52cd2",
+    "sense_id": "66db4168-4e7d-5bd1-a73a-618ab62ae4ae",
+    "language_code": "fa",
+    "meaning": "داشت؛ داشته",
+    "example": "در مهمانی خیلی به ما خوش گذشت."
+  },
+  {
+    "id": "c2fc43ec-d7ff-5eba-81f6-adb7d5d7d92f",
+    "sense_id": "9937e21a-1c8b-5441-8f52-0c2d5e2bba94",
+    "language_code": "fa",
+    "meaning": "ـِ آن‌ها",
+    "example": "بچه‌های آن‌ها به همان مدرسه می‌روند."
+  },
+  {
+    "id": "00e327b5-0a09-59cb-a8fd-e5475e6d99f6",
+    "sense_id": "45d889de-bd70-5995-88ec-e90d26ac508b",
+    "language_code": "fa",
+    "meaning": "آنجا",
+    "example": "لطفاً جعبه را آنجا بگذار."
+  },
+  {
+    "id": "f1e4b368-7c74-5a97-9e8f-35a96d195977",
+    "sense_id": "388880b2-69d7-5a3e-83d4-75e3fa3a2d96",
+    "language_code": "fa",
+    "meaning": "وجود دارد (ساختار there is)",
+    "example": "نزدیک خانه‌ام یک مغازه هست."
+  },
+  {
+    "id": "f61d9d61-7c3a-51b4-9609-8cfbf24326d8",
+    "sense_id": "5def7b10-d3ee-5f61-95b3-01ba41cb4927",
+    "language_code": "fa",
+    "meaning": "او را (زن)",
+    "example": "امروز صبح نامه را به او دادم."
+  },
+  {
+    "id": "4c44cf1f-c847-5fe9-998a-78859e09966d",
+    "sense_id": "db132a66-6c39-52f3-8162-e8b6901bfc57",
+    "language_code": "fa",
+    "meaning": "ـِ او (زن)",
+    "example": "خانه‌اش نزدیک دریاست."
+  },
+  {
+    "id": "194b91bb-a98a-587a-b7db-f624cd878ee7",
+    "sense_id": "ebaad9cc-b8c1-571e-95f2-fb1e3475eb9f",
+    "language_code": "fa",
+    "meaning": "کدام",
+    "example": "کدام قطار به فرودگاه می‌رود؟"
+  },
+  {
+    "id": "1d65f481-882d-5848-b180-413ebf1a2a83",
+    "sense_id": "6d60d147-6362-5db5-b763-a58852f46681",
+    "language_code": "fa",
+    "meaning": "که",
+    "example": "هتل، که در سال ۱۹۰۰ ساخته شد، هنوز باز است."
+  },
+  {
+    "id": "af068f10-32a8-5b60-ba30-7e19a1270e7c",
+    "sense_id": "85e4cfbd-18b6-55d7-80e0-a2fc8b31f8bd",
+    "language_code": "fa",
+    "meaning": "بوده (اسم مفعول be)",
+    "example": "دو بار به پاریس رفته‌ام (بوده‌ام)."
+  },
+  {
+    "id": "95c229e5-77d8-54de-bafa-99c2678d04d4",
+    "sense_id": "fb0e74be-3d6f-5fd4-bf0f-af21600ee979",
+    "language_code": "fa",
+    "meaning": "ـَم (شرطی)؛ (درخواست مؤدبانه)",
+    "example": "یک فنجان قهوه می‌خواهم، لطفاً."
+  },
+  {
+    "id": "9de0478d-5c04-5bf0-b3f5-9cf879d99bfb",
+    "sense_id": "f673d6ae-666d-5171-9f8b-f753a477e5e6",
+    "language_code": "fa",
+    "meaning": "او (زن)",
+    "example": "او در بیمارستان کار می‌کند."
+  },
+  {
+    "id": "67e71809-c215-5e5a-8238-98f0fa98838a",
+    "sense_id": "55245b73-382e-5e37-9a6d-96af03aa9863",
+    "language_code": "fa",
+    "meaning": "چطور؛ چگونه",
+    "example": "این کیک را چطور درست می‌کنی؟"
+  },
+  {
+    "id": "4a9e6b70-1a01-5e8b-b6ed-a22b1b3852ef",
+    "sense_id": "3ab035c5-c4c2-5830-a672-4e657c6dde60",
+    "language_code": "fa",
+    "meaning": "مقداری؛ بعضی",
+    "example": "مقداری نان از نانوایی خریدم."
+  },
+  {
+    "id": "f9e25b3e-c3c4-5971-9dac-0131ff658fe8",
+    "sense_id": "34ff582b-4c28-5b22-84ed-ca118de73ae8",
+    "language_code": "fa",
+    "meaning": "بعضی؛ مقداری",
+    "example": "بعضی از دانش‌آموزان در امتحان قبول شدند."
+  },
+  {
+    "id": "1b9fd10f-a173-5f9b-8e57-f52eea5ae421",
+    "sense_id": "40dc4102-5553-55c9-9daa-dbe337d591c2",
+    "language_code": "fa",
+    "meaning": "آن‌ها را؛ به آن‌ها",
+    "example": "دو بار به آن‌ها زنگ زدم، ولی کسی جواب نداد."
+  },
+  {
+    "id": "3df9f8eb-a730-52d3-920b-f9d0bf4e9a31",
+    "sense_id": "960c090b-2949-54f7-963b-220db9a7678f",
+    "language_code": "fa",
+    "meaning": "ـِ آن (چیز یا حیوان)",
+    "example": "سگ دمش را با خوشحالی تکان داد."
+  },
+  {
+    "id": "b82ad785-14ce-5aa7-800e-b153705f45b2",
+    "sense_id": "329f9d53-a032-5307-a005-d9699da3bd7e",
+    "language_code": "fa",
+    "meaning": "ـِ ما؛ مال ما",
+    "example": "مدرسه ما در مرکز شهر است."
+  },
+  {
+    "id": "0155dedb-4a74-5ac1-b438-1013a6b4a1c1",
+    "sense_id": "6b8d8dc0-5679-5d20-ae51-6bd0af0435cd",
+    "language_code": "fa",
+    "meaning": "از؛ نسبت به",
+    "example": "او از برادرش بلندتر است."
+  },
+  {
+    "id": "3a2ef266-5a8f-5d2e-a017-357503a5541b",
+    "sense_id": "a3d095a6-3f0e-5f45-8c1b-595e36df59d4",
+    "language_code": "fa",
+    "meaning": "او را (مرد)",
+    "example": "دیروز او را در ایستگاه دیدم."
+  },
+  {
+    "id": "085d44f5-68e0-55e7-bd80-589cc1873570",
+    "sense_id": "bfeadd7f-d6d4-5f45-8af5-587092f823a7",
+    "language_code": "fa",
+    "meaning": "به داخلِ؛ توی",
+    "example": "او آب را توی لیوان ریخت."
+  },
+  {
+    "id": "a62f1d53-2302-5950-a9d1-87021af93a8f",
+    "sense_id": "ba300ca4-78b9-53c4-9d80-b89122153e64",
+    "language_code": "fa",
+    "meaning": "دو",
+    "example": "من دو خواهر دارم."
+  },
+  {
+    "id": "cc1b12ff-6698-50cd-abb8-3f7732979765",
+    "sense_id": "e627f33b-12f9-55ab-aadb-bc356bd9ac19",
+    "language_code": "fa",
+    "meaning": "توانست؛ می‌توانست؛ (درخواست مؤدبانه)",
+    "example": "می‌شود لطفاً پنجره را باز کنی؟"
+  },
+  {
+    "id": "86d7cfe9-343f-5c0a-b21f-b9143c38bac8",
+    "sense_id": "dc825c5c-5b20-5225-aad8-bb342f46e966",
+    "language_code": "fa",
+    "meaning": "این‌ها؛ این",
+    "example": "این کفش‌ها برای من خیلی کوچک‌اند."
+  },
+  {
+    "id": "417325c9-9b58-50a6-8bfd-1ae408917e70",
+    "sense_id": "fb8bad30-47ba-5bd9-bacf-80a03a84145b",
+    "language_code": "fa",
+    "meaning": "ما را؛ به ما",
+    "example": "معلم تکلیف زیادی به ما داد."
+  },
+  {
+    "id": "4779f4de-5b6c-5b48-b13a-e86c7245bf09",
+    "sense_id": "f82df70a-2cc6-5120-b593-3db111d40eee",
+    "language_code": "fa",
+    "meaning": "چون؛ زیرا؛ برای اینکه",
+    "example": "چون مریض بودم، خانه ماندم."
+  },
+  {
+    "id": "d32ccd08-bffb-5c7e-98be-d2707d203d31",
+    "sense_id": "c2e83ae1-0635-5cd8-9f2b-ac12989467ef",
+    "language_code": "fa",
+    "meaning": "کجا",
+    "example": "کجا زندگی می‌کنی؟"
+  },
+  {
+    "id": "5375b1b9-4d83-5477-aa31-89a51eff0ea9",
+    "sense_id": "e4c80e35-9ee9-5cf0-8306-4be7785dcd2c",
+    "language_code": "fa",
+    "meaning": "جایی که",
+    "example": "جایی بنشین که تخته را ببینی."
+  },
+  {
+    "id": "b224f98c-5f44-5e4e-804c-511b4340794f",
+    "sense_id": "c932d3bc-84da-5707-8626-0a825325c08b",
+    "language_code": "fa",
+    "meaning": "باید؛ بهتر است",
+    "example": "باید برای امتحان بیشتر درس بخوانی."
+  },
+  {
+    "id": "56d5e6d3-5f13-5810-a1f5-615d8cc09c2c",
+    "sense_id": "eba98b80-7c0a-5d47-82c0-d4522ff281d8",
+    "language_code": "fa",
+    "meaning": "انجام داد؛ (فعل کمکی گذشته)",
+    "example": "دیشب فیلم را دیدی؟"
+  },
+  {
+    "id": "5cfb650d-0270-5bee-ab5e-60e445508e1b",
+    "sense_id": "709dc954-d1b3-5fb8-8d16-765d19ad5026",
+    "language_code": "fa",
+    "meaning": "چرا",
+    "example": "چرا دیر کردی؟"
+  },
+  {
+    "id": "de81a395-19e5-5be6-86e5-f6f988e0a7e6",
+    "sense_id": "3334c633-d8d0-50a1-bf6c-8611f0402168",
+    "language_code": "fa",
+    "meaning": "آن‌ها؛ آن",
+    "example": "آن کوه‌ها پوشیده از برف‌اند."
+  },
+  {
+    "id": "5da3f345-c565-587a-95e0-41dad73c2086",
+    "sense_id": "0370866c-300d-515a-9415-1fa1d0feb276",
+    "language_code": "fa",
+    "meaning": "از میانِ؛ از داخلِ",
+    "example": "از میان جنگل پیاده رفتیم."
+  },
+  {
+    "id": "d4692829-84cb-50c1-9233-17530a6e7a92",
+    "sense_id": "242f9454-8c56-50cc-b080-05eec19395f3",
+    "language_code": "fa",
+    "meaning": "در حالی که؛ موقعی که",
+    "example": "موقعی که منتظر بودم، کتاب خواندم."
+  },
+  {
+    "id": "2bc9d38c-d830-5315-86c4-5e30f1a6a8bc",
+    "sense_id": "0dcc1d7b-408d-530b-8614-5ff5e5f6198c",
+    "language_code": "fa",
+    "meaning": "چیزی",
+    "example": "می‌خواهم چیز مهمی به تو بگویم."
+  },
+  {
+    "id": "29ec505b-6930-5f61-a3a2-098544def644",
+    "sense_id": "b85eb288-d5f9-54fb-ae9c-da7c30a54b72",
+    "language_code": "fa",
+    "meaning": "هستم",
+    "example": "من دانشجویی از یونان هستم."
+  },
+  {
+    "id": "af3c1a7a-f7aa-5d7c-a632-c2fd06b0db14",
+    "sense_id": "54d7f0c6-e523-5ec5-afb6-e38510a77f30",
+    "language_code": "fa",
+    "meaning": "سه",
+    "example": "جلسه ساعت سه شروع می‌شود."
+  },
+  {
+    "id": "0f0242eb-09ad-583d-b000-a213e6fb2914",
+    "sense_id": "04610585-e8e0-59bc-84ae-c48d8236d9a3",
+    "language_code": "fa",
+    "meaning": "از؛ از وقتی که",
+    "example": "از سال ۲۰۲۰ اینجا زندگی می‌کنم."
+  },
+  {
+    "id": "20a87840-435b-532c-b26e-f15b8ecefcb4",
+    "sense_id": "7934bc97-fd59-5d24-8d87-2c66022a2da4",
+    "language_code": "fa",
+    "meaning": "چون؛ از آنجا که",
+    "example": "چون اینجایی، می‌توانی کمکمان کنی."
+  },
+  {
+    "id": "64624f43-0089-5eed-9bc7-174b1b314795",
+    "sense_id": "d0f0edc0-8cb8-5771-a7b2-2adff344a5e7",
+    "language_code": "fa",
+    "meaning": "انجام می‌دهد؛ (فعل کمکی برای سؤال)",
+    "example": "آیا او انگلیسی صحبت می‌کند؟"
+  },
+  {
+    "id": "492a0cf2-f93e-50a2-9687-00a710923bbf",
+    "sense_id": "f995f8eb-0765-5675-a613-c059c2901e7f",
+    "language_code": "fa",
+    "meaning": "زیرِ",
+    "example": "کفش‌ها زیر تخت هستند."
+  },
+  {
+    "id": "0b67ef74-9473-5fa7-ad51-8b7a909de741",
+    "sense_id": "6bb7a260-4a6f-5a8d-9406-145ed630c889",
+    "language_code": "fa",
+    "meaning": "در طولِ؛ طیِ",
+    "example": "در طول شب باران آمد."
+  },
+  {
+    "id": "506200cc-59c1-5fae-9019-289ce3c2163c",
+    "sense_id": "c0ed3dd7-7812-5170-a343-b96d6aedfb56",
+    "language_code": "fa",
+    "meaning": "بدونِ",
+    "example": "او بدون پالتویش رفت."
+  },
+  {
+    "id": "7a2b68bc-021a-5170-a699-d3a962975ad0",
+    "sense_id": "2691d069-aabf-50cb-9eba-50ee25f87b7c",
+    "language_code": "fa",
+    "meaning": "علیه؛ مخالفِ",
+    "example": "خیلی‌ها مخالف قانون جدید بودند."
+  },
+  {
+    "id": "34f9e93a-8c63-5fd5-ac50-6e36d5248d02",
+    "sense_id": "0862a7de-06a8-520f-884a-54e4bab0b220",
+    "language_code": "fa",
+    "meaning": "به؛ تکیه بر",
+    "example": "او به دیوار تکیه داد."
+  },
+  {
+    "id": "b226d1de-2ceb-591d-a894-c0c580fadb0a",
+    "sense_id": "a6518280-c941-507d-ab2d-32cca256c92d",
+    "language_code": "fa",
+    "meaning": "تا؛ تا وقتی که",
+    "example": "مغازه تا ساعت نه باز است."
+  },
+  {
+    "id": "3d8d7d85-122c-5082-ae9b-38a84637af7f",
+    "sense_id": "b7b92d9e-1755-5825-b05b-2523724bafa1",
+    "language_code": "fa",
+    "meaning": "تا وقتی که",
+    "example": "اینجا صبر کن تا برگردم."
+  },
+  {
+    "id": "01a18e7d-4f54-5b93-a794-3d7ceb73b9c9",
+    "sense_id": "9a2acb59-2dea-5175-b61a-47e28305c79f",
+    "language_code": "fa",
+    "meaning": "در حال انجام دادن",
+    "example": "الان چه کار می‌کنی؟"
+  },
+  {
+    "id": "dcd7788e-5d82-55e3-8445-4c4aed5dd9e4",
+    "sense_id": "3e182226-3ab4-579e-8cb5-d44fa18ce4cd",
+    "language_code": "fa",
+    "meaning": "در حال داشتن؛ خوردن (بسته به جمله)",
+    "example": "او دارد با خانواده‌اش ناهار می‌خورد."
+  },
+  {
+    "id": "db1a6ff9-fbea-525e-899d-4bc5a30f346d",
+    "sense_id": "f66816f6-90fb-59e8-b8fe-ffc2bcd14c6f",
+    "language_code": "fa",
+    "meaning": "انجام داده (اسم مفعول do)",
+    "example": "همه تکالیفم را انجام داده‌ام."
+  },
+  {
+    "id": "738a36fa-e448-5c84-b665-ac6bc97af220",
+    "sense_id": "a42518e1-4d7b-5b05-bf10-7f862ace75a6",
+    "language_code": "fa",
+    "meaning": "چیزی؛ هیچ چیز",
+    "example": "در بازار چیزی نخریدم."
+  },
+  {
+    "id": "a2b42675-ed5f-5b22-a4ad-13403637e6a9",
+    "sense_id": "38d0a3e3-86b7-5fee-bf3d-99585d3c5b8a",
+    "language_code": "fa",
+    "meaning": "همه چیز",
+    "example": "همه چیز برای سفر آماده است."
+  },
+  {
+    "id": "44b3650c-9bde-591b-934c-53309acaa73b",
+    "sense_id": "397ebad8-a78e-5cf3-b8b8-5f6cc247e390",
+    "language_code": "fa",
+    "meaning": "اگرچه؛ هرچند",
+    "example": "اگرچه پولدار است، ساده زندگی می‌کند."
+  },
+  {
+    "id": "4cdf34e9-1239-5e69-a080-843415029733",
+    "sense_id": "c01e8b59-b914-5331-b053-5cfbae9a1f59",
+    "language_code": "fa",
+    "meaning": "با این حال؛ ولی",
+    "example": "با این حال، گران است."
+  },
+  {
+    "id": "2c615b4a-8bd4-5a15-90ed-994abd150b8e",
+    "sense_id": "d3d8404a-ab9a-59ed-a3c5-c00d85424fc8",
+    "language_code": "fa",
+    "meaning": "بله؛ آره",
+    "example": "بله، خیلی دوست دارم بیایم."
+  },
+  {
+    "id": "ab9534c0-9fc2-5aed-85f9-b658b7dd4bce",
+    "sense_id": "6bdbf116-1664-55b0-8a00-86984f5f15c6",
+    "language_code": "fa",
+    "meaning": "همه؛ هر کس",
+    "example": "همه از مهمانی لذت بردند."
+  },
+  {
+    "id": "5bdebb2e-cd6a-548f-b149-c021bfeb3531",
+    "sense_id": "0d4b9fa3-a426-5d89-b8be-8bde63343769",
+    "language_code": "fa",
+    "meaning": "به ازای هر؛ برای هر",
+    "example": "اتاق شبی پنجاه یورو است."
+  },
+  {
+    "id": "a48bb8d7-9ad6-597b-9e4b-8a9fdb185428",
+    "sense_id": "498cf086-c9e3-5028-8f7a-a8ef8405ad78",
+    "language_code": "fa",
+    "meaning": "در داخلِ؛ ظرفِ",
+    "example": "لطفاً کار را ظرف دو روز تمام کن."
+  },
+  {
+    "id": "3f8b56df-5a75-5fea-81cf-5ad8bf9269c4",
+    "sense_id": "d6762225-2530-5614-b0aa-1087e5eb673f",
+    "language_code": "fa",
+    "meaning": "دیگران؛ بقیه",
+    "example": "بعضی‌ها ماندند و بقیه زود رفتند."
+  },
+  {
+    "id": "f407148a-d003-513f-956e-a87d67043a16",
+    "sense_id": "ebc2ef4f-b2a6-5f1c-aae5-1e8af71ce9b3",
+    "language_code": "fa",
+    "meaning": "کسی؛ هر کسی",
+    "example": "کسی خانه هست؟"
+  },
+  {
+    "id": "876dcdb0-61f8-5106-9411-0338bb15b60a",
+    "sense_id": "39fb2f10-512f-5b96-a097-7524cb30a591",
+    "language_code": "fa",
+    "meaning": "آیا؛ که آیا",
+    "example": "نمی‌دانم آیا می‌آید یا نه."
+  },
+  {
+    "id": "f9fb8af4-ea58-55f5-9fc9-6f8a0bf449a8",
+    "sense_id": "ffc47589-7024-5bf2-b7d7-7599f65ef170",
+    "language_code": "fa",
+    "meaning": "میانِ؛ در میانِ",
+    "example": "خانه در میان درختان بلند قرار دارد."
+  },
+  {
+    "id": "5ed95a9f-13ec-5f9e-9d43-7057820b97e0",
+    "sense_id": "1dd827a3-19ad-566d-9714-8dd9556bd1f7",
+    "language_code": "fa",
+    "meaning": "خودم",
+    "example": "این کیک را خودم درست کردم."
+  },
+  {
+    "id": "c84cc143-a077-50f8-ac60-43926e93bc3d",
+    "sense_id": "d905844c-4e1d-5f88-88e4-3a608263717b",
+    "language_code": "fa",
+    "meaning": "خودت",
+    "example": "باید به خودت افتخار کنی."
+  },
+  {
+    "id": "d4aeed29-9633-5827-aa8d-78b74e549e01",
+    "sense_id": "c1244e35-f7d4-5afc-baa7-58d90fa3ad44",
+    "language_code": "fa",
+    "meaning": "اگرچه؛ هرچند",
+    "example": "اگرچه هوا سرد بود، رفتیم شنا."
+  },
+  {
+    "id": "92458b31-f2df-5638-8b03-a69988fb1718",
+    "sense_id": "cb374a98-8bcb-5f25-ba7a-33963a8e7503",
+    "language_code": "fa",
+    "meaning": "شش",
+    "example": "او شش گربه دارد."
+  },
+  {
+    "id": "297a1aa4-bc05-5a58-9cad-7bece7a7fe9e",
+    "sense_id": "ac07a338-055c-5112-8260-10d6ab5fbb3b",
+    "language_code": "fa",
+    "meaning": "خودش (مرد)",
+    "example": "او خانه را خودش ساخت."
+  },
+  {
+    "id": "322283de-7879-5b77-b364-3a42f7239767",
+    "sense_id": "e10b7d0b-e005-5fea-ac7a-e3b45eafe469",
+    "language_code": "fa",
+    "meaning": "خودشان",
+    "example": "آن‌ها خودشان را به مدیر جدید معرفی کردند."
+  },
+  {
+    "id": "1005f877-55b8-59b1-8bc8-5705c523daf2",
+    "sense_id": "8f34fea7-8004-5e4c-a7de-ed49c59d237d",
+    "language_code": "fa",
+    "meaning": "هر چه؛ هر ... که",
+    "example": "هر کتابی که لازم داری بردار."
+  },
+  {
+    "id": "4f31486d-916b-5b0c-bbb0-38a9040bc47d",
+    "sense_id": "4dc5695a-8bf7-550e-ab05-e517e4d9aa77",
+    "language_code": "fa",
+    "meaning": "هر کاری که؛ هر چه",
+    "example": "هر کاری که فکر می‌کنی بهتر است انجام بده."
+  },
+  {
+    "id": "771e9a47-4513-5cd1-a123-c1ce312fbc72",
+    "sense_id": "12a124ad-ad5b-5c1f-8da6-1476d8fb1861",
+    "language_code": "fa",
+    "meaning": "بر؛ رویِ",
+    "example": "روزی روزگاری، پادشاهی بود."
+  },
+  {
+    "id": "094bdea2-a61a-5f43-b6a8-d22251896c9d",
+    "sense_id": "928a1dcd-dfdf-5c4e-81af-a0a62043fa72",
+    "language_code": "fa",
+    "meaning": "خودش (چیز)",
+    "example": "در خودش بسته شد."
+  },
+  {
+    "id": "6bb11d72-9318-59b0-9131-131a4249386a",
+    "sense_id": "8fbf5ef8-3c6a-52e6-bda4-9454584bc357",
+    "language_code": "fa",
+    "meaning": "هفت",
+    "example": "یک هفته هفت روز دارد."
+  },
+  {
+    "id": "a43d7ba5-54c5-5674-8b84-2b647bfc205a",
+    "sense_id": "90a70877-5c33-53bc-93ff-42d7c491b848",
+    "language_code": "fa",
+    "meaning": "آن‌هایی که؛ ـهایی",
+    "example": "قرمزها از آبی‌ها ارزان‌ترند."
+  },
+  {
+    "id": "d24b3e8f-d623-55df-9e54-50f4bd4a4059",
+    "sense_id": "4e2130db-b97b-5a1b-9519-2533eae68b98",
+    "language_code": "fa",
+    "meaning": "مال کی؛ ـِ کی",
+    "example": "ماشین کی بیرون پارک شده است؟"
+  },
+  {
+    "id": "44089276-043b-54f1-b685-308e9edea6b2",
+    "sense_id": "cbc2648e-9201-51db-b2e3-04f0fd2e8950",
+    "language_code": "fa",
+    "meaning": "به سویِ؛ به طرفِ",
+    "example": "او به طرف ایستگاه اتوبوس دوید."
+  },
+  {
+    "id": "1046f9b4-40d9-50fb-a4a4-7ad219b52629",
+    "sense_id": "9d1019d9-e689-567d-9fd0-b624d417104a",
+    "language_code": "fa",
+    "meaning": "ده",
+    "example": "بلیط ده یورو است."
+  },
+  {
+    "id": "f9900d6f-3b0a-5e85-91bd-18eb77c83725",
+    "sense_id": "f880f9ba-9dd1-5f1f-90ba-22971b2776df",
+    "language_code": "fa",
+    "meaning": "خواهیم (با I و we)؛ (پیشنهاد)",
+    "example": "برویم قدم بزنیم؟"
+  },
+  {
+    "id": "9e8c7ef6-25b4-573d-9254-d2d27ceb6c89",
+    "sense_id": "eff0dba9-fc8d-5cc3-8a47-06afe21c236b",
+    "language_code": "fa",
+    "meaning": "از طریقِ؛ از راهِ",
+    "example": "از طریق فرانکفورت به لندن پرواز کردیم."
+  },
+  {
+    "id": "84dad0da-9b2d-5cf3-bd08-ae999739634d",
+    "sense_id": "57d78308-d411-5dbd-8eba-831ecce810a6",
+    "language_code": "fa",
+    "meaning": "سلام (خودمانی)",
+    "example": "سلام! امروز چطوری؟"
+  },
+  {
+    "id": "5cb25c60-4d17-5783-b56d-3a04c5a579ad",
+    "sense_id": "d7c6d938-8d5f-5fa7-a952-b16938124314",
+    "language_code": "fa",
+    "meaning": "در سراسرِ؛ در تمامِ",
+    "example": "در تمام زمستان برف آمد."
+  },
+  {
+    "id": "46d5d245-9412-5389-9978-7d51f11f90f8",
+    "sense_id": "b1a41bee-6e0c-5612-bdd4-e0c785b5004b",
+    "language_code": "fa",
+    "meaning": "مگر اینکه؛ اگر ... نه",
+    "example": "نمی‌رویم، مگر اینکه هوا بهتر شود."
+  },
+  {
+    "id": "8560f391-2197-5079-bc9f-4357f4bcea82",
+    "sense_id": "8805e550-78a9-53f7-9838-77381d37c560",
+    "language_code": "fa",
+    "meaning": "که او را؛ به کی",
+    "example": "مردی که با او صحبت کردم خیلی مهربان بود."
+  },
+  {
+    "id": "25e5fec3-6e81-5c11-ba48-c86dd3a63a76",
+    "sense_id": "527c9aa4-fb70-5d37-93b9-18de29bff060",
+    "language_code": "fa",
+    "meaning": "همه",
+    "example": "همه از نتیجه راضی بودند."
+  },
+  {
+    "id": "3fd06acb-861d-535a-9325-96d2e01b0806",
+    "sense_id": "8119038f-6201-5a4c-a190-d5d4afed9a37",
+    "language_code": "fa",
+    "meaning": "خودش (زن)",
+    "example": "او کار را کاملاً خودش تمام کرد."
+  },
+  {
+    "id": "63ba2834-62f4-5b60-ba45-8667308e438b",
+    "sense_id": "c2891d6a-0fe8-50b7-a681-e3c0cdf61a7c",
+    "language_code": "fa",
+    "meaning": "نه؛ و نه",
+    "example": "او نه زنگ زد و نه برای ما نامه نوشت."
+  },
+  {
+    "id": "2e9afd4a-be7f-5762-85b2-30623e06a896",
+    "sense_id": "b2fc0014-893d-5a08-ab04-2f6299f3d216",
+    "language_code": "fa",
+    "meaning": "رویِ (با حرکت)",
+    "example": "گربه روی میز پرید."
+  },
+  {
+    "id": "0080442f-37de-5600-bc99-ba6c41cef599",
+    "sense_id": "c90da3d3-52bb-5e94-aff1-62aa8781e3af",
+    "language_code": "fa",
+    "meaning": "مال تو؛ مال شما",
+    "example": "این چتر مال توست؟"
+  },
+  {
+    "id": "5677b8f7-e533-5d98-8d6d-17f8fa68d863",
+    "sense_id": "041d23dc-6a1e-5ac3-88eb-386643e42b9d",
+    "language_code": "fa",
+    "meaning": "به سویِ؛ به طرفِ",
+    "example": "او به طرف در رفت."
+  },
+  {
+    "id": "35da9929-4fc1-57dd-9be9-58428367ce0a",
+    "sense_id": "8dc5952e-ad5c-5336-acac-e0d4daf58177",
+    "language_code": "fa",
+    "meaning": "در موردِ؛ دربارهٔ",
+    "example": "او درباره جلسه برای ما نامه نوشت."
+  },
+  {
+    "id": "f8af9b4b-98e6-538e-9cc5-dd07e93c0551",
+    "sense_id": "66f92644-58a8-5832-8c34-586e4836014c",
+    "language_code": "fa",
+    "meaning": "بیست",
+    "example": "او بیست سال دارد."
+  },
+  {
+    "id": "1da477d9-0ef2-50d2-9e48-603fb8f80990",
+    "sense_id": "1d1e60a3-843f-53cb-94ae-6c496057ed05",
+    "language_code": "fa",
+    "meaning": "با توجه به",
+    "example": "با توجه به هوا، سفر خوب پیش رفت."
+  },
+  {
+    "id": "a4eb8ffe-4b0d-543c-b964-0f376a8d08ac",
+    "sense_id": "1445e5ec-e79e-5592-b900-9e004cda2db4",
+    "language_code": "fa",
+    "meaning": "هزار",
+    "example": "دو هزار نفر به کنسرت آمدند."
+  },
+  {
+    "id": "db233c5b-1ff0-58f4-a0e4-dc27983b2693",
+    "sense_id": "9020c00c-64de-58c0-9bf8-9147bdf67a65",
+    "language_code": "fa",
+    "meaning": "هر وقت که؛ هر زمان که",
+    "example": "هر وقت کمک خواستی به من زنگ بزن."
+  },
+  {
+    "id": "3ce5c2fe-311d-5d53-9200-f684b56fdc63",
+    "sense_id": "770b1b01-e8c6-5416-be27-6d7faa3fcd3a",
+    "language_code": "fa",
+    "meaning": "خودمان",
+    "example": "ما اتاق را خودمان رنگ کردیم."
+  },
+  {
+    "id": "203548e0-a23d-533f-8396-e5812a0aaa87",
+    "sense_id": "3f97bc7d-8222-5107-add7-1c11f1ce667d",
+    "language_code": "fa",
+    "meaning": "هر کسی؛ کسی",
+    "example": "هر کسی می‌تواند شنا یاد بگیرد."
+  },
+  {
+    "id": "84ea972e-f55d-5eb9-9126-ce48f797c914",
+    "sense_id": "ef3d1a97-ab61-5af5-9c0f-186969f6234f",
+    "language_code": "fa",
+    "meaning": "در کنارِ؛ همراه با",
+    "example": "قایق در کنار کشتی حرکت کرد."
+  },
+  {
+    "id": "8edf3f04-2972-52c6-b8ac-a95f7289c829",
+    "sense_id": "559d0da2-b3ae-50ee-ac67-033c5034dc6a",
+    "language_code": "fa",
+    "meaning": "هر کس که",
+    "example": "هر کس که اول تمام کند، جایزه را می‌برد."
+  },
+  {
+    "id": "d477fc59-e1eb-5ce4-b596-cad1cdaa2d68",
+    "sense_id": "298c3558-70ab-58fd-973e-cbbd9e37c8b1",
+    "language_code": "fa",
+    "meaning": "در حالی که",
+    "example": "او شهر را دوست دارد، در حالی که او روستا را ترجیح می‌دهد."
+  },
+  {
+    "id": "26e365ca-d3db-5e7f-be3b-f27c08be8122",
+    "sense_id": "3b94224a-de52-548a-86c6-f1345e5ee421",
+    "language_code": "fa",
+    "meaning": "سی",
+    "example": "اتوبوس سی دقیقه طول می‌کشد."
+  },
+  {
+    "id": "1e4e9206-e980-5b17-9251-2486b1534962",
+    "sense_id": "de958078-4c30-59ab-950f-5bb1af28ed30",
+    "language_code": "fa",
+    "meaning": "باید؛ بهتر است",
+    "example": "باید پیش پزشک بروی."
+  },
+  {
+    "id": "b433feb6-58ad-5123-a93a-860f781d6922",
+    "sense_id": "966addb8-f96d-5e80-9103-4e018eb523e7",
+    "language_code": "fa",
+    "meaning": "دوازده",
+    "example": "یک سال دوازده ماه دارد."
+  },
+  {
+    "id": "6dd7a060-83db-5743-9d10-33d33f94d9ff",
+    "sense_id": "f2697d22-79d1-534a-9280-fdf3287757b2",
+    "language_code": "fa",
+    "meaning": "در برابرِ؛ مقابلِ",
+    "example": "مسابقه نهایی ایران در برابر ایتالیاست."
+  },
+  {
+    "id": "444f355c-73e4-5c1d-9ede-e60b7d918642",
+    "sense_id": "14a263e1-c74f-57cf-b239-844e39a27b26",
+    "language_code": "fa",
+    "meaning": "میانِ؛ در میانِ",
+    "example": "او شیرینی‌ها را میان دوستانش تقسیم کرد."
+  },
+  {
+    "id": "3e474218-f6e8-5512-b04b-586f3b545a15",
+    "sense_id": "ec7ea929-ef04-577f-9c8d-e12515a6b5b2",
+    "language_code": "fa",
+    "meaning": "دربارهٔ؛ در موردِ",
+    "example": "درباره ویزایم یک سؤال دارم."
+  },
+  {
+    "id": "2d2ac8c3-07c1-5000-a52b-b4ddd1d4b02f",
+    "sense_id": "6245b8f5-98a1-5bb2-8ee0-c0daf411acea",
+    "language_code": "fa",
+    "meaning": "کمتر (تعداد)",
+    "example": "امسال افراد کمتری نسبت به پارسال آمدند."
+  },
+  {
+    "id": "f40ce0d5-40c5-50fa-8e4c-47a4de62a195",
+    "sense_id": "eed519e8-337c-5e44-9d41-699e82936f9a",
+    "language_code": "fa",
+    "meaning": "کنارِ؛ پهلوی",
+    "example": "او کنار مادرش نشست."
+  },
+  {
+    "id": "cdd35bc3-0ace-539d-84f8-e16ea08fb029",
+    "sense_id": "39e5ee9d-dd3e-537a-b4b9-cc6f8a39660c",
+    "language_code": "fa",
+    "meaning": "مال ما",
+    "example": "خانه آن‌ها از خانه ما بزرگ‌تر است."
+  },
+  {
+    "id": "1617a559-45ef-58e1-940e-cfc27893860d",
+    "sense_id": "713c3767-d961-5616-9dfe-e2ad7ac44111",
+    "language_code": "fa",
+    "meaning": "یازده",
+    "example": "تیم ما یازده بازیکن دارد."
+  },
+  {
+    "id": "b9936e16-c43a-5a2c-b0d7-f5df4ad384df",
+    "sense_id": "378d1a60-bb39-52ab-8090-cc7830ff4bbb",
+    "language_code": "fa",
+    "meaning": "زیرِ",
+    "example": "کلید زیر پادری است."
+  },
+  {
+    "id": "6a665b1a-7021-5313-8c63-74e68048c434",
+    "sense_id": "45514661-e947-5db2-8248-9b758021541e",
+    "language_code": "fa",
+    "meaning": "منهایِ",
+    "example": "ده منهای سه می‌شود هفت."
+  },
+  {
+    "id": "245e7de2-d075-5dc4-911a-97b4b504f066",
+    "sense_id": "988a1ee3-42f1-520e-8b9c-c433dd28c0cf",
+    "language_code": "fa",
+    "meaning": "مال او (زن)",
+    "example": "کیف قرمز مال اوست."
+  },
+  {
+    "id": "28a10eaa-70f4-51d9-9a43-e8631327b896",
+    "sense_id": "c5dfc40b-decc-51ee-ab62-24a9344d25d5",
+    "language_code": "fa",
+    "meaning": "مال آن‌ها",
+    "example": "ما ماشین خودمان را داریم؛ مال آن‌ها خراب است."
+  },
+  {
+    "id": "bd26d7cb-3a74-5866-87bd-a05f6db400bb",
+    "sense_id": "7d62fec3-f867-5f5c-830b-919ad97a4ef1",
+    "language_code": "fa",
+    "meaning": "در میانِ؛ وسطِ",
+    "example": "او در میان همه سر و صداها آرام ماند."
+  },
+  {
+    "id": "c6113657-31f9-51a3-9fc8-1457a2485589",
+    "sense_id": "f4d81913-4daa-51a9-bc8f-4f1dfd722ae8",
+    "language_code": "fa",
+    "meaning": "شصت",
+    "example": "یک دقیقه شصت ثانیه دارد."
+  },
+  {
+    "id": "0ae0807a-50de-55ae-97be-c8ef67ba234e",
+    "sense_id": "c68d8a42-071f-5551-bbec-5fe207092ca0",
+    "language_code": "fa",
+    "meaning": "هرچند؛ اگرچه (رسمی)",
+    "example": "او شغل را پذیرفت، هرچند با کمی تردید."
+  },
+  {
+    "id": "9cad10c6-e493-55c2-a7d1-136adead525d",
+    "sense_id": "78582987-0dc7-583e-a149-d64f0fbf4468",
+    "language_code": "fa",
+    "meaning": "خودتان",
+    "example": "از خودتان با چای پذیرایی کنید."
+  },
+  {
+    "id": "38a1aed3-bc0a-5133-8678-d97c1afd4753",
+    "sense_id": "71d5cc56-7431-5a9b-b559-ad092a7bc656",
+    "language_code": "fa",
+    "meaning": "هفتاد",
+    "example": "پدربزرگم هفتاد سال دارد."
+  },
+  {
+    "id": "72f79d01-2c59-5fc7-b2b8-0c24672ef8b1",
+    "sense_id": "e041e776-78a0-5f62-86e6-d7d19f0189e4",
+    "language_code": "fa",
+    "meaning": "هشتاد",
+    "example": "حد سرعت هشتاد کیلومتر در ساعت است."
+  },
+  {
+    "id": "114dc209-bbcc-5a53-8820-f2d3ca08fd0c",
+    "sense_id": "75990150-418c-5389-b745-4011cd4b785c",
+    "language_code": "fa",
+    "meaning": "نود",
+    "example": "فیلم نود دقیقه طول می‌کشد."
+  },
+  {
+    "id": "bfff3a9e-7ce6-5558-a601-b2a3dcf46413",
+    "sense_id": "6ce9b04b-dd4b-59a3-a669-434241b4b84b",
+    "language_code": "fa",
+    "meaning": "هر کدام که؛ هر ... که",
+    "example": "از هر راهی که دوست داری برو."
+  },
+  {
+    "id": "b38795ee-19e2-5edb-8be2-7d71414b8725",
+    "sense_id": "e5d2654e-141c-5404-b67e-d0c6a1704b1f",
+    "language_code": "fa",
+    "meaning": "هر کدام را که",
+    "example": "می‌توانی هر کدام را که ترجیح می‌دهی برداری."
+  },
+  {
+    "id": "11bf6d5b-e65e-50a7-9459-442ecaa32f05",
+    "sense_id": "6eefe213-51ce-5324-b0c6-90e956883cdd",
+    "language_code": "fa",
+    "meaning": "بر فرازِ؛ بالایِ",
+    "example": "پرچم بر فراز برج در اهتزاز است."
+  },
+  {
+    "id": "801c7a30-83f1-542e-beec-6fdea0d39e9f",
+    "sense_id": "1f1c28f6-205a-53cb-bbc1-6af509c74b94",
+    "language_code": "fa",
+    "meaning": "حدودِ؛ تقریباً (برای تاریخ)",
+    "example": "کلیسا حدود سال ۱۲۰۰ ساخته شده است."
+  },
+  {
+    "id": "11ebd574-9d05-502c-b785-a2530dfe2c6b",
+    "sense_id": "3a2bb162-8fd4-568d-a5a0-d81b22eb75eb",
+    "language_code": "fa",
+    "meaning": "مبادا که (رسمی/ادبی)",
+    "example": "آدرس را نوشت، مبادا فراموشش کند."
+  },
+  {
+    "id": "17506ffd-7aa4-51cd-a4d8-af91e818b099",
+    "sense_id": "e76f827f-f788-5e36-b99b-e4c823ecc649",
+    "language_code": "fa",
+    "meaning": "به جز؛ مگر اینکه",
+    "example": "اگر مشکلی پیش نیاید، ظهر می‌رسیم."
+  },
+  {
+    "id": "f904da89-9e1a-5a97-ae0a-91f674573b8a",
+    "sense_id": "cde4f1b5-4a40-5f1b-8c3a-4c8445c82a4e",
+    "language_code": "fa",
+    "meaning": "به هر کس که",
+    "example": "کلید را به هر کس که اعتماد داری بده."
   }
 ]

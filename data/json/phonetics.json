@@ -123610,5 +123610,875 @@
     "variant": "us",
     "ipa": "ˈʃɑrlətən",
     "audio_url": "https://audio.openjam.amirj4m.com/us/charlatan.mp3"
+  },
+  {
+    "word_id": "38fca0ef-86f8-5c6f-a42a-0a1cbc53f083",
+    "variant": "us",
+    "ipa": "ðə",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/the.mp3"
+  },
+  {
+    "word_id": "ced84b84-69d8-55e9-a98b-120831744b31",
+    "variant": "us",
+    "ipa": "tu",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/to.mp3"
+  },
+  {
+    "word_id": "a3a5dd9c-a0e1-5099-b1a9-aae5431f0c09",
+    "variant": "us",
+    "ipa": "ænd",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/and.mp3"
+  },
+  {
+    "word_id": "350c90b2-3613-5b59-8eee-82519cffb635",
+    "variant": "us",
+    "ipa": "əv",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/of.mp3"
+  },
+  {
+    "word_id": "6989875a-3993-5bc1-92b1-7ebab00bb444",
+    "variant": "us",
+    "ipa": "ə",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/a.mp3"
+  },
+  {
+    "word_id": "e029e2d4-5c0a-5651-83b4-6617a7151b18",
+    "variant": "us",
+    "ipa": "aɪ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/i.mp3"
+  },
+  {
+    "word_id": "7da28552-952b-5a97-bc4b-ad73b7fdc569",
+    "variant": "us",
+    "ipa": "ɪz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/is.mp3"
+  },
+  {
+    "word_id": "ab31aa9b-aa9e-5da0-b200-957b4f591437",
+    "variant": "us",
+    "ipa": "fɔr",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/for.mp3"
+  },
+  {
+    "word_id": "aa1d3a52-cc9e-50ff-be32-8769d3b6b81b",
+    "variant": "us",
+    "ipa": "ðæt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/that.mp3"
+  },
+  {
+    "word_id": "d68c4b8b-27a6-5887-b270-1e31671551b3",
+    "variant": "us",
+    "ipa": "ju",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/you.mp3"
+  },
+  {
+    "word_id": "f970f307-6106-58a8-bcf2-cf4242631f8f",
+    "variant": "us",
+    "ipa": "wɪð",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/with.mp3"
+  },
+  {
+    "word_id": "a6e20b66-c455-5390-8ec9-184f4e75db5f",
+    "variant": "us",
+    "ipa": "ðɪs",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/this.mp3"
+  },
+  {
+    "word_id": "7fdb4e76-87ac-52ee-9507-3311c62b511a",
+    "variant": "us",
+    "ipa": "wʌz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/was.mp3"
+  },
+  {
+    "word_id": "d0808c7f-55fd-53fc-91e9-7252deab7ebe",
+    "variant": "us",
+    "ipa": "æz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/as.mp3"
+  },
+  {
+    "word_id": "998e0c73-04d5-5ba4-ab52-72490e271838",
+    "variant": "us",
+    "ipa": "æt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/at.mp3"
+  },
+  {
+    "word_id": "df1ffdfe-28f3-56f1-959f-a4cd61db6f3a",
+    "variant": "us",
+    "ipa": "baɪ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/by.mp3"
+  },
+  {
+    "word_id": "93302b7c-a19b-5d7f-a282-3bb427af0b8e",
+    "variant": "us",
+    "ipa": "frʌm",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/from.mp3"
+  },
+  {
+    "word_id": "1efa991f-d560-5c3e-b9ee-768b83f446f1",
+    "variant": "us",
+    "ipa": "maɪ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/my.mp3"
+  },
+  {
+    "word_id": "7309fd11-af66-58c9-bcd4-e850fe4e1c61",
+    "variant": "us",
+    "ipa": "wi",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/we.mp3"
+  },
+  {
+    "word_id": "9ff38831-24a5-54c2-b834-10da04ed6306",
+    "variant": "us",
+    "ipa": "æn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/an.mp3"
+  },
+  {
+    "word_id": "eef8c974-7717-5b80-be08-09e4bda112f4",
+    "variant": "us",
+    "ipa": "jʊr",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/your.mp3"
+  },
+  {
+    "word_id": "fe469953-8dad-50ea-8fe8-fa3e886c7e43",
+    "variant": "us",
+    "ipa": "hɪz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/his.mp3"
+  },
+  {
+    "word_id": "7e8db6fc-c588-54a3-9d62-e91c36c1ee17",
+    "variant": "us",
+    "ipa": "ðeɪ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/they.mp3"
+  },
+  {
+    "word_id": "edce2f6a-ae7c-59c5-aa22-f79160cb2690",
+    "variant": "us",
+    "ipa": "ɪf",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/if.mp3"
+  },
+  {
+    "word_id": "1a6a7ee2-257a-5595-9d25-0b9615b5ae34",
+    "variant": "us",
+    "ipa": "ʌp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/up.mp3"
+  },
+  {
+    "word_id": "6835690b-9366-5c28-90de-864894636eb8",
+    "variant": "us",
+    "ipa": "wʌt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/what.mp3"
+  },
+  {
+    "word_id": "887cb785-dcc4-5f0d-9bbd-39fcf2059087",
+    "variant": "us",
+    "ipa": "hæz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/has.mp3"
+  },
+  {
+    "word_id": "8345734e-1e9f-54ff-a43d-b84d680f87d8",
+    "variant": "us",
+    "ipa": "wɛn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/when.mp3"
+  },
+  {
+    "word_id": "ca3db8d7-de5e-5ef2-b861-00bb235e9f79",
+    "variant": "us",
+    "ipa": "wɜr",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/were.mp3"
+  },
+  {
+    "word_id": "175f57b3-6ceb-53e4-9305-ece08c8e781d",
+    "variant": "us",
+    "ipa": "hu",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/who.mp3"
+  },
+  {
+    "word_id": "9b05943e-25e1-5e79-bf6d-98481e5d56b2",
+    "variant": "us",
+    "ipa": "hæd",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/had.mp3"
+  },
+  {
+    "word_id": "25a2b84b-f71b-5ca0-aca8-8379d5758136",
+    "variant": "us",
+    "ipa": "ðɛr",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/their.mp3"
+  },
+  {
+    "word_id": "18884409-8a53-5a88-9abf-acf65ab90da1",
+    "variant": "us",
+    "ipa": "ðɛr",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/there.mp3"
+  },
+  {
+    "word_id": "c7b7ba5b-80dd-5007-a604-2d95e229db42",
+    "variant": "us",
+    "ipa": "hɜr",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/her.mp3"
+  },
+  {
+    "word_id": "9d3dd77e-62a1-5c45-96b3-63e68b17f6a8",
+    "variant": "us",
+    "ipa": "wɪtʃ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/which.mp3"
+  },
+  {
+    "word_id": "bac89bae-c2bc-5bb1-a924-c7fbdb34bb91",
+    "variant": "us",
+    "ipa": "bɪn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/been.mp3"
+  },
+  {
+    "word_id": "20059a7d-d87e-5df7-bb34-cf78e4c61f93",
+    "variant": "us",
+    "ipa": "wʊd",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/would.mp3"
+  },
+  {
+    "word_id": "c7fc1adc-cf3c-5ee0-8d17-c701ca4908db",
+    "variant": "us",
+    "ipa": "ʃi",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/she.mp3"
+  },
+  {
+    "word_id": "1fd26da2-7154-51ec-beed-8812b96f406a",
+    "variant": "us",
+    "ipa": "haʊ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/how.mp3"
+  },
+  {
+    "word_id": "bf7b6f3b-0b58-5686-be06-e30a754ee0fa",
+    "variant": "us",
+    "ipa": "sʌm",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/some.mp3"
+  },
+  {
+    "word_id": "bd77d058-f150-5b69-8f11-af189bb7da27",
+    "variant": "us",
+    "ipa": "ðɛm",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/them.mp3"
+  },
+  {
+    "word_id": "40d5a182-4e7a-5b23-ae56-bb8b73b64cea",
+    "variant": "us",
+    "ipa": "ɪts",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/its.mp3"
+  },
+  {
+    "word_id": "181b8e8c-189b-5407-9d0e-ef344347b861",
+    "variant": "us",
+    "ipa": "aʊr",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/our.mp3"
+  },
+  {
+    "word_id": "97e7a371-de42-5622-9603-eb01b76e5a6b",
+    "variant": "us",
+    "ipa": "ðæn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/than.mp3"
+  },
+  {
+    "word_id": "205eca3c-eba3-561a-8719-dde613d3caf6",
+    "variant": "us",
+    "ipa": "hɪm",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/him.mp3"
+  },
+  {
+    "word_id": "981e7c0b-b5a9-540c-ad62-9ca27c47caf9",
+    "variant": "us",
+    "ipa": "ˈɪntu",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/into.mp3"
+  },
+  {
+    "word_id": "45c591f8-361d-5f4f-a7f4-a164eb8bd82a",
+    "variant": "us",
+    "ipa": "tu",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/two.mp3"
+  },
+  {
+    "word_id": "e9261029-84e4-57d8-8133-8f9b2025fbf3",
+    "variant": "us",
+    "ipa": "kʊd",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/could.mp3"
+  },
+  {
+    "word_id": "ba01a79a-3b3a-5060-b234-d33e643bfb7d",
+    "variant": "us",
+    "ipa": "ðiz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/these.mp3"
+  },
+  {
+    "word_id": "2c5f0ed8-0514-59b2-bad8-bd52bb37e8a8",
+    "variant": "us",
+    "ipa": "ʌs",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/us.mp3"
+  },
+  {
+    "word_id": "cac058c0-bffe-5fa7-b938-a76918338417",
+    "variant": "us",
+    "ipa": "bɪˈkɔz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/because.mp3"
+  },
+  {
+    "word_id": "93f4cf88-b5a4-573f-8de7-72413a942f88",
+    "variant": "us",
+    "ipa": "wɛr",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/where.mp3"
+  },
+  {
+    "word_id": "367582fd-ed38-557f-a29c-1728cb3d54bd",
+    "variant": "us",
+    "ipa": "ʃʊd",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/should.mp3"
+  },
+  {
+    "word_id": "60617907-f2f0-58a5-8ad0-3e3f16fd1b4b",
+    "variant": "us",
+    "ipa": "dɪd",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/did.mp3"
+  },
+  {
+    "word_id": "d5dc5da3-0b10-5abc-98e8-e966d2acaed0",
+    "variant": "us",
+    "ipa": "waɪ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/why.mp3"
+  },
+  {
+    "word_id": "54c5203e-9068-598c-a1b2-a8ff6d6d4e94",
+    "variant": "us",
+    "ipa": "ðoʊz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/those.mp3"
+  },
+  {
+    "word_id": "e148e903-ce20-58f5-8bab-efa3c56710b2",
+    "variant": "us",
+    "ipa": "θru",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/through.mp3"
+  },
+  {
+    "word_id": "5fb86b65-3db3-5c72-ab15-2f19ad6c0723",
+    "variant": "us",
+    "ipa": "waɪl",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/while.mp3"
+  },
+  {
+    "word_id": "5fc1059d-756d-50be-8583-bff9bfd1c5af",
+    "variant": "us",
+    "ipa": "ˈsʌmθɪŋ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/something.mp3"
+  },
+  {
+    "word_id": "ab61242b-c233-5b65-9677-0659bbba4c3f",
+    "variant": "us",
+    "ipa": "æm",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/am.mp3"
+  },
+  {
+    "word_id": "f202116c-a8f8-5037-b196-61c2dd16dbd7",
+    "variant": "us",
+    "ipa": "θri",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/three.mp3"
+  },
+  {
+    "word_id": "5ccbea12-7040-52de-8312-2506eb0358dc",
+    "variant": "us",
+    "ipa": "sɪns",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/since.mp3"
+  },
+  {
+    "word_id": "3746f673-bb44-5268-9229-12a6b3abbbc8",
+    "variant": "us",
+    "ipa": "dʌz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/does.mp3"
+  },
+  {
+    "word_id": "244ce420-e3c7-5271-9396-33c0e47a19ce",
+    "variant": "us",
+    "ipa": "ˈʌndər",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/under.mp3"
+  },
+  {
+    "word_id": "156bcf90-ef49-56c5-981d-c7fddcec7653",
+    "variant": "us",
+    "ipa": "ˈdʊrɪŋ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/during.mp3"
+  },
+  {
+    "word_id": "425d3c31-68da-50ab-8f2a-aec1ef91c327",
+    "variant": "us",
+    "ipa": "wɪˈðaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/without.mp3"
+  },
+  {
+    "word_id": "b1e9eed0-1cb6-546f-b93f-b8e22848a862",
+    "variant": "us",
+    "ipa": "əˈɡɛnst",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/against.mp3"
+  },
+  {
+    "word_id": "8a8f22a9-3c77-5d13-a182-756c10d1116f",
+    "variant": "us",
+    "ipa": "ənˈtɪl",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/until.mp3"
+  },
+  {
+    "word_id": "a0ec65c4-5935-55ac-bed0-1d350657219b",
+    "variant": "us",
+    "ipa": "ˈduɪŋ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/doing.mp3"
+  },
+  {
+    "word_id": "6e2b6820-bcda-5817-9b42-f670a53642fe",
+    "variant": "us",
+    "ipa": "ˈhævɪŋ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/having.mp3"
+  },
+  {
+    "word_id": "f9ff30ed-1ab6-53d8-b313-3ae09f2e5adb",
+    "variant": "us",
+    "ipa": "dʌn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/done.mp3"
+  },
+  {
+    "word_id": "ed8cfcbd-4c72-517c-bf82-6943d4bd4670",
+    "variant": "us",
+    "ipa": "ˈɛniˌθɪŋ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/anything.mp3"
+  },
+  {
+    "word_id": "bf893b15-22fa-51b6-bb83-255288c749f0",
+    "variant": "us",
+    "ipa": "ˈɛvriˌθɪŋ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/everything.mp3"
+  },
+  {
+    "word_id": "b39979e2-5677-5072-8b93-175ea9b7d627",
+    "variant": "us",
+    "ipa": "ðoʊ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/though.mp3"
+  },
+  {
+    "word_id": "7c01d17e-3b7b-5e14-a722-aa7538d6a484",
+    "variant": "us",
+    "ipa": "jɛs",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/yes.mp3"
+  },
+  {
+    "word_id": "3f2b3241-5fa2-5a2e-866f-3c9ad26064e9",
+    "variant": "us",
+    "ipa": "ˈɛvriˌwʌn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/everyone.mp3"
+  },
+  {
+    "word_id": "3c68120b-a4a8-5fdd-8982-492c6f7fa8fd",
+    "variant": "us",
+    "ipa": "pɜr",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/per.mp3"
+  },
+  {
+    "word_id": "86e1ccd6-53bf-52fe-af95-805e06486a47",
+    "variant": "us",
+    "ipa": "wɪˈðɪn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/within.mp3"
+  },
+  {
+    "word_id": "83bb2903-c1ba-56e5-beab-b9647c4e6cca",
+    "variant": "us",
+    "ipa": "ˈʌðərz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/others.mp3"
+  },
+  {
+    "word_id": "55c0bda7-6f21-5694-b4b6-5b96a53f7887",
+    "variant": "us",
+    "ipa": "ˈɛniˌwʌn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/anyone.mp3"
+  },
+  {
+    "word_id": "f2528d65-ade3-55a4-8bc9-881d992e6d85",
+    "variant": "us",
+    "ipa": "ˈwɛðər",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/whether.mp3"
+  },
+  {
+    "word_id": "edd3e38d-7aa7-53cb-8633-d60e9604a192",
+    "variant": "us",
+    "ipa": "əˈmʌŋ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/among.mp3"
+  },
+  {
+    "word_id": "9a147110-a6ad-5177-9e94-34e79e755ee0",
+    "variant": "us",
+    "ipa": "maɪˈsɛlf",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/myself.mp3"
+  },
+  {
+    "word_id": "4324d3d4-a78b-5e4e-94a2-7efaacd4decd",
+    "variant": "us",
+    "ipa": "jʊrˈsɛlf",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/yourself.mp3"
+  },
+  {
+    "word_id": "100b0a0c-b4d4-5931-93a3-a42ea1126321",
+    "variant": "us",
+    "ipa": "ɔlˈðoʊ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/although.mp3"
+  },
+  {
+    "word_id": "b234453e-49d8-52fe-94ae-8e4f09f99aa6",
+    "variant": "us",
+    "ipa": "sɪks",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/six.mp3"
+  },
+  {
+    "word_id": "052eeb4b-73e1-50f3-9fdc-cfdc13e79b46",
+    "variant": "us",
+    "ipa": "hɪmˈsɛlf",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/himself.mp3"
+  },
+  {
+    "word_id": "ceeb7ad2-8c27-59db-86d3-4351868590da",
+    "variant": "us",
+    "ipa": "ðɛmˈsɛlvz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/themselves.mp3"
+  },
+  {
+    "word_id": "612d09f7-ef7d-5754-8888-981387917c96",
+    "variant": "us",
+    "ipa": "wʌtˈɛvər",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/whatever.mp3"
+  },
+  {
+    "word_id": "321b5c10-1fbf-5655-b0f2-a45807df4370",
+    "variant": "us",
+    "ipa": "əˈpɑn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/upon.mp3"
+  },
+  {
+    "word_id": "55c4bad9-519e-5219-a0ee-3032d5fa968a",
+    "variant": "us",
+    "ipa": "ɪtˈsɛlf",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/itself.mp3"
+  },
+  {
+    "word_id": "97e4b753-b39c-5f0b-9f68-a4c890026909",
+    "variant": "us",
+    "ipa": "ˈsɛvən",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/seven.mp3"
+  },
+  {
+    "word_id": "b8c43ec9-01ff-5b48-b6c1-cdeb160838eb",
+    "variant": "us",
+    "ipa": "wʌnz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/ones.mp3"
+  },
+  {
+    "word_id": "391c93cf-4321-5f10-90ac-9c9ef79473cb",
+    "variant": "us",
+    "ipa": "huz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/whose.mp3"
+  },
+  {
+    "word_id": "eccec379-2ac3-520b-a772-1d4113c9e0d7",
+    "variant": "us",
+    "ipa": "tɔrdz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/towards.mp3"
+  },
+  {
+    "word_id": "a56a5703-9884-5abb-990d-08ec1bfec8cc",
+    "variant": "us",
+    "ipa": "tɛn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/ten.mp3"
+  },
+  {
+    "word_id": "d6f3a98c-6d03-501c-b684-ad2889eb3b3f",
+    "variant": "us",
+    "ipa": "ʃæl",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/shall.mp3"
+  },
+  {
+    "word_id": "d749d1b1-567b-5a0f-b121-0de232a2fa39",
+    "variant": "us",
+    "ipa": "ˈvaɪə",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/via.mp3"
+  },
+  {
+    "word_id": "18f2e1ad-e04e-5166-a13c-f87c35df931d",
+    "variant": "us",
+    "ipa": "haɪ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/hi.mp3"
+  },
+  {
+    "word_id": "81961427-f99e-50e4-b525-5580ef1f27fc",
+    "variant": "us",
+    "ipa": "θruˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/throughout.mp3"
+  },
+  {
+    "word_id": "fb4ad69a-a82b-58dc-9e20-4f38d0b825af",
+    "variant": "us",
+    "ipa": "ənˈlɛs",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/unless.mp3"
+  },
+  {
+    "word_id": "644a90c2-0f28-5393-bd24-36e5a0244322",
+    "variant": "us",
+    "ipa": "hum",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/whom.mp3"
+  },
+  {
+    "word_id": "ee8cf5bf-c48e-51d4-93a3-c08876dcae2c",
+    "variant": "us",
+    "ipa": "ˈɛvriˌbɑdi",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/everybody.mp3"
+  },
+  {
+    "word_id": "d56a40f0-ef46-5513-9f6e-febd96b25d6d",
+    "variant": "us",
+    "ipa": "hərˈsɛlf",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/herself.mp3"
+  },
+  {
+    "word_id": "3f12596e-3f52-570b-a06f-80f83a367fb5",
+    "variant": "us",
+    "ipa": "nɔr",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/nor.mp3"
+  },
+  {
+    "word_id": "a9d9349b-739e-5667-8275-6cf03ba737b5",
+    "variant": "us",
+    "ipa": "ˈɑntu",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/onto.mp3"
+  },
+  {
+    "word_id": "edd391bc-751d-53b4-aed3-c55f2f944288",
+    "variant": "us",
+    "ipa": "jʊrz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/yours.mp3"
+  },
+  {
+    "word_id": "44826d43-01ca-50e6-a716-e05ce24932ab",
+    "variant": "us",
+    "ipa": "tɔrd",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/toward.mp3"
+  },
+  {
+    "word_id": "e3a589a3-6571-5235-a856-96ee54a17278",
+    "variant": "us",
+    "ipa": "rɪˈɡɑrdɪŋ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/regarding.mp3"
+  },
+  {
+    "word_id": "11a78e7d-9f82-5ffb-bf04-ae02630bab7a",
+    "variant": "us",
+    "ipa": "ˈtwɛnti",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/twenty.mp3"
+  },
+  {
+    "word_id": "a1e1f88a-a5a9-5a4c-9b87-0a5569e5aa31",
+    "variant": "us",
+    "ipa": "kənˈsɪdərɪŋ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/considering.mp3"
+  },
+  {
+    "word_id": "b5cd306a-cb26-5d0c-af99-ed7d123ab3b2",
+    "variant": "us",
+    "ipa": "ˈθaʊzənd",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/thousand.mp3"
+  },
+  {
+    "word_id": "3b77ba8c-c617-567e-81fd-6bde7f444224",
+    "variant": "us",
+    "ipa": "wɛnˈɛvər",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/whenever.mp3"
+  },
+  {
+    "word_id": "5f72d7e9-d882-503f-a200-c2b4b95871c1",
+    "variant": "us",
+    "ipa": "aʊrˈsɛlvz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/ourselves.mp3"
+  },
+  {
+    "word_id": "d3111463-b25f-5805-9b1c-cf7d1eab79c8",
+    "variant": "us",
+    "ipa": "ˈɛniˌbɑdi",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/anybody.mp3"
+  },
+  {
+    "word_id": "7a3af19a-35b3-5053-90ac-e5bef858725b",
+    "variant": "us",
+    "ipa": "əˈlɔŋˈsaɪd",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/alongside.mp3"
+  },
+  {
+    "word_id": "e08a1d3b-26ef-5de8-b555-8a2390bd2ece",
+    "variant": "us",
+    "ipa": "huˈɛvər",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/whoever.mp3"
+  },
+  {
+    "word_id": "18636230-68be-59fc-9a7a-009bd3d23220",
+    "variant": "us",
+    "ipa": "wɛrˈæz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/whereas.mp3"
+  },
+  {
+    "word_id": "772081ac-c399-5b7b-ab50-275b9a367ae6",
+    "variant": "us",
+    "ipa": "ˈθɜrti",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/thirty.mp3"
+  },
+  {
+    "word_id": "c580b95a-f0f0-55b9-86ac-173f6a274719",
+    "variant": "us",
+    "ipa": "ɔt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/ought.mp3"
+  },
+  {
+    "word_id": "e6196407-2e75-5a0c-bd99-c807db1d5e28",
+    "variant": "us",
+    "ipa": "twɛlv",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/twelve.mp3"
+  },
+  {
+    "word_id": "fe252398-4022-5fd8-bfe1-7263529ec38d",
+    "variant": "us",
+    "ipa": "ˈvɜrsəs",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/versus.mp3"
+  },
+  {
+    "word_id": "695013c8-8182-5934-8440-edfc97a4e64d",
+    "variant": "us",
+    "ipa": "əˈmʌŋst",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/amongst.mp3"
+  },
+  {
+    "word_id": "80334368-a0df-5f44-aa10-01f73d6d15e0",
+    "variant": "us",
+    "ipa": "kənˈsɜrnɪŋ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/concerning.mp3"
+  },
+  {
+    "word_id": "36f2f947-6a5e-5a30-9fa3-2ec710f15216",
+    "variant": "us",
+    "ipa": "ˈfjuər",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/fewer.mp3"
+  },
+  {
+    "word_id": "973f0722-df7b-5c9d-a6b6-13567a45aee2",
+    "variant": "us",
+    "ipa": "bɪˈsaɪd",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/beside.mp3"
+  },
+  {
+    "word_id": "3a6b0351-aa56-5ee3-8d5b-0c8ab65a4334",
+    "variant": "us",
+    "ipa": "aʊrz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/ours.mp3"
+  },
+  {
+    "word_id": "d903c595-6cc8-5db2-9865-0476a88f5aee",
+    "variant": "us",
+    "ipa": "ɪˈlɛvən",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/eleven.mp3"
+  },
+  {
+    "word_id": "8b690079-65b5-52cb-ad25-d309e19379bf",
+    "variant": "us",
+    "ipa": "ˌʌndərˈniθ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/underneath.mp3"
+  },
+  {
+    "word_id": "c6d0b51f-823f-5be1-812d-383d48586b32",
+    "variant": "us",
+    "ipa": "ˈmaɪnəs",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/minus.mp3"
+  },
+  {
+    "word_id": "903f93b6-218a-5082-a1d3-72fc0704ac60",
+    "variant": "us",
+    "ipa": "hɜrz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/hers.mp3"
+  },
+  {
+    "word_id": "0f7c73d6-eb87-546e-b38d-eb2442b164e0",
+    "variant": "us",
+    "ipa": "ðɛrz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/theirs.mp3"
+  },
+  {
+    "word_id": "9afee232-8cb6-532f-8ce9-eb970de61de0",
+    "variant": "us",
+    "ipa": "əˈmɪd",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/amid.mp3"
+  },
+  {
+    "word_id": "946cad5b-282a-5534-a730-a84e2729ec2b",
+    "variant": "us",
+    "ipa": "ˈsɪksti",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/sixty.mp3"
+  },
+  {
+    "word_id": "fae4153b-3c25-52e9-a517-e6f0838b6d44",
+    "variant": "us",
+    "ipa": "ɔlˈbiɪt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/albeit.mp3"
+  },
+  {
+    "word_id": "e3335a75-41c4-562d-aa97-05d8d77f1016",
+    "variant": "us",
+    "ipa": "jʊrˈsɛlvz",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/yourselves.mp3"
+  },
+  {
+    "word_id": "099b1d6f-afad-528c-a258-52aaf082e63f",
+    "variant": "us",
+    "ipa": "ˈsɛvənti",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/seventy.mp3"
+  },
+  {
+    "word_id": "ec8f4386-4951-55e7-bdf6-afc4ad7f5c3d",
+    "variant": "us",
+    "ipa": "ˈeɪti",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/eighty.mp3"
+  },
+  {
+    "word_id": "5427b83f-71c4-5a6e-9b73-790b524b7ac9",
+    "variant": "us",
+    "ipa": "ˈnaɪnti",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/ninety.mp3"
+  },
+  {
+    "word_id": "07f6906c-c500-50b2-be72-6b7f5f6b348c",
+    "variant": "us",
+    "ipa": "wɪtʃˈɛvər",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/whichever.mp3"
+  },
+  {
+    "word_id": "921d3859-10ef-5778-ad23-a087c907bf64",
+    "variant": "us",
+    "ipa": "əˈtɑp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/atop.mp3"
+  },
+  {
+    "word_id": "3ad692f9-76cc-552f-b335-54f5cff166b4",
+    "variant": "us",
+    "ipa": "ˈsɜrkə",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/circa.mp3"
+  },
+  {
+    "word_id": "5313986f-61df-53cf-96c7-30050307da87",
+    "variant": "us",
+    "ipa": "lɛst",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/lest.mp3"
+  },
+  {
+    "word_id": "f5d99233-fde9-5e31-8971-5fec03366b8d",
+    "variant": "us",
+    "ipa": "ˈbɑrɪŋ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/barring.mp3"
+  },
+  {
+    "word_id": "3e89a62d-61bc-53cf-94a7-ab826fe1c822",
+    "variant": "us",
+    "ipa": "humˈɛvər",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/whomever.mp3"
   }
 ]
