@@ -248,7 +248,7 @@ def main() -> None:
             lc_counts[key] = lc_counts.get(key, 0) + 1
     meta = [
         ("schema_version", "1.0.0"),
-        ("dataset_version", "0.8.4"),
+        ("dataset_version", "0.8.5"),
         ("license", "MIT"),
         ("homepage", "https://github.com/amirj4m/openjam"),
         (
