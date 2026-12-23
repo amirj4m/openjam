@@ -40442,7 +40442,7 @@
   {
     "form": "wove",
     "word_id": "e2278c56-f048-5463-a27f-7951e66ffff0",
-    "form_type": "non_3rd_present"
+    "form_type": "past"
   },
   {
     "form": "weaving",
@@ -83853,5 +83853,420 @@
     "form": "ossifies",
     "word_id": "22937d7e-d364-582a-a73a-4b39301f6d95",
     "form_type": "3rd_present"
+  },
+  {
+    "form": "had",
+    "word_id": "b15f4d2c-2d23-51a2-a087-75ea389f7376",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "made",
+    "word_id": "a19440ae-1de5-543f-8beb-f1007a93ebb2",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "said",
+    "word_id": "080caf5a-e085-5c76-8beb-6a9ca2fee98f",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "felt",
+    "word_id": "3de5e858-10bf-55bf-86dc-b75fb413d44e",
+    "form_type": "past"
+  },
+  {
+    "form": "kept",
+    "word_id": "47b1c1d9-ba7b-5f0b-93b7-6cab74be9088",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "left",
+    "word_id": "1516e4cb-9c77-52e8-bf0d-ff4a0a072608",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "meant",
+    "word_id": "3ea86c01-5905-548d-b771-58c54d8a9473",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "paid",
+    "word_id": "0a741e6a-9424-53d2-a81c-bf1085a3b00f",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "lost",
+    "word_id": "99f370cf-d64a-5130-aeda-354f7f816826",
+    "form_type": "past"
+  },
+  {
+    "form": "won",
+    "word_id": "90f30c8a-57e6-5802-8001-a534bd746b46",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "understood",
+    "word_id": "6246951d-9ca5-5a33-ba76-57c1f09da583",
+    "form_type": "past"
+  },
+  {
+    "form": "bought",
+    "word_id": "e7ca67b9-048f-595c-9c03-0af6750f9b9d",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "dealt",
+    "word_id": "3ec9c1cc-63c1-5ca5-9b1f-439eb6d11294",
+    "form_type": "past"
+  },
+  {
+    "form": "held",
+    "word_id": "a4050ef2-6832-5e52-8fbd-2bbd9a6fd740",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "led",
+    "word_id": "e700087e-1388-58ea-aca6-230c935e4397",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "sent",
+    "word_id": "da37cea6-0170-56ec-ba58-e4ae8d76755f",
+    "form_type": "past"
+  },
+  {
+    "form": "built",
+    "word_id": "4969a11a-57e9-5362-8a55-a683f842fbe3",
+    "form_type": "past"
+  },
+  {
+    "form": "spent",
+    "word_id": "2a6d53e6-e063-5c81-aed6-b8394b4df7bf",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "focused",
+    "word_id": "770eee16-768d-577e-8429-2ac9223ce267",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "sold",
+    "word_id": "a436b193-59ee-5c64-9aae-4c9a6295be33",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "dreamed",
+    "word_id": "fa7cf88a-8521-5a8c-a269-b17e87846106",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "sat",
+    "word_id": "25c696fd-088e-5799-8480-9695e4304e9f",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "lied",
+    "word_id": "247842bf-6e6c-54d9-97c0-6a2e9243cbae",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "wound",
+    "word_id": "64ed595f-1ab9-5c1e-9679-399b47e7aed2",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "proved",
+    "word_id": "6fd9603e-eb7f-5689-9f42-a67b9b0fd41f",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "stuck",
+    "word_id": "b82ced8b-b2af-54ee-a822-fc7866a6b693",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "waked",
+    "word_id": "6b0bb92a-d439-556c-a76e-0f05af9e1a0b",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "struck",
+    "word_id": "c56aa35b-9582-59c8-bfaa-440f559c3c70",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "hung",
+    "word_id": "af8ab4cc-e869-50f4-95c7-f49b3c47e540",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "burned",
+    "word_id": "e75b2f51-2b63-5dec-9153-06de8660f0d5",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "fed",
+    "word_id": "8655b5cd-551f-54fe-be02-0bc796cdf548",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "smelt",
+    "word_id": "364ba6f5-01d9-57c9-bd03-1cd79c409e86",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "bound",
+    "word_id": "11811f3d-f79b-5bb3-bcfb-a9d51d3e679c",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "bade",
+    "word_id": "8d146bfc-cfb6-53ab-a452-e86280e8b5c7",
+    "form_type": "past"
+  },
+  {
+    "form": "smoothed",
+    "word_id": "44e7d8d1-e1d2-565d-bf8c-35469945fa2d",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "spun",
+    "word_id": "4390e76e-2bd1-5428-a4df-4ec70f677d20",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "slid",
+    "word_id": "8a90adba-10c3-5cf2-b75e-35cbd893e79f",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "equipped",
+    "word_id": "5c74eee6-b8e4-5ee0-8246-f1aaa16187d2",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "over-came",
+    "word_id": "ccf16a44-ef54-556e-9032-e8928d381c68",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "leant",
+    "word_id": "06eba9dd-33fa-52aa-be2b-fb431ab83998",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "dived",
+    "word_id": "76822d94-2b9f-5e01-8012-f8187e05cf4f",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "bled",
+    "word_id": "9360bbca-01f5-5989-acd2-7371d69e3a0d",
+    "form_type": "past"
+  },
+  {
+    "form": "fled",
+    "word_id": "aeca3ebd-cc91-5326-9aaf-1bf84307c515",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "echoed",
+    "word_id": "ef56c5d6-aac8-5092-ae2d-cfae8519cb33",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "off set",
+    "word_id": "81d4365f-5121-5752-9338-8063af7b9d82",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "off-set",
+    "word_id": "81d4365f-5121-5752-9338-8063af7b9d82",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "swept",
+    "word_id": "8a4dc7f0-eaa2-55c4-922b-2c93ebdf04fe",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "blent",
+    "word_id": "ed40f2d8-172c-5a2b-a8f9-4d4fb7850786",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "ground",
+    "word_id": "2aa420fb-89c8-5b8e-92ce-3273362b7904",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "leapt",
+    "word_id": "740fbb64-0ec1-5c75-b3f3-7141142f0069",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "lent",
+    "word_id": "6a7b307c-fb66-5c45-9f7e-a80edc86fff3",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "rebuilt",
+    "word_id": "6aba40d1-8d32-5cd7-a7cb-801530476203",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "fulfilled",
+    "word_id": "f7d6ac70-7bff-5a2d-9e2f-61b311e3821e",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "spat",
+    "word_id": "d18316b5-c5d3-5f52-828f-ffd0240925db",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "crept",
+    "word_id": "9a30f622-c3a3-5cb6-9ccc-6d0c9e6682f0",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "shaved",
+    "word_id": "a057b9bb-8a14-558a-a6df-bc3441820a2f",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "spoilt",
+    "word_id": "190d0428-29cc-535b-8bd1-e595d4c3f7fe",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "thrived",
+    "word_id": "71fbf86b-e7b7-53b3-a2bb-995f6f58021d",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "pled",
+    "word_id": "704cfe9e-eafe-53a6-89b1-c26fbb434a0e",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "repaid",
+    "word_id": "a3c574b4-99e0-5c55-9868-477f709427ee",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "abided",
+    "word_id": "1caef584-aa12-5c26-bc4b-4bf421d6b28c",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "abode",
+    "word_id": "1caef584-aa12-5c26-bc4b-4bf421d6b28c",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "dwelt",
+    "word_id": "2483116d-ac50-5a29-915f-9a4b45d9237f",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "clung",
+    "word_id": "2da313a9-e374-5ca1-8d29-5c98a723b810",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "rethought",
+    "word_id": "7a98b302-74ec-5def-9d8b-6a1e5fb82524",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "wept",
+    "word_id": "0e776c34-0439-52ae-93c6-fe0e03427611",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "withheld",
+    "word_id": "90eb6049-6889-5454-9182-7c29258c774a",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "flung",
+    "word_id": "150f47dd-3851-5f5f-9a53-675422777e4c",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "knelt",
+    "word_id": "babbb86d-a738-592f-a0b9-659323566f28",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "staved",
+    "word_id": "4e0164f9-6cf8-525b-a8fd-4f163e111ba3",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "hove",
+    "word_id": "8f43ea76-e044-5ab7-bdc2-fcfa3d81ac5b",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "refuelled",
+    "word_id": "118a3b17-edba-56c1-b5a4-2bf7f41550c2",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "re-installed",
+    "word_id": "86c443ef-076b-5fa3-8ef0-58d8d317236d",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "wrung",
+    "word_id": "c73b503d-da8b-5cd2-89f7-b2248f0d1dde",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "lassoed",
+    "word_id": "998b0459-c130-58d1-b64b-eafa331bbe04",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "lassooed",
+    "word_id": "998b0459-c130-58d1-b64b-eafa331bbe04",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "boded",
+    "word_id": "b3b2ae10-7926-5990-85d3-806520f096ef",
+    "form_type": "past"
+  },
+  {
+    "form": "retold",
+    "word_id": "138a0f8e-0684-5c8c-ba99-1ba2f62da7da",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "rent",
+    "word_id": "91de6286-ecfb-532c-bfe9-835d506e7a1d",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "chid",
+    "word_id": "df70099b-16e1-50d3-a141-931d227b9ea4",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "chided",
+    "word_id": "df70099b-16e1-50d3-a141-931d227b9ea4",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "foretold",
+    "word_id": "196713fa-2e77-5824-9b94-2d87f34154d0",
+    "form_type": "past_participle"
+  },
+  {
+    "form": "girt",
+    "word_id": "478cd0c7-db7c-57ee-8e13-8daf2cf76886",
+    "form_type": "past"
   }
 ]

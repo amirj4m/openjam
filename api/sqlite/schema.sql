@@ -78,7 +78,7 @@ CREATE TABLE IF NOT EXISTS word_forms (
     word_id     TEXT NOT NULL REFERENCES words(id) ON DELETE CASCADE,
     form_type   TEXT,
     created_at  TEXT NOT NULL DEFAULT (datetime('now')),
-    PRIMARY KEY (form, word_id)
+    PRIMARY KEY (form, word_id, form_type)
 );
 
 CREATE INDEX IF NOT EXISTS idx_word_forms_form    ON word_forms (form);

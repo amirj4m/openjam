@@ -20750,7 +20750,23 @@ INSERT INTO word_phonetics (word_id, variant, ipa, audio_url) VALUES
   ('3ad692f9-76cc-552f-b335-54f5cff166b4', 'us', 'ˈsɜrkə', 'https://audio.openjam.amirj4m.com/us/circa.mp3'),
   ('5313986f-61df-53cf-96c7-30050307da87', 'us', 'lɛst', 'https://audio.openjam.amirj4m.com/us/lest.mp3'),
   ('f5d99233-fde9-5e31-8971-5fec03366b8d', 'us', 'ˈbɑrɪŋ', 'https://audio.openjam.amirj4m.com/us/barring.mp3'),
-  ('3e89a62d-61bc-53cf-94a7-ab826fe1c822', 'us', 'humˈɛvər', 'https://audio.openjam.amirj4m.com/us/whomever.mp3')
+  ('3e89a62d-61bc-53cf-94a7-ab826fe1c822', 'us', 'humˈɛvər', 'https://audio.openjam.amirj4m.com/us/whomever.mp3'),
+  ('44c25e0f-cb79-5f9d-92d9-6fe0c68023c9', 'us', 'ɛls', 'https://audio.openjam.amirj4m.com/us/else.mp3'),
+  ('69715722-be84-5657-9d87-6db2e4704211', 'us', 'wɛrˈbaɪ', 'https://audio.openjam.amirj4m.com/us/whereby.mp3'),
+  ('a7ba726b-91c9-542b-b44b-fbf81ab80428', 'us', 'ˈsisˈfaɪər', 'https://audio.openjam.amirj4m.com/us/ceasefire.mp3'),
+  ('4ab283b1-3e96-55aa-8afb-63cd0742f3d2', 'us', 'ɪˌlumɪˈnɑti', 'https://audio.openjam.amirj4m.com/us/illuminati.mp3'),
+  ('2a0aa9df-cd08-5f3f-8026-7b67aa4bc311', 'us', 'ˌsɛlfpərˈpɛʧuˌeɪtɪŋ', 'https://audio.openjam.amirj4m.com/us/self-perpetuating.mp3'),
+  ('848a6ac2-2624-596a-ba70-84d0eed774e1', 'us', 'pərˈɛnθəsɪs', 'https://audio.openjam.amirj4m.com/us/parenthesis.mp3'),
+  ('92775bb4-2d17-5b0e-87ae-10b1e2857d56', 'us', 'blɑˈzeɪ', 'https://audio.openjam.amirj4m.com/us/blase.mp3'),
+  ('48ca3823-6e8a-5e2c-b949-3991ca7df53a', 'us', 'ˈpɪləri', 'https://audio.openjam.amirj4m.com/us/pillory.mp3'),
+  ('e259316f-88e1-50e7-ab77-787d484665d5', 'us', 'ˌpritərˈnætʃərəl', 'https://audio.openjam.amirj4m.com/us/preternatural.mp3'),
+  ('24219897-76dc-5fcc-99a3-8e3fcaf993f7', 'us', 'ɪnˈsteɪt', 'https://audio.openjam.amirj4m.com/us/instate.mp3'),
+  ('c37c8b55-3753-503d-b831-3707b95e2ab5', 'us', 'ˈzɛnəˌfoʊb', 'https://audio.openjam.amirj4m.com/us/xenophobe.mp3'),
+  ('aa1efba6-9d5f-50f5-97af-410d38849196', 'us', 'ˌhæɡiəˈɡræfɪk', 'https://audio.openjam.amirj4m.com/us/hagiographic.mp3'),
+  ('e1661113-65a0-533f-a3c8-96e8a334a9b8', 'us', 'dɪˈsteɪn', 'https://audio.openjam.amirj4m.com/us/distain.mp3'),
+  ('924c7de0-9a32-5558-829e-95d7352b03eb', 'us', 'sɪˈnɜrdʒɪk', 'https://audio.openjam.amirj4m.com/us/synergic.mp3'),
+  ('c65fc337-c13d-5dd1-be1f-b36161d580df', 'us', 'ˈvæləˌraɪz', 'https://audio.openjam.amirj4m.com/us/valorize.mp3'),
+  ('c7fa9c5f-e220-5afc-8d63-ba1cdc2ab74c', 'us', 'kənˈsɪliəns', 'https://audio.openjam.amirj4m.com/us/consilience.mp3')
 ON CONFLICT (word_id, variant) DO UPDATE SET ipa = excluded.ipa, audio_url = excluded.audio_url;
 
 COMMIT;

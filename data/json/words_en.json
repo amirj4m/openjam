@@ -79701,8 +79701,8 @@
   {
     "id": "7b99e166-6811-5439-83fb-31dc936ad94e",
     "english": "being",
-    "frequency_rank": 5189,
-    "level": "C1",
+    "frequency_rank": 119,
+    "level": "A1",
     "source_list": "wordfreq+wordnet",
     "senses": [
       {
@@ -256561,8 +256561,8 @@
   {
     "id": "f4ef5536-dace-5112-8d4e-0337220cf9fc",
     "english": "are",
-    "frequency_rank": 25664,
-    "level": "C2",
+    "frequency_rank": 19,
+    "level": "A1",
     "source_list": "wordfreq+wordnet",
     "senses": [
       {
@@ -307094,8 +307094,8 @@
         "id": "d1513d9c-16b3-5521-a7f6-e665aa2543b2",
         "part_of_speech": "noun",
         "sense_order": 1,
-        "definition_en": "a dark-skinned member of a race of people living in Australia when Europeans arrived",
-        "example_en": null
+        "definition_en": "(ethnic slur) offensive and dated name for a dark-skinned member of a race of people living in Australia when Europeans arrived",
+        "example_en": "The term abo is now considered an offensive slur in Australia."
       }
     ]
   },
@@ -428383,6 +428383,13 @@
         "sense_order": 2,
         "definition_en": "the 5th letter of the Hebrew alphabet",
         "example_en": "In Hebrew class, he learned that he is the fifth letter of the alphabet."
+      },
+      {
+        "id": "d09028e1-26d4-53ff-8770-7d1032bffca6",
+        "part_of_speech": "pronoun",
+        "sense_order": 1,
+        "definition_en": "used to refer to a man or boy as the subject of a verb",
+        "example_en": "He works in a hospital."
       }
     ]
   },
@@ -434316,6 +434323,318 @@
         "sense_order": 1,
         "definition_en": "the object form of 'whoever', used in formal English",
         "example_en": "Give the key to whomever you trust."
+      }
+    ]
+  },
+  {
+    "id": "44c25e0f-cb79-5f9d-92d9-6fe0c68023c9",
+    "english": "else",
+    "frequency_rank": 412,
+    "level": "A1",
+    "source_list": "curated",
+    "senses": [
+      {
+        "id": "fd5bed1d-33fe-58f7-a476-7ad46fc44ac2",
+        "part_of_speech": "adverb",
+        "sense_order": 1,
+        "definition_en": "in addition; besides; more",
+        "example_en": "Would you like anything else to drink?"
+      },
+      {
+        "id": "d37c9a6f-32d4-513e-9c74-c80eea8a32bc",
+        "part_of_speech": "adverb",
+        "sense_order": 2,
+        "definition_en": "different from the one or ones already mentioned",
+        "example_en": "Everyone else had already left when we arrived."
+      }
+    ]
+  },
+  {
+    "id": "69715722-be84-5657-9d87-6db2e4704211",
+    "english": "whereby",
+    "frequency_rank": 10636,
+    "level": "C2",
+    "source_list": "curated",
+    "senses": [
+      {
+        "id": "8eb5ad18-833b-5b63-b15c-cec410662a6e",
+        "part_of_speech": "adverb",
+        "sense_order": 1,
+        "definition_en": "by or through which (formal; used to introduce the way in which something is done)",
+        "example_en": "They signed an agreement whereby each side would share the costs."
+      }
+    ]
+  },
+  {
+    "id": "a7ba726b-91c9-542b-b44b-fbf81ab80428",
+    "english": "ceasefire",
+    "frequency_rank": 19041,
+    "level": "C2",
+    "source_list": "curated",
+    "senses": [
+      {
+        "id": "fba03a63-4a79-524e-88dc-dbc20e49c968",
+        "part_of_speech": "noun",
+        "sense_order": 1,
+        "definition_en": "a temporary stopping of fighting, agreed to by both sides",
+        "example_en": "The two armies agreed on a ceasefire so that talks could begin."
+      }
+    ]
+  },
+  {
+    "id": "4ab283b1-3e96-55aa-8afb-63cd0742f3d2",
+    "english": "illuminati",
+    "frequency_rank": 25789,
+    "level": "C2",
+    "source_list": "curated",
+    "senses": [
+      {
+        "id": "14f7ef37-e7d5-5487-b6cd-751219567279",
+        "part_of_speech": "noun",
+        "sense_order": 1,
+        "definition_en": "people who claim to have special knowledge or enlightenment, especially members of a secret society",
+        "example_en": "The novel is about a secret group of illuminati who control the banks."
+      }
+    ]
+  },
+  {
+    "id": "2a0aa9df-cd08-5f3f-8026-7b67aa4bc311",
+    "english": "self-perpetuating",
+    "frequency_rank": 29530,
+    "level": "C2",
+    "source_list": "curated",
+    "senses": [
+      {
+        "id": "02d17874-a556-52c7-be5e-8cab8ebbfadf",
+        "part_of_speech": "adjective",
+        "sense_order": 1,
+        "definition_en": "continuing by itself without outside help, in a way that keeps producing the same result",
+        "example_en": "Poverty can become a self-perpetuating cycle."
+      }
+    ]
+  },
+  {
+    "id": "848a6ac2-2624-596a-ba70-84d0eed774e1",
+    "english": "parenthesis",
+    "frequency_rank": 45571,
+    "level": "C2",
+    "source_list": "curated",
+    "senses": [
+      {
+        "id": "bf5df898-653c-5bf6-b670-ffbe37d84f92",
+        "part_of_speech": "noun",
+        "sense_order": 1,
+        "definition_en": "either of two punctuation marks (or) used to enclose textual material",
+        "example_en": "Use a parenthesis to add extra information to a sentence."
+      },
+      {
+        "id": "9cf4fff2-de3c-5ca3-8893-04c46a614ff8",
+        "part_of_speech": "noun",
+        "sense_order": 2,
+        "definition_en": "a message that departs from the main subject",
+        "example_en": "As a parenthesis, let me explain why the plan changed."
+      }
+    ]
+  },
+  {
+    "id": "92775bb4-2d17-5b0e-87ae-10b1e2857d56",
+    "english": "blase",
+    "frequency_rank": 76581,
+    "level": "C2",
+    "source_list": "curated",
+    "senses": [
+      {
+        "id": "3829e05f-5b12-5599-b93b-c1e98ec0f4f2",
+        "part_of_speech": "adjective",
+        "sense_order": 1,
+        "definition_en": "very sophisticated especially because of surfeit; versed in the ways of the world",
+        "example_en": "The blase traveler was unimpressed by yet another famous cathedral."
+      },
+      {
+        "id": "66c45fa6-b183-578f-9d43-f4cfbb999652",
+        "part_of_speech": "adjective",
+        "sense_order": 2,
+        "definition_en": "uninterested because of frequent exposure or indulgence",
+        "example_en": "He grew blase about winning awards."
+      }
+    ]
+  },
+  {
+    "id": "48ca3823-6e8a-5e2c-b949-3991ca7df53a",
+    "english": "pillory",
+    "frequency_rank": 82670,
+    "level": "C2",
+    "source_list": "curated",
+    "senses": [
+      {
+        "id": "92e4fdfc-e6e9-5bb7-b324-6a1285f179ee",
+        "part_of_speech": "noun",
+        "sense_order": 1,
+        "definition_en": "a wooden instrument of punishment on a post with holes for the wrists and neck; offenders were locked in and so exposed to public scorn",
+        "example_en": "Offenders were locked in the pillory in the town square."
+      },
+      {
+        "id": "c4199c35-064d-5bfc-9539-d72497728060",
+        "part_of_speech": "verb",
+        "sense_order": 1,
+        "definition_en": "expose to ridicule or public scorn",
+        "example_en": "The newspapers pillory the minister for his dishonest statement."
+      },
+      {
+        "id": "83d7ae35-f9d6-57b5-b3de-5b848771c693",
+        "part_of_speech": "verb",
+        "sense_order": 2,
+        "definition_en": "punish by putting in a pillory",
+        "example_en": "In those days, the court could pillory a thief for a whole day."
+      }
+    ]
+  },
+  {
+    "id": "e259316f-88e1-50e7-ab77-787d484665d5",
+    "english": "preternatural",
+    "frequency_rank": 84630,
+    "level": "C2",
+    "source_list": "curated",
+    "senses": [
+      {
+        "id": "0d790797-eafc-5587-a2cb-b6beee35311f",
+        "part_of_speech": "adjective",
+        "sense_order": 1,
+        "definition_en": "surpassing the ordinary or normal",
+        "example_en": "Beyond his preternatural affability there is some acid and some steel"
+      },
+      {
+        "id": "ead9fef2-b221-5a59-ba75-16eaa4cb4ddf",
+        "part_of_speech": "adjective",
+        "sense_order": 2,
+        "definition_en": "existing outside of or not in accordance with nature",
+        "example_en": "She seemed to have a preternatural sense of danger."
+      }
+    ]
+  },
+  {
+    "id": "24219897-76dc-5fcc-99a3-8e3fcaf993f7",
+    "english": "instate",
+    "frequency_rank": 86384,
+    "level": "C2",
+    "source_list": "curated",
+    "senses": [
+      {
+        "id": "788e3f69-7116-587d-a70a-ef4beb68b834",
+        "part_of_speech": "verb",
+        "sense_order": 1,
+        "definition_en": "to put someone into an official position or office",
+        "example_en": "The board voted to instate her as the new director."
+      }
+    ]
+  },
+  {
+    "id": "c37c8b55-3753-503d-b831-3707b95e2ab5",
+    "english": "xenophobe",
+    "frequency_rank": 106078,
+    "level": "C2",
+    "source_list": "curated",
+    "senses": [
+      {
+        "id": "de20777c-0ddf-522b-9629-4a0895f9d033",
+        "part_of_speech": "noun",
+        "sense_order": 1,
+        "definition_en": "a person who fears or dislikes people from other countries",
+        "example_en": "He was called a xenophobe after his speech against immigrants."
+      }
+    ]
+  },
+  {
+    "id": "aa1efba6-9d5f-50f5-97af-410d38849196",
+    "english": "hagiographic",
+    "frequency_rank": 140147,
+    "level": "C2",
+    "source_list": "curated",
+    "senses": [
+      {
+        "id": "b50f8f43-ef1e-5fa1-84f3-823d2085f04a",
+        "part_of_speech": "adjective",
+        "sense_order": 1,
+        "definition_en": "relating to hagiography, the writing of the lives of saints",
+        "example_en": "The hagiographic account describes the king as a saint."
+      },
+      {
+        "id": "e6ad9080-16dd-5357-a27f-5647d86c1ce1",
+        "part_of_speech": "adjective",
+        "sense_order": 2,
+        "definition_en": "treating someone as perfect and without faults; too positive and uncritical",
+        "example_en": "The film is a hagiographic portrait of the company's founder."
+      }
+    ]
+  },
+  {
+    "id": "e1661113-65a0-533f-a3c8-96e8a334a9b8",
+    "english": "distain",
+    "frequency_rank": 153919,
+    "level": "C2",
+    "source_list": "curated",
+    "senses": [
+      {
+        "id": "3d17eff6-2295-568d-a915-0ec051f8473e",
+        "part_of_speech": "verb",
+        "sense_order": 1,
+        "definition_en": "(archaic) to stain or dishonor; to disgrace",
+        "example_en": "He would never distain his family's honor by lying."
+      }
+    ]
+  },
+  {
+    "id": "924c7de0-9a32-5558-829e-95d7352b03eb",
+    "english": "synergic",
+    "frequency_rank": 213426,
+    "level": "C2",
+    "source_list": "curated",
+    "senses": [
+      {
+        "id": "e4001f60-ada9-55fd-814c-cdba4ac1a97e",
+        "part_of_speech": "adjective",
+        "sense_order": 1,
+        "definition_en": "working together; producing a combined effect greater than the sum of separate effects",
+        "example_en": "The two drugs have a synergic effect when taken together."
+      }
+    ]
+  },
+  {
+    "id": "c65fc337-c13d-5dd1-be1f-b36161d580df",
+    "english": "valorize",
+    "frequency_rank": 213640,
+    "level": "C2",
+    "source_list": "curated",
+    "senses": [
+      {
+        "id": "aef38ec1-d931-551f-a5ab-53330e082c0a",
+        "part_of_speech": "verb",
+        "sense_order": 1,
+        "definition_en": "to give or assign a value or worth to something",
+        "example_en": "The course teaches students to valorize their own experience."
+      },
+      {
+        "id": "49427ed3-11ca-5956-b3c6-f720b6b69f35",
+        "part_of_speech": "verb",
+        "sense_order": 2,
+        "definition_en": "to raise or maintain the price of a commodity by government action",
+        "example_en": "The government tried to valorize coffee by buying up the surplus."
+      }
+    ]
+  },
+  {
+    "id": "c7fa9c5f-e220-5afc-8d63-ba1cdc2ab74c",
+    "english": "consilience",
+    "frequency_rank": 222424,
+    "level": "C2",
+    "source_list": "curated",
+    "senses": [
+      {
+        "id": "ecd90d2d-adca-5272-b1e5-31b363577331",
+        "part_of_speech": "noun",
+        "sense_order": 1,
+        "definition_en": "the linking together of principles or facts from different fields of knowledge",
+        "example_en": "The book argues for a consilience of science and the humanities."
       }
     ]
   }
