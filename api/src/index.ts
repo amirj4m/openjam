@@ -140,7 +140,7 @@ app.get("/", (c) =>
       "GET /v1/meta",
       "GET /v1/words?level=A1&lang=fa&category=food&limit=100&offset=0",
       "GET /v1/words/:english (resolves inflections via word_forms)",
-      "GET /v1/words/:english/audio?variant=us|uk",
+      "GET /v1/words/:english/audio?variant=us",
       "GET /v1/words/:english/translations/:lang",
       "GET /v1/lookup?q=ran  (form -> lemma)",
       "GET /v1/random?level=B1&lang=fa&category=food",
@@ -322,7 +322,7 @@ app.get("/v1/words", async (c) => {
          FROM word_senses s
          CROSS JOIN sense_translations t ON t.sense_id = s.id
          WHERE s.word_id IN (${placeholders}) AND t.language_code = ?
-         ORDER BY s.part_of_speech, s.sense_order`,
+         ORDER BY s.sense_order, s.part_of_speech, s.id`,
       )
       .bind(...ids, lang)
       .all<{
@@ -362,6 +362,13 @@ app.get("/v1/words", async (c) => {
 });
 
 // Helper: full word payload (used by /v1/words/:english and /v1/random)
+//
+// Sense ordering contract (all endpoints): a word's senses are ordered by
+// sense_order first -- the dataset's curated per-part-of-speech primacy, so
+// a word's primary sense (sense_order 1, e.g. the pronoun sense of `he`)
+// leads the payload -- with part_of_speech and id as stable fallbacks.
+// (Before stage 8 the API ordered by part_of_speech first, which buried
+// curated primary senses behind alphabetical POS groups.)
 async function fetchWordPayload(db: D1Database, english: string) {
   const word = await db
     .prepare(
@@ -382,7 +389,7 @@ async function fetchWordPayload(db: D1Database, english: string) {
       `SELECT id, part_of_speech, sense_order, definition_en, example_en
        FROM word_senses
        WHERE word_id = ?
-       ORDER BY part_of_speech, sense_order`,
+       ORDER BY sense_order, part_of_speech, id`,
     )
     .bind(word.id)
     .all<{
@@ -523,7 +530,7 @@ app.get("/v1/lookup", async (c) => {
   });
 });
 
-// --- /v1/words/:english/audio?variant=us|uk ---
+// --- /v1/words/:english/audio?variant=us (uk is not offered; it 404s) ---
 // 302 redirects to the MP3 on R2. Lets apps use <audio src="..."> directly
 // without doing a JSON fetch first.
 app.get("/v1/words/:english/audio", async (c) => {
@@ -559,7 +566,7 @@ app.get("/v1/words/:english/translations/:lang", async (c) => {
        JOIN word_senses s ON s.word_id = w.id
        JOIN sense_translations t ON t.sense_id = s.id
        WHERE w.english = ? AND t.language_code = ?
-       ORDER BY s.part_of_speech, s.sense_order`,
+       ORDER BY s.sense_order, s.part_of_speech, s.id`,
     )
     .bind(english, lang)
     .all();
@@ -877,7 +884,7 @@ app.get("/v1/categories/:slug/words", async (c) => {
          FROM word_senses s
          CROSS JOIN sense_translations t ON t.sense_id = s.id
          WHERE s.word_id IN (${ph}) AND t.language_code = ?
-         ORDER BY s.part_of_speech, s.sense_order`,
+         ORDER BY s.sense_order, s.part_of_speech, s.id`,
       )
       .bind(...ids, lang)
       .all<{
@@ -1099,7 +1106,7 @@ app.get("/v1/bulk/category/:slug", async (c) => {
          ON t.sense_id = s.id AND t.language_code = ?
        WHERE wc.category_id = ?
        ORDER BY w.frequency_rank IS NULL, w.frequency_rank ASC,
-                s.part_of_speech, s.sense_order`,
+                s.sense_order, s.part_of_speech, s.id`,
     )
     .bind(lang, cat.id)
     .all<{
@@ -1276,7 +1283,7 @@ app.get("/v1/books/:slug/words", async (c) => {
            FROM word_senses s
            CROSS JOIN sense_translations t ON t.sense_id = s.id
            WHERE s.word_id IN (${ph}) AND t.language_code = ?
-           ORDER BY s.word_id, s.part_of_speech, s.sense_order`,
+           ORDER BY s.word_id, s.sense_order, s.part_of_speech, s.id`,
         )
         .bind(...wordIds, lang)
         .all<{

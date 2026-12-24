@@ -153,8 +153,35 @@ def write_word_forms_sql(path: Path, forms: list[dict]) -> None:
             for f_ in forms
         ]
         f.write(",\n".join(rows))
-        f.write("\nON CONFLICT (form, word_id) DO NOTHING;\n\n")
+        f.write("\nON CONFLICT (form, word_id, form_type) DO NOTHING;\n\n")
         f.write("COMMIT;\n")
+
+
+def collect_all_forms(words: list[dict]) -> list[dict]:
+    """Collect inflected forms for every word, de-duplicated on the full
+    (form, word_id, form_type) key -- the word_forms primary key since
+    stage 4. The same surface can legitimately carry two labels (e.g.
+    'made' is both the past and the past_participle of 'make'); deduping
+    on (form, word_id) alone would silently collapse those rows."""
+    all_forms: list[dict] = []
+    seen: set[tuple[str, str, str]] = set()
+    for w in words:
+        # Each word has senses with different POS; collect inflections per POS,
+        # de-duplicate (form, word_id, form_type) since multiple senses may
+        # share a form, and one form may serve two grammatical functions.
+        pos_set = {s["part_of_speech"] for s in w["senses"]}
+        for pos in pos_set:
+            for surface, ftype in generate_forms(w["english"], pos):
+                key = (surface, w["id"], ftype)
+                if key in seen:
+                    continue
+                seen.add(key)
+                all_forms.append({
+                    "form": surface,
+                    "word_id": w["id"],
+                    "form_type": ftype,
+                })
+    return all_forms
 
 
 def main() -> int:
@@ -201,23 +228,7 @@ def main() -> int:
 
     # --- Inflections pass ---
     print(f"[3/4] Generating word forms (inflections)")
-    all_forms: list[dict] = []
-    seen: set[tuple[str, str]] = set()
-    for w in words:
-        # Each word has senses with different POS; collect inflections per POS,
-        # de-duplicate (form, word_id) since multiple senses may share a form.
-        pos_set = {s["part_of_speech"] for s in w["senses"]}
-        for pos in pos_set:
-            for surface, ftype in generate_forms(w["english"], pos):
-                key = (surface, w["id"])
-                if key in seen:
-                    continue
-                seen.add(key)
-                all_forms.append({
-                    "form": surface,
-                    "word_id": w["id"],
-                    "form_type": ftype,
-                })
+    all_forms = collect_all_forms(words)
     print(f"      {len(all_forms)} inflected forms generated")
 
     forms_path.write_text(

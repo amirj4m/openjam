@@ -16,19 +16,19 @@ The API is read-only. Data is refreshed at every release tag.
 
 ---
 
-## 1. Dataset at a glance (v0.7.0)
+## 1. Dataset at a glance (v0.8.8)
 
 | Resource | Count |
 |---|---|
-| English lemmas (words) | 19,282 |
-| Distinct senses (meanings) | 32,609 |
-| Persian (`fa`) translations | 32,600 |
+| English lemmas (words) | 20,763 |
+| Distinct senses (meanings) | 35,396 |
+| Persian (`fa`) translations | 35,396 |
 | Topical categories (flat) | 35 |
 | Topical groups (hierarchical, for UX) | 12 |
-| Word-category assignments | 38,761 |
-| Inflected forms (ran→run, children→child, …) | 14,857 |
-| Audio MP3s (US Joanna, Polly Neural) | 19,282 |
-| IPA pronunciations | 17,359 (90% coverage) |
+| Word-category assignments | 41,659 |
+| Inflected forms (ran→run, children→child, …) | 16,854 |
+| Audio MP3s (US Joanna, Polly Neural) | 20,602 files (URLs exist for all 20,763 words; the 161 newest words' files are pending generation) |
+| IPA pronunciations | 20,763 (100% coverage) |
 
 Per word you can ask for: senses, definitions (English), example
 sentences (English + target language), Persian translation, IPA,
@@ -92,20 +92,20 @@ Plus three cross-cutting screens:
 ## 3. The 12 category groups (for the home screen)
 
 ```
-1.  غذا و نوشیدنی          food, drink                       (709)
+1.  غذا و نوشیدنی          food, drink                       (738)
 2.  افراد و خانواده         family, person, profession,
-                            relationship                       (3,892)
-3.  بدن و سلامت             body, health                       (2,013)
-4.  طبیعت و حیوانات         animal, plant, nature              (1,854)
-5.  خانه و اشیاء            home, clothing, tool
+                            relationship                       (4,087)
+3.  بدن و سلامت             body, health                       (2,137)
+4.  طبیعت و حیوانات         animal, plant, nature              (1,928)
+5.  خانه و اشیاء            home, clothing, tool                (1,715)
 6.  مکان و سفر              place, country, city, travel,
-                            vehicle
-7.  کار و پول              work, money
-8.  جامعه و فرهنگ          society, religion, media, arts
-9.  علم و فناوری           science, technology
-10. ورزش و فعالیت          sport, action, event
-11. احساسات و توصیف         emotion, quality, abstract
-12. زمان و آموزش           time, school
+                            vehicle                            (3,262)
+7.  کار و پول              work, money                         (1,967)
+8.  جامعه و فرهنگ          society, religion, media, arts      (4,212)
+9.  علم و فناوری           science, technology                 (2,706)
+10. ورزش و فعالیت          sport, action, event                (6,182)
+11. احساسات و توصیف         emotion, quality, abstract          (11,693)
+12. زمان و آموزش           time, school                        (1,032)
 ```
 
 Pull the full list with counts:
@@ -123,10 +123,10 @@ Response shape:
       "slug": "food-drink",
       "name_en": "Food & drink",
       "name_fa": "غذا و نوشیدنی",
-      "word_count": 709,
+      "word_count": 738,
       "children": [
-        { "slug": "food",  "name_en": "Food",  "name_fa": "غذا",     "word_count": 577 },
-        { "slug": "drink", "name_en": "Drink", "name_fa": "نوشیدنی", "word_count": 132 }
+        { "slug": "food",  "name_en": "Food",  "name_fa": "غذا",     "word_count": 599 },
+        { "slug": "drink", "name_en": "Drink", "name_fa": "نوشیدنی", "word_count": 139 }
       ]
     },
     ...
@@ -139,7 +139,7 @@ Response shape:
 ## 4. Endpoint reference
 
 All responses are JSON. All endpoints support gzip. All are edge-cached
-(`Cache-Control: public, max-age=300, s-maxage=300`).
+(`Cache-Control: public, max-age=300, s-maxage=86400, stale-while-revalidate=604800`).
 
 ### `GET /v1/meta`
 Schema/dataset version, license, attribution. Use it to detect new
@@ -200,9 +200,10 @@ Response includes:
 "resolved_from": { "queried": "ran", "form_type": "past" }
 ```
 
-### `GET /v1/words/:english/audio?variant=us` (or `uk`)
+### `GET /v1/words/:english/audio?variant=us`
 Returns a **302 redirect** to the MP3. Lets you use it directly in
-`<audio src="...">` or a player. No JSON to parse.
+`<audio src="...">` or a player. No JSON to parse. US is the only audio
+variant; `variant=uk` returns 404.
 
 ### `GET /v1/words/:english/translations/:lang`
 Just the per-sense translations for one language. Lighter than the
@@ -291,7 +292,7 @@ https://audio.openjam.amirj4m.com/us/<word>.mp3
   returns a 302 redirect to the same URL if you prefer to go through
   the API.
 
-UK variant is on the roadmap. Until then, `variant=uk` returns 404.
+Audio is US-only: there is no UK variant, and `variant=uk` returns 404.
 
 ---
 
@@ -367,7 +368,7 @@ print(entry['resolved_from']);    // { queried: "ran", form_type: "past" }
 - **Audio bandwidth costs:** R2 egress is free. Even at viral scale,
   zero cost.
 - **DNS / SSL:** Both custom domains have automatic Cloudflare SSL.
-- **Versioning:** every release is a git tag (`v0.7.0`). The
+- **Versioning:** every release is a git tag (e.g. `v0.8.8`). The
   `dataset_version` in `/v1/meta` always matches the data live on the
   API.
 - **CORS:** allowed for all origins.
@@ -376,10 +377,11 @@ print(entry['resolved_from']);    // { queried: "ran", form_type: "past" }
 
 ## 9. Things to watch for
 
-- **Some words have no IPA** (~1900 / 19282 — rare or proper nouns).
-  Handle `ipa: null` gracefully.
-- **Audio is US only right now.** Don't hardcode `variant=us`; if you
-  let users pick UK later, fall back to US when UK is missing.
+- **Every word has an IPA** (coverage reached 100% in v0.8.7), so
+  `ipa: null` should not occur; still handle it gracefully for older
+  cached snapshots.
+- **Audio is US only.** There is no UK variant; always use
+  `variant=us` (the default).
 - **Translations are AI-generated** (Claude Haiku 4.5) and not yet
   human-reviewed. Encourage user reports of bad translations; we can
   fix them in the next dataset release.
