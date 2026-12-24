@@ -51,6 +51,12 @@ def main() -> None:
         if phonetics_path.exists()
         else []
     )
+    expressions_path = DATA / "expressions.json"
+    expressions = (
+        json.loads(expressions_path.read_text(encoding="utf-8"))
+        if expressions_path.exists()
+        else []
+    )
     word_forms_path = DATA / "word_forms.json"
     word_forms = (
         json.loads(word_forms_path.read_text(encoding="utf-8"))
@@ -187,6 +193,56 @@ def main() -> None:
             "INSERT OR IGNORE INTO word_forms (form, word_id, form_type) VALUES",
         )
 
+    # expressions (multiword expressions / phrasal verbs, stage 9; the
+    # tables are created by schema.sql -- parallel to the word tables and
+    # linked to the head verb's words row)
+    if expressions:
+        expr_rows = [
+            f"  ('{e['id']}', {lit(e['english'])}, '{e['head_word_id']}', "
+            f"{e.get('frequency_rank') if e.get('frequency_rank') is not None else 'NULL'}, "
+            f"{lit(e.get('level'))}, {lit(e.get('source_list'))})"
+            for e in expressions
+        ]
+        statements += batched_insert(
+            expr_rows,
+            "INSERT OR IGNORE INTO expressions "
+            "(id, english, head_word_id, frequency_rank, level, source_list) VALUES",
+        )
+        esense_rows = []
+        etrans_rows = []
+        ephon_rows = []
+        for e in expressions:
+            for s in e["senses"]:
+                esense_rows.append(
+                    f"  ('{s['id']}', '{e['id']}', {s['sense_order']}, "
+                    f"{lit(s['definition_en'])}, {lit(s.get('example_en'))})"
+                )
+                for t in s.get("translations", []):
+                    etrans_rows.append(
+                        f"  ('{t['id']}', '{s['id']}', {lit(t['language_code'])}, "
+                        f"{lit(t['meaning'])}, {lit(t.get('example'))})"
+                    )
+            for p in e.get("phonetics", []):
+                ephon_rows.append(
+                    f"  ('{e['id']}', '{p['variant']}', {lit(p.get('ipa'))}, "
+                    f"{lit(p.get('audio_url'))})"
+                )
+        statements += batched_insert(
+            esense_rows,
+            "INSERT OR IGNORE INTO expression_senses "
+            "(id, expression_id, sense_order, definition_en, example_en) VALUES",
+        )
+        statements += batched_insert(
+            etrans_rows,
+            "INSERT OR IGNORE INTO expression_translations "
+            "(id, sense_id, language_code, meaning, example) VALUES",
+        )
+        statements += batched_insert(
+            ephon_rows,
+            "INSERT OR REPLACE INTO expression_phonetics "
+            "(expression_id, variant, ipa, audio_url) VALUES",
+        )
+
     # book_lists (optional layer)
     if book_metas:
         bl_rows = [
@@ -248,7 +304,7 @@ def main() -> None:
             lc_counts[key] = lc_counts.get(key, 0) + 1
     meta = [
         ("schema_version", "1.0.0"),
-        ("dataset_version", "0.8.8"),
+        ("dataset_version", "0.8.9"),
         ("license", "MIT"),
         ("homepage", "https://github.com/amirj4m/openjam"),
         (
@@ -256,6 +312,7 @@ def main() -> None:
             "WordNet 3.1 (Princeton), wordfreq, AI translations (Claude)",
         ),
         ("word_count", str(len(words))),
+        ("expression_count", str(len(expressions))),
     ] + [
         (f"level_count:{level}", str(count))
         for level, count in sorted(level_counts.items())

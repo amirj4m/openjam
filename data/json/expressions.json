@@ -1,0 +1,5016 @@
+[
+ {
+  "id": "b26f7484-3f4b-5da8-9783-7e4e075ee9ba",
+  "english": "call back",
+  "head_word_id": "abb46da0-1b01-5d96-bc05-c7a7fa97b8fa",
+  "head_english": "call",
+  "frequency_rank": 511,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "kɔl ˈbæk",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/call-back.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "7ebe5989-03cf-58fc-9310-bd86148e4db2",
+    "sense_order": 1,
+    "definition_en": "to phone someone who phoned you earlier, or to phone again later",
+    "example_en": "I will call back in an hour.",
+    "translations": [
+     {
+      "id": "4fd794b0-6154-5420-b08a-3d563e970c69",
+      "language_code": "fa",
+      "meaning": "دوباره زنگ زدن؛ جواب تلفن دادن",
+      "example": "یک ساعت دیگر دوباره زنگ می‌زنم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b1a6683c-5cc3-5766-be10-9fd3d5e3229b",
+  "english": "calm down",
+  "head_word_id": "71d93538-7b53-5a7b-ae9c-39d013130bb9",
+  "head_english": "calm",
+  "frequency_rank": 532,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "kɑm ˈdaʊn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/calm-down.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "41c7e5bd-43fb-5751-8e53-bfa46ce752b0",
+    "sense_order": 1,
+    "definition_en": "to become calm, or to make someone become calm",
+    "example_en": "Calm down, everything is fine.",
+    "translations": [
+     {
+      "id": "5c83778a-dbee-53d4-a055-d036b8f85394",
+      "language_code": "fa",
+      "meaning": "آرام شدن؛ آرام کردن",
+      "example": "آرام باش، همه‌چیز خوب است."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "237bb9cb-4339-56f6-811e-a87daaf48378",
+  "english": "check in",
+  "head_word_id": "6f9acaf9-7765-545d-b4b2-658100fc67ca",
+  "head_english": "check",
+  "frequency_rank": 553,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ʧɛk ˈɪn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/check-in.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "cda0e861-89d6-5cf8-b18a-94abb638c96a",
+    "sense_order": 1,
+    "definition_en": "to report your arrival at a hotel or airport and register",
+    "example_en": "We check in at the hotel at three.",
+    "translations": [
+     {
+      "id": "ecaa8bc7-8758-5495-8d61-2a4428c04ccf",
+      "language_code": "fa",
+      "meaning": "پذیرش کردن (هتل یا فرودگاه)",
+      "example": "ساعت سه در هتل پذیرش می‌کنیم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ee6dcd0b-f80d-5968-b9e7-09cc2dc3856e",
+  "english": "clean up",
+  "head_word_id": "77f7de16-ec26-50cd-bcf0-e413092a4fe0",
+  "head_english": "clean",
+  "frequency_rank": 574,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "klin ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/clean-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "45014553-b752-59dc-a43a-096ac7edabae",
+    "sense_order": 1,
+    "definition_en": "to make a place clean and tidy",
+    "example_en": "Clean up your room before dinner.",
+    "translations": [
+     {
+      "id": "bd3ad5e3-ce31-5003-8b58-d52a8fa1cdc8",
+      "language_code": "fa",
+      "meaning": "تمیز و مرتب کردن",
+      "example": "قبل از شام اتاقت را تمیز کن."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bb90ab1b-8e42-5a22-8f4d-aeca96dd4340",
+  "english": "come back",
+  "head_word_id": "50e52ab6-5583-5bb3-bfe1-0a70a7e0e7d8",
+  "head_english": "come",
+  "frequency_rank": 595,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "kəm ˈbæk",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/come-back.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "0aed336e-0cf7-56f2-b80c-1e1b201a2fbe",
+    "sense_order": 1,
+    "definition_en": "to return to a place",
+    "example_en": "Come back home before dark.",
+    "translations": [
+     {
+      "id": "321b096b-ff80-560b-9376-079ac5fb3744",
+      "language_code": "fa",
+      "meaning": "برگشتن",
+      "example": "قبل از تاریکی به خانه برگرد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "29fe7571-48d7-5781-92e4-a5fc646b5381",
+  "english": "come in",
+  "head_word_id": "50e52ab6-5583-5bb3-bfe1-0a70a7e0e7d8",
+  "head_english": "come",
+  "frequency_rank": 615,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "kəm ˈɪn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/come-in.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "306dabf1-4612-5635-8600-cbd304634e35",
+    "sense_order": 1,
+    "definition_en": "to enter a room or building",
+    "example_en": "Come in and sit down, please.",
+    "translations": [
+     {
+      "id": "a98daddb-2b27-5e36-8e65-47a3910a9ed0",
+      "language_code": "fa",
+      "meaning": "وارد شدن؛ داخل آمدن",
+      "example": "لطفاً داخل بیا و بنشین."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f92a82c4-727b-5572-a25f-e1b571d008f9",
+  "english": "come on",
+  "head_word_id": "50e52ab6-5583-5bb3-bfe1-0a70a7e0e7d8",
+  "head_english": "come",
+  "frequency_rank": 636,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "kəm ˈɑn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/come-on.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "559088b2-068f-5e89-a1e9-2ddccbac91e6",
+    "sense_order": 1,
+    "definition_en": "used to encourage someone or to tell them to hurry; also to express that you do not believe something",
+    "example_en": "Come on, we are late!",
+    "translations": [
+     {
+      "id": "41edcd0f-1904-5b2d-bcf5-7b7ae24a180d",
+      "language_code": "fa",
+      "meaning": "بیا دیگر؛ زود باش (برای تشویق یا عجله)",
+      "example": "زود باش، دیرمان شده!"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0bad6d41-2bee-533c-aa7b-3e2ccd156991",
+  "english": "dress up",
+  "head_word_id": "391757c9-46a5-54d1-a2a6-063144164cdb",
+  "head_english": "dress",
+  "frequency_rank": 657,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "drɛs ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/dress-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "ddca2ae6-7dba-5105-96ef-e8a294738adb",
+    "sense_order": 1,
+    "definition_en": "to put on formal or special clothes for an occasion",
+    "example_en": "We dress up for the wedding party.",
+    "translations": [
+     {
+      "id": "2a3c5802-505c-51bc-9520-5240a9d93ac6",
+      "language_code": "fa",
+      "meaning": "لباس رسمی یا شیک پوشیدن",
+      "example": "برای مهمانی عروسی لباس شیک می‌پوشیم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "e15e343a-3594-5a7b-b27d-48596375fe0b",
+  "english": "eat out",
+  "head_word_id": "d955b9b2-7171-55e3-9e98-e33a495b89ed",
+  "head_english": "eat",
+  "frequency_rank": 678,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "it ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/eat-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "12c74619-8a15-5f7c-b857-15ef65e6874d",
+    "sense_order": 1,
+    "definition_en": "to eat a meal in a restaurant instead of at home",
+    "example_en": "We eat out once a week.",
+    "translations": [
+     {
+      "id": "82d24b4d-5f3e-57cc-b31b-9232a677003f",
+      "language_code": "fa",
+      "meaning": "بیرون غذا خوردن (در رستوران)",
+      "example": "ما هفته‌ای یک بار بیرون غذا می‌خوریم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "e6883178-dab9-5ab9-bb57-55f5649b36ca",
+  "english": "fill in",
+  "head_word_id": "be05f0f0-96bf-5eb1-af65-6ea2939fe686",
+  "head_english": "fill",
+  "frequency_rank": 699,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "fɪl ˈɪn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/fill-in.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "400ed8f7-7d37-5d68-9fa3-c8863ea27bcf",
+    "sense_order": 1,
+    "definition_en": "to write information in the empty spaces of a form",
+    "example_en": "Fill in this form with your name and address.",
+    "translations": [
+     {
+      "id": "4520a9cb-cfeb-5593-a448-1b1a89c98223",
+      "language_code": "fa",
+      "meaning": "پر کردن (فرم)",
+      "example": "این فرم را با نام و نشانی‌ات پر کن."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "71dbe5b1-822d-5938-bf1a-37c17658297d",
+  "english": "find out",
+  "head_word_id": "6ae043c3-b793-540c-a9d5-8a00e91b4d4e",
+  "head_english": "find",
+  "frequency_rank": 720,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "faɪnd ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/find-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "2b54cbab-7ca8-58f1-b9dc-3d318212a63b",
+    "sense_order": 1,
+    "definition_en": "to learn or discover a fact or information",
+    "example_en": "I want to find out the truth.",
+    "translations": [
+     {
+      "id": "efcaeb5a-682a-5d7c-87f5-b6eabf2e69ec",
+      "language_code": "fa",
+      "meaning": "فهمیدن؛ پی بردن",
+      "example": "می‌خواهم حقیقت را بفهمم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "e55ffdf7-3e10-5917-b741-956e775cab49",
+  "english": "get back",
+  "head_word_id": "4d5f776c-4514-5dd1-b6bc-525eb3ce86f8",
+  "head_english": "get",
+  "frequency_rank": 740,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡɛt ˈbæk",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/get-back.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "22ae2484-fb25-50e7-b5c9-962c7283ae4d",
+    "sense_order": 1,
+    "definition_en": "to return to a place after being away",
+    "example_en": "We get back from our trip on Sunday.",
+    "translations": [
+     {
+      "id": "fcf9a4fd-3469-50f9-b493-e59bffc1c860",
+      "language_code": "fa",
+      "meaning": "برگشتن (به جایی)",
+      "example": "ما یکشنبه از سفر برمی‌گردیم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cc70caf1-78be-57b6-bf61-0ff0416fab88",
+  "english": "get in",
+  "head_word_id": "4d5f776c-4514-5dd1-b6bc-525eb3ce86f8",
+  "head_english": "get",
+  "frequency_rank": 761,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡɛt ˈɪn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/get-in.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "c81dc9fe-dddf-57f5-ba03-42117c7be3f5",
+    "sense_order": 1,
+    "definition_en": "to enter a car or a small vehicle; to arrive at a place",
+    "example_en": "Get in the car quickly, it is raining.",
+    "translations": [
+     {
+      "id": "2db0f3b4-6b1c-54ea-9684-22fc8dc6678b",
+      "language_code": "fa",
+      "meaning": "سوار شدن (ماشین)؛ رسیدن",
+      "example": "زود سوار ماشین شو، باران می‌بارد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b75f6d70-4be9-5450-b81c-8d7049fdd0e2",
+  "english": "get out",
+  "head_word_id": "4d5f776c-4514-5dd1-b6bc-525eb3ce86f8",
+  "head_english": "get",
+  "frequency_rank": 782,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡɛt ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/get-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "f3915963-afc4-5edb-a129-7ce752032528",
+    "sense_order": 1,
+    "definition_en": "to leave a place or escape from somewhere",
+    "example_en": "Get out of the car, please.",
+    "translations": [
+     {
+      "id": "8f553086-a166-5055-a357-9cb437cdc4d4",
+      "language_code": "fa",
+      "meaning": "بیرون رفتن؛ پیاده شدن",
+      "example": "لطفاً از ماشین پیاده شو."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "25134f0f-e9ad-53d2-96be-6de954d1ed35",
+  "english": "get up",
+  "head_word_id": "4d5f776c-4514-5dd1-b6bc-525eb3ce86f8",
+  "head_english": "get",
+  "frequency_rank": 803,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡɛt ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/get-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "4b35e794-0d77-527a-a638-2e9104180fbe",
+    "sense_order": 1,
+    "definition_en": "to get out of bed after sleeping",
+    "example_en": "I get up at six every morning.",
+    "translations": [
+     {
+      "id": "c70db280-32b1-5c91-98e2-8b35ffca0802",
+      "language_code": "fa",
+      "meaning": "از خواب بیدار شدن و از تخت بیرون آمدن",
+      "example": "من هر روز صبح ساعت شش از خواب بیدار می‌شوم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0b4645be-ddb8-5f19-a472-9de11c02cc91",
+  "english": "give up",
+  "head_word_id": "31034e56-546c-5acc-9781-bb9f2805f7ed",
+  "head_english": "give",
+  "frequency_rank": 824,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡɪv ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/give-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "995bb5f2-b2f2-5ab4-ab88-c17fe7eb7464",
+    "sense_order": 1,
+    "definition_en": "to stop trying to do something because it is too difficult",
+    "example_en": "Do not give up; you are almost there.",
+    "translations": [
+     {
+      "id": "0e8a3860-118d-5714-b6f4-28516439b695",
+      "language_code": "fa",
+      "meaning": "تسلیم شدن؛ دست کشیدن",
+      "example": "تسلیم نشو؛ تقریباً رسیدی."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "65845e39-d898-586e-9cf0-887c6739af78",
+  "english": "go away",
+  "head_word_id": "57387f7b-0abb-585b-9c74-6d56048ce626",
+  "head_english": "go",
+  "frequency_rank": 844,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡoʊ əˈweɪ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/go-away.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "32ef796a-e5bb-5097-9797-ce435345b145",
+    "sense_order": 1,
+    "definition_en": "to leave a place; to travel away from home for a short time",
+    "example_en": "Go away and leave me alone!",
+    "translations": [
+     {
+      "id": "f46b88dc-ff7f-58c1-a3ce-52f11cf1cbe8",
+      "language_code": "fa",
+      "meaning": "رفتن؛ دور شدن",
+      "example": "برو و مرا تنها بگذار!"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b8843a3f-bdd7-5eee-abb2-18825b1476b8",
+  "english": "go back",
+  "head_word_id": "57387f7b-0abb-585b-9c74-6d56048ce626",
+  "head_english": "go",
+  "frequency_rank": 865,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡoʊ ˈbæk",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/go-back.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "bd6de5d7-7d30-53df-a9d3-68e5d80e1f5e",
+    "sense_order": 1,
+    "definition_en": "to return to a place where you were before",
+    "example_en": "I must go back to the office.",
+    "translations": [
+     {
+      "id": "947002a3-32ed-56ab-99fd-6e69f7dfbeb7",
+      "language_code": "fa",
+      "meaning": "برگشتن (به جایی که بودی)",
+      "example": "باید به اداره برگردم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "295a34d3-7c2b-5b70-bcfb-7ef232bbfe7d",
+  "english": "go on",
+  "head_word_id": "57387f7b-0abb-585b-9c74-6d56048ce626",
+  "head_english": "go",
+  "frequency_rank": 886,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡoʊ ˈɑn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/go-on.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "e42499f1-8128-5880-846c-efdb23159c14",
+    "sense_order": 1,
+    "definition_en": "to continue happening or doing something",
+    "example_en": "The meeting will go on until five.",
+    "translations": [
+     {
+      "id": "3d1d9fac-c134-50d6-9af9-f837ed769323",
+      "language_code": "fa",
+      "meaning": "ادامه داشتن؛ ادامه دادن",
+      "example": "جلسه تا ساعت پنج ادامه دارد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c65f6a17-a566-5f32-a7b5-f87152674f67",
+  "english": "go out",
+  "head_word_id": "57387f7b-0abb-585b-9c74-6d56048ce626",
+  "head_english": "go",
+  "frequency_rank": 907,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡoʊ ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/go-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "6ddca29d-b072-57cc-850c-2688e5957938",
+    "sense_order": 1,
+    "definition_en": "to leave your home to go somewhere for enjoyment or an activity",
+    "example_en": "We go out for dinner on Fridays.",
+    "translations": [
+     {
+      "id": "74e7b58b-6cb3-59f3-b1a8-8f0aae7e4931",
+      "language_code": "fa",
+      "meaning": "بیرون رفتن (برای تفریح یا کاری)",
+      "example": "جمعه‌ها برای شام بیرون می‌رویم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "7f6dc0bc-e399-5acd-b812-c4a8d1254f7f",
+  "english": "grow up",
+  "head_word_id": "16c76b4c-5951-557a-b0a1-8a26cb7902c3",
+  "head_english": "grow",
+  "frequency_rank": 928,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡroʊ ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/grow-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "65943759-bb70-53ec-9d27-724194f44a95",
+    "sense_order": 1,
+    "definition_en": "to become an adult; to develop from a child into an adult",
+    "example_en": "I want to be a doctor when I grow up.",
+    "translations": [
+     {
+      "id": "c2109a12-f9f9-5448-b18b-36c11277838f",
+      "language_code": "fa",
+      "meaning": "بزرگ شدن",
+      "example": "می‌خواهم وقتی بزرگ شدم پزشک شوم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "581071d3-0eaa-5c19-8aa2-577afdcb5b16",
+  "english": "hand in",
+  "head_word_id": "76474f7b-eb53-5bc0-92bb-4f0e8856ef4b",
+  "head_english": "hand",
+  "frequency_rank": 948,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "hænd ˈɪn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/hand-in.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "030142cb-e90d-5673-8501-e6c5232b1dfb",
+    "sense_order": 1,
+    "definition_en": "to give something to a person in authority, such as homework to a teacher",
+    "example_en": "Hand in your homework tomorrow.",
+    "translations": [
+     {
+      "id": "475e8c92-5f67-58de-9a90-f32dc4f08f61",
+      "language_code": "fa",
+      "meaning": "تحویل دادن",
+      "example": "تکالیفت را فردا تحویل بده."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1d09025c-f64a-5952-8da6-f09e3b916c3d",
+  "english": "hang out",
+  "head_word_id": "af8ab4cc-e869-50f4-95c7-f49b3c47e540",
+  "head_english": "hang",
+  "frequency_rank": 969,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "hæŋ ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/hang-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "578d3091-ac41-5463-94ba-331ed97671c7",
+    "sense_order": 1,
+    "definition_en": "to spend time with friends in a relaxed way, without a plan (informal)",
+    "example_en": "We hang out at the park after school.",
+    "translations": [
+     {
+      "id": "e600d7a3-2c35-51ec-8dbf-5eebdc3dee94",
+      "language_code": "fa",
+      "meaning": "با دوستان وقت گذراندن (غیررسمی)",
+      "example": "بعد از مدرسه در پارک با هم وقت می‌گذرانیم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d0b10b51-a943-538a-9f61-6f812472bc94",
+  "english": "hold on",
+  "head_word_id": "a4050ef2-6832-5e52-8fbd-2bbd9a6fd740",
+  "head_english": "hold",
+  "frequency_rank": 990,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "hoʊld ˈɑn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/hold-on.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "c9ccf854-3e3f-5b1b-a211-11416cb2e098",
+    "sense_order": 1,
+    "definition_en": "to wait for a short time; to keep holding something tightly",
+    "example_en": "Hold on a moment, please.",
+    "translations": [
+     {
+      "id": "ffeeccfe-ff4a-5363-b463-0187c638fcf7",
+      "language_code": "fa",
+      "meaning": "صبر کردن؛ محکم گرفتن",
+      "example": "لطفاً یک لحظه صبر کن."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0c230163-8715-5e07-81e3-110b6f937257",
+  "english": "hurry up",
+  "head_word_id": "158b41f6-88b6-526b-bb2d-128421a30c04",
+  "head_english": "hurry",
+  "frequency_rank": 1011,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ˈhəri ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/hurry-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "3648837d-5928-517d-b386-90f9a7ccfaf8",
+    "sense_order": 1,
+    "definition_en": "to do something more quickly, or to make someone do it more quickly",
+    "example_en": "Hurry up, the bus is coming!",
+    "translations": [
+     {
+      "id": "af5c9a77-88ce-530f-968a-ed0a471c8962",
+      "language_code": "fa",
+      "meaning": "عجله کردن؛ زود باش",
+      "example": "عجله کن، اتوبوس دارد می‌آید!"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "8258addd-2429-53f8-a037-2eb55beaa816",
+  "english": "lie down",
+  "head_word_id": "247842bf-6e6c-54d9-97c0-6a2e9243cbae",
+  "head_english": "lie",
+  "frequency_rank": 1032,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "laɪ ˈdaʊn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/lie-down.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "ff4ca5c1-8fcd-5e33-9d9e-649ccfdaa815",
+    "sense_order": 1,
+    "definition_en": "to put your body in a flat position, usually to rest or sleep",
+    "example_en": "I need to lie down for a while.",
+    "translations": [
+     {
+      "id": "fb96609d-58e4-55bd-b32d-7bad04b93def",
+      "language_code": "fa",
+      "meaning": "دراز کشیدن",
+      "example": "باید کمی دراز بکشم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a663a8c3-e7c6-501c-b4b6-61766249a48b",
+  "english": "log in",
+  "head_word_id": "4b9626de-ef36-5a25-95c3-409a7b342597",
+  "head_english": "log",
+  "frequency_rank": 1053,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "lɔɡ ˈɪn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/log-in.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "99ff2655-1f3d-5cf3-b3e4-0327288f8838",
+    "sense_order": 1,
+    "definition_en": "to start using a computer system or website by giving your name and password",
+    "example_en": "Log in with your email and password.",
+    "translations": [
+     {
+      "id": "adaf4ebc-a9f7-5c80-9e8c-d577fe82a9c9",
+      "language_code": "fa",
+      "meaning": "وارد شدن (به سامانه)",
+      "example": "با ایمیل و رمزت وارد شو."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f611b127-b6fa-52e1-8abb-ac0b974a4eb8",
+  "english": "look after",
+  "head_word_id": "a1a3fd5d-e605-5bdf-b102-cc6247734e3c",
+  "head_english": "look",
+  "frequency_rank": 1073,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "lʊk ˈæftər",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/look-after.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "a0fe00cd-ce4c-5b63-949e-789a34f9bdee",
+    "sense_order": 1,
+    "definition_en": "to take care of someone or something",
+    "example_en": "She looks after her little brother.",
+    "translations": [
+     {
+      "id": "7fd38397-339c-5715-8dc6-16169730779a",
+      "language_code": "fa",
+      "meaning": "مراقبت کردن؛ نگهداری کردن",
+      "example": "او از برادر کوچکش مراقبت می‌کند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38e2f04e-d5f9-5d80-8814-9ec48f31eb09",
+  "english": "look for",
+  "head_word_id": "a1a3fd5d-e605-5bdf-b102-cc6247734e3c",
+  "head_english": "look",
+  "frequency_rank": 1094,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "lʊk ˈfɔr",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/look-for.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "2334b339-1453-55d7-965e-97f6565b1b10",
+    "sense_order": 1,
+    "definition_en": "to try to find someone or something",
+    "example_en": "I am looking for my keys.",
+    "translations": [
+     {
+      "id": "739b8556-c7af-5409-901a-b1b1b34d6af4",
+      "language_code": "fa",
+      "meaning": "دنبال چیزی گشتن",
+      "example": "دنبال کلیدهایم می‌گردم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "8604955c-d666-5396-83fe-ecbbbe22a245",
+  "english": "pay back",
+  "head_word_id": "0a741e6a-9424-53d2-a81c-bf1085a3b00f",
+  "head_english": "pay",
+  "frequency_rank": 1115,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "peɪ ˈbæk",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/pay-back.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "84a87a01-6f4f-5731-9bf4-f08b32d62df4",
+    "sense_order": 1,
+    "definition_en": "to return money that you borrowed from someone",
+    "example_en": "I will pay back the money next week.",
+    "translations": [
+     {
+      "id": "cdf2f4df-8033-5566-9188-ba64e41fcd10",
+      "language_code": "fa",
+      "meaning": "پس دادن (پول قرضی)",
+      "example": "پول را هفته بعد پس می‌دهم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "557d71e4-59e6-5b81-a398-c489710f20c8",
+  "english": "pick up",
+  "head_word_id": "6059ec30-f9b4-502b-802d-11aa7b50dfc4",
+  "head_english": "pick",
+  "frequency_rank": 1136,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "pɪk ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/pick-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "71188b40-c0e7-5883-b7ef-0a345f658c62",
+    "sense_order": 1,
+    "definition_en": "to lift someone or something from a surface",
+    "example_en": "Pick up the book from the floor.",
+    "translations": [
+     {
+      "id": "1bb9265c-246d-5bba-940e-4c5679ffa86d",
+      "language_code": "fa",
+      "meaning": "برداشتن؛ بلند کردن از روی زمین",
+      "example": "کتاب را از روی زمین بردار."
+     }
+    ]
+   },
+   {
+    "id": "ffdbc516-5b45-58e3-bf08-dbe54bed9fd0",
+    "sense_order": 2,
+    "definition_en": "to learn something easily without much study; also to collect someone in a vehicle",
+    "example_en": "Children pick up languages quickly.",
+    "translations": [
+     {
+      "id": "74d5d29d-7cbc-567e-822b-a9707d416302",
+      "language_code": "fa",
+      "meaning": "یاد گرفتن (آسان و طبیعی)؛ دنبال کسی رفتن",
+      "example": "بچه‌ها زبان را سریع یاد می‌گیرند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "6e5413d8-f769-5d0c-aebf-26dbb361d997",
+  "english": "put away",
+  "head_word_id": "66d275c1-560a-5e78-8285-e5b3671f1273",
+  "head_english": "put",
+  "frequency_rank": 1157,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "pʊt əˈweɪ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/put-away.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "8abf370a-f8b4-588a-b1a2-06da741eb748",
+    "sense_order": 1,
+    "definition_en": "to put something in the place where it is usually kept",
+    "example_en": "Put away your clothes in the cupboard.",
+    "translations": [
+     {
+      "id": "cdc9eed8-d237-53f6-a21f-5975ee1879e7",
+      "language_code": "fa",
+      "meaning": "سر جایش گذاشتن",
+      "example": "لباس‌هایت را در کمد سر جایش بگذار."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "109ed52e-8c47-5599-8c76-f41ab2ee4e23",
+  "english": "put down",
+  "head_word_id": "66d275c1-560a-5e78-8285-e5b3671f1273",
+  "head_english": "put",
+  "frequency_rank": 1177,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "pʊt ˈdaʊn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/put-down.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "32400d30-21d1-5de9-9a29-2ab063976dae",
+    "sense_order": 1,
+    "definition_en": "to put something on a surface and let go of it",
+    "example_en": "Put down your bag and sit.",
+    "translations": [
+     {
+      "id": "9c4838ef-d403-5976-ab04-f969b224a635",
+      "language_code": "fa",
+      "meaning": "زمین گذاشتن",
+      "example": "کیفت را زمین بگذار و بنشین."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "6518b78a-f4eb-58ae-99f5-f547a6f037f8",
+  "english": "put on",
+  "head_word_id": "66d275c1-560a-5e78-8285-e5b3671f1273",
+  "head_english": "put",
+  "frequency_rank": 1198,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "pʊt ˈɑn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/put-on.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "8e5de488-7b2b-529c-86fa-bfb4988fabcc",
+    "sense_order": 1,
+    "definition_en": "to dress yourself in a piece of clothing",
+    "example_en": "Put on your coat, it is cold outside.",
+    "translations": [
+     {
+      "id": "e44dcc85-921f-5b07-bb4f-25b4fe44faae",
+      "language_code": "fa",
+      "meaning": "پوشیدن (لباس)",
+      "example": "کتت را بپوش، بیرون سرد است."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a1c8864e-4e8f-536c-9ee1-b4221c724e95",
+  "english": "run away",
+  "head_word_id": "41386154-9778-561b-9750-59c94351c705",
+  "head_english": "run",
+  "frequency_rank": 1219,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "rən əˈweɪ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/run-away.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "94e582ff-65c0-56da-8b76-b1a3fd843373",
+    "sense_order": 1,
+    "definition_en": "to escape from a place or person; to leave home secretly",
+    "example_en": "The dog tried to run away.",
+    "translations": [
+     {
+      "id": "d27e1b01-d922-56c1-9dc6-382538482696",
+      "language_code": "fa",
+      "meaning": "فرار کردن",
+      "example": "سگ سعی کرد فرار کند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "91268238-5260-558a-ae8d-4e47ba026d12",
+  "english": "sign up",
+  "head_word_id": "529b918a-a1dd-5613-a57c-479f807fcf27",
+  "head_english": "sign",
+  "frequency_rank": 1240,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "saɪn ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/sign-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "6d9eb58e-522f-5967-a85b-e57bc419182a",
+    "sense_order": 1,
+    "definition_en": "to register for a course, service, or activity",
+    "example_en": "Sign up for the English class today.",
+    "translations": [
+     {
+      "id": "5b21294f-98bb-5310-bf3a-98a86ef4f0dd",
+      "language_code": "fa",
+      "meaning": "ثبت‌نام کردن",
+      "example": "امروز برای کلاس انگلیسی ثبت‌نام کن."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b525e80e-7021-5533-879d-8d18a2483f3d",
+  "english": "sit down",
+  "head_word_id": "25c696fd-088e-5799-8480-9695e4304e9f",
+  "head_english": "sit",
+  "frequency_rank": 1261,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "sɪt ˈdaʊn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/sit-down.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "f32c9a1f-c7d5-59dc-9800-62373445c84d",
+    "sense_order": 1,
+    "definition_en": "to move from standing to sitting",
+    "example_en": "Please sit down and relax.",
+    "translations": [
+     {
+      "id": "b28fadc9-fc5a-5540-a8e7-5ee63eb676e2",
+      "language_code": "fa",
+      "meaning": "نشستن",
+      "example": "لطفاً بنشین و استراحت کن."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "e9d765e4-085e-596e-9655-c4ca9320fca5",
+  "english": "slow down",
+  "head_word_id": "e33bdc89-df30-5e78-a1f3-55bfda1eed82",
+  "head_english": "slow",
+  "frequency_rank": 1281,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "sloʊ ˈdaʊn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/slow-down.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "30b70c80-ea81-5c1b-a245-33e0627acc3f",
+    "sense_order": 1,
+    "definition_en": "to move or happen more slowly",
+    "example_en": "Slow down, you are driving too fast.",
+    "translations": [
+     {
+      "id": "301c4305-3ac4-5054-99f1-3005fc1512b1",
+      "language_code": "fa",
+      "meaning": "آهسته‌تر رفتن؛ سرعت کم کردن",
+      "example": "آهسته‌تر برو، خیلی تند می‌رانی."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d6210680-79c0-5e3c-8fd0-a28903453787",
+  "english": "stand up",
+  "head_word_id": "66000027-cdd4-512e-9c30-080c90c10ad6",
+  "head_english": "stand",
+  "frequency_rank": 1302,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "stænd ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/stand-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "50fc524a-a939-5308-8cda-ac45e61577ed",
+    "sense_order": 1,
+    "definition_en": "to rise to your feet from a sitting position",
+    "example_en": "Stand up when the teacher comes in.",
+    "translations": [
+     {
+      "id": "53a6ccb5-1b72-5e51-81bc-9de21ef033d4",
+      "language_code": "fa",
+      "meaning": "بلند شدن؛ ایستادن",
+      "example": "وقتی معلم وارد می‌شود بلند شو."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "61356415-5ca0-5fac-8786-f9d74ffc21ce",
+  "english": "take off",
+  "head_word_id": "e656fb67-04b2-509b-a17d-bee8b4df775d",
+  "head_english": "take",
+  "frequency_rank": 1323,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "teɪk ˈɔf",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/take-off.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "d61d1e40-b2d6-5c7d-8f61-d6f51a5f21d3",
+    "sense_order": 1,
+    "definition_en": "to remove a piece of clothing",
+    "example_en": "Take off your shoes at the door.",
+    "translations": [
+     {
+      "id": "f16a1b69-6e9c-5bbe-a0d8-beb96fc93aab",
+      "language_code": "fa",
+      "meaning": "درآوردن (لباس)",
+      "example": "کفش‌هایت را دم در دربیاور."
+     }
+    ]
+   },
+   {
+    "id": "936345a0-d2f5-5d9b-b020-387fd1bdf810",
+    "sense_order": 2,
+    "definition_en": "(of a plane) to leave the ground and start flying",
+    "example_en": "The plane will take off at nine.",
+    "translations": [
+     {
+      "id": "649015fa-08f0-5fe7-8d68-bbfa64f6ae5d",
+      "language_code": "fa",
+      "meaning": "(هواپیما) از زمین بلند شدن؛ پرواز کردن",
+      "example": "هواپیما ساعت نه پرواز می‌کند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b288ef1e-8800-5ed3-918f-48faa3bc06cb",
+  "english": "take out",
+  "head_word_id": "e656fb67-04b2-509b-a17d-bee8b4df775d",
+  "head_english": "take",
+  "frequency_rank": 1344,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "teɪk ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/take-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "ffc0c961-7253-59a2-961c-f568f194af0d",
+    "sense_order": 1,
+    "definition_en": "to remove something from inside a place; also to buy food from a restaurant to eat elsewhere",
+    "example_en": "Take out the rubbish before you leave.",
+    "translations": [
+     {
+      "id": "6a45ef54-8da6-5dbb-9d3c-e37499b838ff",
+      "language_code": "fa",
+      "meaning": "بیرون بردن؛ بیرون آوردن",
+      "example": "قبل از رفتن زباله را بیرون ببر."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cf671942-b5c9-5e1e-8e27-4c8e2d376b46",
+  "english": "throw away",
+  "head_word_id": "99ff6b15-735b-55a4-8b02-4adffa30ca2d",
+  "head_english": "throw",
+  "frequency_rank": 1365,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "θroʊ əˈweɪ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/throw-away.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "8728529a-7c02-5852-b801-b8b0094209ae",
+    "sense_order": 1,
+    "definition_en": "to get rid of something you do not want or need",
+    "example_en": "Do not throw away that box.",
+    "translations": [
+     {
+      "id": "986c5e1e-6219-501f-94a1-420aad962d26",
+      "language_code": "fa",
+      "meaning": "دور انداختن",
+      "example": "آن جعبه را دور نینداز."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4ca30d17-4e82-5c69-a3ec-eb52472a2f03",
+  "english": "try on",
+  "head_word_id": "e9e5026d-c4e0-5984-b1b8-e041c07aca19",
+  "head_english": "try",
+  "frequency_rank": 1386,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "traɪ ˈɑn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/try-on.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "b99367c0-dca0-572e-a650-e6b23c21e2a8",
+    "sense_order": 1,
+    "definition_en": "to put on a piece of clothing to see if it fits and looks good",
+    "example_en": "Can I try on these shoes?",
+    "translations": [
+     {
+      "id": "62ab59bf-2c3f-5d29-9336-641ac4977348",
+      "language_code": "fa",
+      "meaning": "پرو کردن (لباس یا کفش)",
+      "example": "می‌توانم این کفش‌ها را پرو کنم؟"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "06ace4f1-0b95-5275-bd89-4610f5a2b9b8",
+  "english": "turn off",
+  "head_word_id": "a2b08fde-257f-5dcd-8f39-bec8bec34603",
+  "head_english": "turn",
+  "frequency_rank": 1406,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "tərn ˈɔf",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/turn-off.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "78054a2a-bf01-54cb-9ac9-6518e50cbbde",
+    "sense_order": 1,
+    "definition_en": "to stop a machine, light, or device",
+    "example_en": "Turn off the TV before you go to bed.",
+    "translations": [
+     {
+      "id": "cbabcdd8-cb9a-5d60-bf87-a8269a82e897",
+      "language_code": "fa",
+      "meaning": "خاموش کردن",
+      "example": "قبل از خواب تلویزیون را خاموش کن."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "58755c02-1c8e-57da-a482-4c2092be22be",
+  "english": "turn on",
+  "head_word_id": "a2b08fde-257f-5dcd-8f39-bec8bec34603",
+  "head_english": "turn",
+  "frequency_rank": 1427,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "tərn ˈɑn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/turn-on.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "11ea7d99-4d76-5b97-9108-124a4ee2688c",
+    "sense_order": 1,
+    "definition_en": "to start a machine, light, or device by pressing a button or switch",
+    "example_en": "Turn on the light, please.",
+    "translations": [
+     {
+      "id": "d3913a64-7a8a-5160-beed-e59c1fcfa6f4",
+      "language_code": "fa",
+      "meaning": "روشن کردن (دستگاه یا چراغ)",
+      "example": "لطفاً چراغ را روشن کن."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "88642fc2-2363-548e-8458-eedac4622831",
+  "english": "wake up",
+  "head_word_id": "6b0bb92a-d439-556c-a76e-0f05af9e1a0b",
+  "head_english": "wake",
+  "frequency_rank": 1448,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "weɪk ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/wake-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "5d78988c-c8a9-5104-8224-8ef22f68c798",
+    "sense_order": 1,
+    "definition_en": "to stop sleeping; to make someone stop sleeping",
+    "example_en": "I wake up early on work days.",
+    "translations": [
+     {
+      "id": "d647941e-21f6-522b-b4f1-31db94734a88",
+      "language_code": "fa",
+      "meaning": "بیدار شدن؛ بیدار کردن",
+      "example": "روزهای کاری زود بیدار می‌شوم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "360ad86b-d801-5293-ae21-0a24720428e7",
+  "english": "work out",
+  "head_word_id": "c9ad35ca-7630-58ce-9fa9-b74a96e1d26b",
+  "head_english": "work",
+  "frequency_rank": 1469,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "wərk ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/work-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "d5dfd44a-ea0b-5246-bf28-0b18b603f2a2",
+    "sense_order": 1,
+    "definition_en": "to exercise in order to keep your body fit and strong",
+    "example_en": "I work out at the gym three times a week.",
+    "translations": [
+     {
+      "id": "cbecd8ae-343d-57d7-b8af-4d01c35c20b4",
+      "language_code": "fa",
+      "meaning": "ورزش کردن؛ تمرین بدنی",
+      "example": "من هفته‌ای سه بار در باشگاه ورزش می‌کنم."
+     }
+    ]
+   },
+   {
+    "id": "cdb5a419-0c31-55ea-9219-405a7ada4964",
+    "sense_order": 2,
+    "definition_en": "to develop successfully, or to find the answer to a problem",
+    "example_en": "I hope everything will work out well.",
+    "translations": [
+     {
+      "id": "acfec630-5da6-5a14-bcb7-191dab4ad369",
+      "language_code": "fa",
+      "meaning": "درست شدن؛ حل شدن",
+      "example": "امیدوارم همه‌چیز خوب درست شود."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cdf315e0-b6c3-5a2d-a2b1-1e4ad91b42e2",
+  "english": "write down",
+  "head_word_id": "278822bd-0294-55d5-8cbd-bc24c28eb360",
+  "head_english": "write",
+  "frequency_rank": 1490,
+  "level": "A2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "raɪt ˈdaʊn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/write-down.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "7634eae9-4971-58b1-88b4-0be91809fa28",
+    "sense_order": 1,
+    "definition_en": "to write something on paper so that you can remember it",
+    "example_en": "Write down my phone number.",
+    "translations": [
+     {
+      "id": "6f067589-e8ae-5aa2-b562-bc194c63a0ba",
+      "language_code": "fa",
+      "meaning": "یادداشت کردن",
+      "example": "شماره تلفنم را یادداشت کن."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "9d84b41f-afc3-5e87-a53f-57ecbf761ae0",
+  "english": "ask out",
+  "head_word_id": "36647244-21b0-5a6f-82a4-8cc5693aeacd",
+  "head_english": "ask",
+  "frequency_rank": 1513,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "æsk ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/ask-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "c9ae5c3f-637a-564d-ae77-b44003affadf",
+    "sense_order": 1,
+    "definition_en": "to invite someone to go out with you, usually on a date",
+    "example_en": "He wants to ask her out for dinner.",
+    "translations": [
+     {
+      "id": "57a9f4b7-0485-5664-81d5-a911a15eafdb",
+      "language_code": "fa",
+      "meaning": "دعوت کردن برای قرار (آشنایی)",
+      "example": "او می‌خواهد او را برای شام دعوت کند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "82a915fb-68f5-50f9-9341-7ccc53ca88aa",
+  "english": "break down",
+  "head_word_id": "372cb069-f3c1-5ee4-a8b9-206dafad44ec",
+  "head_english": "break",
+  "frequency_rank": 1537,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "breɪk ˈdaʊn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/break-down.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "76ad3bf6-303e-5086-8d33-63c7b6a40709",
+    "sense_order": 1,
+    "definition_en": "(of a machine or vehicle) to stop working",
+    "example_en": "Our car broke down on the way home.",
+    "translations": [
+     {
+      "id": "37908d89-1857-58e6-a5fd-cc5d0292e0a4",
+      "language_code": "fa",
+      "meaning": "خراب شدن (ماشین)",
+      "example": "ماشینمان در راه خانه خراب شد."
+     }
+    ]
+   },
+   {
+    "id": "10c3967c-100a-58ae-b39c-fc3b112a9c50",
+    "sense_order": 2,
+    "definition_en": "to become very unhappy and start crying, or to lose control of your feelings",
+    "example_en": "She broke down when she heard the news.",
+    "translations": [
+     {
+      "id": "925daa15-a37c-510b-9570-c7ea42dcc458",
+      "language_code": "fa",
+      "meaning": "از پا درآمدن؛ زار زار گریه کردن",
+      "example": "او وقتی خبر را شنید از پا درآمد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0c2b7a8a-86af-55e6-b3fc-68f67ace7658",
+  "english": "break in",
+  "head_word_id": "372cb069-f3c1-5ee4-a8b9-206dafad44ec",
+  "head_english": "break",
+  "frequency_rank": 1561,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "breɪk ˈɪn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/break-in.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "bbb4d775-7f61-55c8-8134-7cf97716bbda",
+    "sense_order": 1,
+    "definition_en": "to enter a building by force, usually to steal something",
+    "example_en": "Thieves broke in through the back window.",
+    "translations": [
+     {
+      "id": "e6621ccb-8de0-54f4-8145-adc87bd65a39",
+      "language_code": "fa",
+      "meaning": "به زور وارد شدن (برای دزدی)",
+      "example": "دزدها از پنجره پشتی به زور وارد شدند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3e7ca7af-f31e-552d-83ea-9cde0bd58636",
+  "english": "break out",
+  "head_word_id": "372cb069-f3c1-5ee4-a8b9-206dafad44ec",
+  "head_english": "break",
+  "frequency_rank": 1586,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "breɪk ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/break-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "cc0de886-a58a-5ce5-9299-ca397452e3aa",
+    "sense_order": 1,
+    "definition_en": "to start suddenly, especially a war, fire, or disease; to escape from prison",
+    "example_en": "A fire broke out in the building last night.",
+    "translations": [
+     {
+      "id": "ad67e722-793a-5365-b3bd-0bdae480c934",
+      "language_code": "fa",
+      "meaning": "شروع شدن ناگهانی (جنگ، آتش، بیماری)؛ فرار از زندان",
+      "example": "دیشب در ساختمان آتش‌سوزی شروع شد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fbfa7a93-670c-5a5b-a11a-5bf7b68cf188",
+  "english": "break up",
+  "head_word_id": "372cb069-f3c1-5ee4-a8b9-206dafad44ec",
+  "head_english": "break",
+  "frequency_rank": 1610,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "breɪk ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/break-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "69130f86-a359-58c6-943c-819e24e5d8e3",
+    "sense_order": 1,
+    "definition_en": "to end a romantic relationship; to separate into smaller pieces",
+    "example_en": "They broke up after two years together.",
+    "translations": [
+     {
+      "id": "66886ba6-7919-5c41-8c4e-9aeebbc8451d",
+      "language_code": "fa",
+      "meaning": "رابطه را به هم زدن؛ جدا شدن",
+      "example": "آن‌ها بعد از دو سال با هم بودن جدا شدند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dd66b7d6-839c-50e4-b573-cf75e2f3e9c5",
+  "english": "bring back",
+  "head_word_id": "4e94d0cf-f718-5d8a-84a3-376782825880",
+  "head_english": "bring",
+  "frequency_rank": 1634,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "brɪŋ ˈbæk",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/bring-back.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "83968597-ed1c-5775-8db2-0e71684eba3b",
+    "sense_order": 1,
+    "definition_en": "to return something to the place it came from; to make someone remember something",
+    "example_en": "Bring back the book tomorrow.",
+    "translations": [
+     {
+      "id": "8d4f647b-31fe-5549-9d00-c9d1e5f53fc2",
+      "language_code": "fa",
+      "meaning": "برگرداندن؛ به یاد آوردن",
+      "example": "کتاب را فردا برگردان."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b69b0c1c-de24-5abf-b0db-511defa5e8ae",
+  "english": "bring up",
+  "head_word_id": "4e94d0cf-f718-5d8a-84a3-376782825880",
+  "head_english": "bring",
+  "frequency_rank": 1658,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "brɪŋ ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/bring-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "af734344-093d-52d8-aba3-e7c4070087aa",
+    "sense_order": 1,
+    "definition_en": "to care for a child until they become an adult",
+    "example_en": "Her grandmother brought her up.",
+    "translations": [
+     {
+      "id": "15bdeb2b-2d6d-5b54-b3d4-238f6eb949a0",
+      "language_code": "fa",
+      "meaning": "بزرگ کردن (بچه)",
+      "example": "مادربزرگش او را بزرگ کرد."
+     }
+    ]
+   },
+   {
+    "id": "9b8e6bac-b131-5e5c-89f3-e36d169d0a39",
+    "sense_order": 2,
+    "definition_en": "to start talking about a subject",
+    "example_en": "Do not bring up money at dinner.",
+    "translations": [
+     {
+      "id": "25b0af2e-a924-5424-a742-d40a22881882",
+      "language_code": "fa",
+      "meaning": "مطرح کردن (موضوعی)",
+      "example": "سر شام موضوع پول را مطرح نکن."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f593e777-dd8e-5ede-8de8-72d678aa13f5",
+  "english": "carry on",
+  "head_word_id": "3d3df732-0847-5ff6-a194-891695259fd5",
+  "head_english": "carry",
+  "frequency_rank": 1682,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ˈkæri ˈɑn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/carry-on.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "c158103e-d099-5490-a324-ecbaadc71d6b",
+    "sense_order": 1,
+    "definition_en": "to continue doing something",
+    "example_en": "Carry on with your work, please.",
+    "translations": [
+     {
+      "id": "cd9b9a58-92a5-5041-9349-f0fc830c6a91",
+      "language_code": "fa",
+      "meaning": "ادامه دادن",
+      "example": "لطفاً به کارت ادامه بده."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eb213dd8-a882-555e-8895-e1155bd968fb",
+  "english": "catch up",
+  "head_word_id": "3bb12a0d-918d-5508-b3be-30c0df1b8d32",
+  "head_english": "catch",
+  "frequency_rank": 1707,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "kæʧ ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/catch-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "18eb79ce-a840-5315-8f3b-9c16672efbcf",
+    "sense_order": 1,
+    "definition_en": "to reach the same level or point as someone ahead of you; to learn the latest news",
+    "example_en": "Run fast to catch up with them.",
+    "translations": [
+     {
+      "id": "5b581e6a-87f8-5e09-aa97-f64fa040ecce",
+      "language_code": "fa",
+      "meaning": "به کسی رسیدن؛ از اخبار مطلع شدن",
+      "example": "سریع بدو تا به آن‌ها برسی."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "22756cbe-21c1-5f29-9658-11de9db9dcea",
+  "english": "check out",
+  "head_word_id": "6f9acaf9-7765-545d-b4b2-658100fc67ca",
+  "head_english": "check",
+  "frequency_rank": 1731,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ʧɛk ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/check-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "96741817-6959-5c76-aa9e-d76143e06d1d",
+    "sense_order": 1,
+    "definition_en": "to leave a hotel after paying your bill",
+    "example_en": "We must check out before noon.",
+    "translations": [
+     {
+      "id": "9baa506f-5093-53b6-9439-a2784f776251",
+      "language_code": "fa",
+      "meaning": "تسویه و ترک کردن (هتل)",
+      "example": "باید قبل از ظهر هتل را ترک کنیم."
+     }
+    ]
+   },
+   {
+    "id": "13233735-6cd9-5b56-b236-f908e8ca6094",
+    "sense_order": 2,
+    "definition_en": "to look at something because it is interesting (informal)",
+    "example_en": "Check out this new song!",
+    "translations": [
+     {
+      "id": "009b0ffc-01e2-5aa4-8913-5b3925497f6d",
+      "language_code": "fa",
+      "meaning": "نگاه کردن و امتحان کردن (غیررسمی)",
+      "example": "این آهنگ جدید را نگاه کن!"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "98513245-20a9-5b5c-8bb4-fbd3f58c62ab",
+  "english": "come across",
+  "head_word_id": "50e52ab6-5583-5bb3-bfe1-0a70a7e0e7d8",
+  "head_english": "come",
+  "frequency_rank": 1755,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "kəm əˈkrɔs",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/come-across.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "d922cadb-b3a4-5896-bfbd-1c4636a7866f",
+    "sense_order": 1,
+    "definition_en": "to find or meet someone or something by chance",
+    "example_en": "I came across an old photo yesterday.",
+    "translations": [
+     {
+      "id": "334412ff-6b88-5ed3-8bbc-4ad8213a1df5",
+      "language_code": "fa",
+      "meaning": "اتفاقی پیدا کردن یا دیدن",
+      "example": "دیروز اتفاقی یک عکس قدیمی پیدا کردم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1073561a-9ffa-5aa6-ac0c-54b0ecb64a4e",
+  "english": "come over",
+  "head_word_id": "50e52ab6-5583-5bb3-bfe1-0a70a7e0e7d8",
+  "head_english": "come",
+  "frequency_rank": 1779,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "kəm ˈoʊvər",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/come-over.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "a7c3097b-90f4-585b-a784-4b8756d377cb",
+    "sense_order": 1,
+    "definition_en": "to visit someone at their home, usually for a short time",
+    "example_en": "Come over for tea tomorrow.",
+    "translations": [
+     {
+      "id": "459904f2-a23d-5e47-a504-57527e1dc2f2",
+      "language_code": "fa",
+      "meaning": "به خانه کسی رفتن (سر زدن)",
+      "example": "فردا برای چای به خانه‌مان بیا."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ab710211-c315-5752-80c6-8bf258ada54c",
+  "english": "come up with",
+  "head_word_id": "50e52ab6-5583-5bb3-bfe1-0a70a7e0e7d8",
+  "head_english": "come",
+  "frequency_rank": 1803,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "kəm ˈəp ˌwɪð",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/come-up-with.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "1785e64d-0118-5a8c-949f-f58485386bce",
+    "sense_order": 1,
+    "definition_en": "to think of an idea, plan, or solution",
+    "example_en": "We need to come up with a good plan.",
+    "translations": [
+     {
+      "id": "7945c0be-b218-58d4-b82d-747b8feea170",
+      "language_code": "fa",
+      "meaning": "به فکری رسیدن؛ ایده دادن",
+      "example": "باید به یک نقشه خوب برسیم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de20ea81-d26f-58f7-9b5a-dbb3aa346397",
+  "english": "deal with",
+  "head_word_id": "3ec9c1cc-63c1-5ca5-9b1f-439eb6d11294",
+  "head_english": "deal",
+  "frequency_rank": 1827,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "dil ˈwɪð",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/deal-with.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "da5e70c7-9003-522c-9755-b0ab70774445",
+    "sense_order": 1,
+    "definition_en": "to take action to solve a problem or handle a person or subject",
+    "example_en": "We must deal with this problem now.",
+    "translations": [
+     {
+      "id": "663ac810-203f-55be-b7fb-f45e780536f7",
+      "language_code": "fa",
+      "meaning": "رسیدگی کردن؛ از پس چیزی برآمدن",
+      "example": "باید همین حالا به این مشکل رسیدگی کنیم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "8c189474-4cf9-5f04-b0c0-84b36b423472",
+  "english": "die out",
+  "head_word_id": "54934965-be8a-556e-b18f-ada94492fd57",
+  "head_english": "die",
+  "frequency_rank": 1852,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "daɪ ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/die-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "e2691494-ab14-5c00-97b0-84b4ccafc991",
+    "sense_order": 1,
+    "definition_en": "to disappear completely; to become extinct",
+    "example_en": "Many languages die out every year.",
+    "translations": [
+     {
+      "id": "9d5e2028-674e-51c3-9a13-d7771462d4db",
+      "language_code": "fa",
+      "meaning": "منقرض شدن؛ از بین رفتن",
+      "example": "هر سال زبان‌های زیادی منقرض می‌شوند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3e4dffcb-8099-587b-a67f-71602bfc974a",
+  "english": "drop off",
+  "head_word_id": "8d18ab29-8eb9-523f-b211-f4a65fe5e8a9",
+  "head_english": "drop",
+  "frequency_rank": 1876,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "drɑp ˈɔf",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/drop-off.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "ea211a0f-9505-575c-963f-cb4cc856c459",
+    "sense_order": 1,
+    "definition_en": "to take someone or something to a place in a vehicle and leave them there",
+    "example_en": "I will drop you off at the station.",
+    "translations": [
+     {
+      "id": "29a90259-279c-5e8e-a9da-7eb1d6e770c5",
+      "language_code": "fa",
+      "meaning": "رساندن و پیاده کردن (کسی را جایی)",
+      "example": "تو را در ایستگاه می‌رسانم و پیاده می‌کنم."
+     }
+    ]
+   },
+   {
+    "id": "daa80d25-4794-5d85-b784-6c55edf65287",
+    "sense_order": 2,
+    "definition_en": "to become less in amount or level",
+    "example_en": "Sales drop off in winter.",
+    "translations": [
+     {
+      "id": "e5ab3e4d-3cb6-526c-83cc-250952ee7caf",
+      "language_code": "fa",
+      "meaning": "کم شدن؛ افت کردن",
+      "example": "فروش در زمستان کم می‌شود."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "8d3a5fc8-4dab-538a-a975-b0ee2ff69b3f",
+  "english": "end up",
+  "head_word_id": "7b74ffee-0d0a-507d-bc58-cc871b32a312",
+  "head_english": "end",
+  "frequency_rank": 1900,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɛnd ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/end-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "66b52499-3953-58a1-8cf6-cb23041e5734",
+    "sense_order": 1,
+    "definition_en": "to finally be in a place or situation, often unexpectedly",
+    "example_en": "We took the wrong road and ended up in a village.",
+    "translations": [
+     {
+      "id": "95a72c26-6bc8-53e1-aea9-78a2f37cd5cb",
+      "language_code": "fa",
+      "meaning": "سرانجام به جایی رسیدن؛ کار به جایی کشیدن",
+      "example": "راه را اشتباه رفتیم و سر از یک روستا درآوردیم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "7dcca8ca-5414-5fe2-9af4-fbd4cbf8c796",
+  "english": "figure out",
+  "head_word_id": "760fe831-2467-557f-ad79-0383c15f9f34",
+  "head_english": "figure",
+  "frequency_rank": 1924,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ˈfɪɡjər ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/figure-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "f65a09f0-df5c-5b58-ac4d-d3b35d2ae609",
+    "sense_order": 1,
+    "definition_en": "to understand something or find the answer by thinking",
+    "example_en": "I cannot figure out this problem.",
+    "translations": [
+     {
+      "id": "bd150b4d-03f0-5ea3-96b0-d1946405467e",
+      "language_code": "fa",
+      "meaning": "فهمیدن؛ راه‌حل را پیدا کردن",
+      "example": "نمی‌توانم این مسئله را بفهمم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "97da03ee-4c42-523a-9e02-57c9cbbf3664",
+  "english": "fill out",
+  "head_word_id": "be05f0f0-96bf-5eb1-af65-6ea2939fe686",
+  "head_english": "fill",
+  "frequency_rank": 1948,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "fɪl ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/fill-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "fcd4a810-a05f-5cc1-8e2a-c87c55c0705a",
+    "sense_order": 1,
+    "definition_en": "to complete a form by writing information in its spaces",
+    "example_en": "Fill out the application form carefully.",
+    "translations": [
+     {
+      "id": "e1599bda-549c-5a56-8643-ec4582a96b9d",
+      "language_code": "fa",
+      "meaning": "پر کردن (فرم)",
+      "example": "فرم درخواست را با دقت پر کن."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "9ccc7c3a-5962-578f-b852-4ebeaa7f2325",
+  "english": "get by",
+  "head_word_id": "4d5f776c-4514-5dd1-b6bc-525eb3ce86f8",
+  "head_english": "get",
+  "frequency_rank": 1972,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡɛt ˈbaɪ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/get-by.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "20ea5b67-e354-5d35-8ede-a9a849bc326d",
+    "sense_order": 1,
+    "definition_en": "to manage to live with only the money or things you have",
+    "example_en": "They get by on very little money.",
+    "translations": [
+     {
+      "id": "4452bbec-3b5d-5cfa-bb67-f3abddb6417a",
+      "language_code": "fa",
+      "meaning": "با کم گذراندن؛ سر کردن",
+      "example": "آن‌ها با پول خیلی کم سر می‌کنند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cf02ea9f-7a42-5cf6-a11f-3a8587ae318f",
+  "english": "get over",
+  "head_word_id": "4d5f776c-4514-5dd1-b6bc-525eb3ce86f8",
+  "head_english": "get",
+  "frequency_rank": 1997,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡɛt ˈoʊvər",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/get-over.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "deeb96a6-ed53-5b92-b991-b19139560e1d",
+    "sense_order": 1,
+    "definition_en": "to recover from an illness or a sad experience",
+    "example_en": "It took him months to get over the flu.",
+    "translations": [
+     {
+      "id": "3bf28b5c-6c55-5ef9-81a3-c1c88590453f",
+      "language_code": "fa",
+      "meaning": "بهبود یافتن؛ غلبه کردن بر غم",
+      "example": "ماه‌ها طول کشید تا از آنفولانزا خوب شود."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a8f7961e-ee7c-5413-a20a-565ce90f6d90",
+  "english": "get rid of",
+  "head_word_id": "4d5f776c-4514-5dd1-b6bc-525eb3ce86f8",
+  "head_english": "get",
+  "frequency_rank": 2021,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡɛt ˈrɪd ˌəv",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/get-rid-of.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "4675c6b0-02a7-500a-b7b4-adbd4c17c3e0",
+    "sense_order": 1,
+    "definition_en": "to remove or throw away something you do not want",
+    "example_en": "I want to get rid of these old clothes.",
+    "translations": [
+     {
+      "id": "a66d8a48-397e-524d-8c9d-6eb2b522903e",
+      "language_code": "fa",
+      "meaning": "از شر چیزی خلاص شدن؛ دور انداختن",
+      "example": "می‌خواهم از شر این لباس‌های کهنه خلاص شوم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "705572e3-81f5-5d3a-a391-88f56eac6cba",
+  "english": "get through",
+  "head_word_id": "4d5f776c-4514-5dd1-b6bc-525eb3ce86f8",
+  "head_english": "get",
+  "frequency_rank": 2045,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡɛt ˈθru",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/get-through.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "deded43b-83e7-54a8-9f8a-33fb7702e808",
+    "sense_order": 1,
+    "definition_en": "to finish or survive something difficult; to succeed in talking to someone by phone",
+    "example_en": "I tried to call, but I could not get through.",
+    "translations": [
+     {
+      "id": "e2c20919-637c-5444-ba4d-5933711135ad",
+      "language_code": "fa",
+      "meaning": "از پس چیزی برآمدن؛ وصل شدن (تلفن)",
+      "example": "سعی کردم زنگ بزنم ولی وصل نشد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b435b520-8ac9-5979-ac88-1fe71934ccb6",
+  "english": "get together",
+  "head_word_id": "4d5f776c-4514-5dd1-b6bc-525eb3ce86f8",
+  "head_english": "get",
+  "frequency_rank": 2069,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡɛt təˈɡɛðər",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/get-together.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "2e2349f6-9b9b-52b2-980d-a738ba77b566",
+    "sense_order": 1,
+    "definition_en": "to meet with other people socially",
+    "example_en": "We get together every Friday evening.",
+    "translations": [
+     {
+      "id": "b4b55196-e606-5004-be74-c13e1eb87d61",
+      "language_code": "fa",
+      "meaning": "دور هم جمع شدن",
+      "example": "ما هر جمعه عصر دور هم جمع می‌شویم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b42e153e-50c3-510a-ab8d-677d2fe048fd",
+  "english": "give away",
+  "head_word_id": "31034e56-546c-5acc-9781-bb9f2805f7ed",
+  "head_english": "give",
+  "frequency_rank": 2093,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡɪv əˈweɪ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/give-away.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "abd8c362-629c-5891-bb91-394686c7aca1",
+    "sense_order": 1,
+    "definition_en": "to give something to someone for free",
+    "example_en": "She gave away her old books to the school.",
+    "translations": [
+     {
+      "id": "88d8dd39-282a-5fef-ad59-f0bb7b9553fc",
+      "language_code": "fa",
+      "meaning": "بخشیدن؛ رایگان دادن",
+      "example": "او کتاب‌های قدیمی‌اش را به مدرسه بخشید."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "afe87849-5595-5048-adec-e39dd3fee9ab",
+  "english": "give back",
+  "head_word_id": "31034e56-546c-5acc-9781-bb9f2805f7ed",
+  "head_english": "give",
+  "frequency_rank": 2118,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡɪv ˈbæk",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/give-back.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "eaae375b-027f-5af1-b732-b9e5f591ea9c",
+    "sense_order": 1,
+    "definition_en": "to return something to the person who gave or lent it to you",
+    "example_en": "Give back the money you borrowed.",
+    "translations": [
+     {
+      "id": "9a46116e-d5b3-52bd-9c46-9197b4684a55",
+      "language_code": "fa",
+      "meaning": "پس دادن",
+      "example": "پولی را که قرض گرفتی پس بده."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0c907902-209f-5800-a865-3fa176f85b85",
+  "english": "give in",
+  "head_word_id": "31034e56-546c-5acc-9781-bb9f2805f7ed",
+  "head_english": "give",
+  "frequency_rank": 2142,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡɪv ˈɪn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/give-in.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "28c768e5-775c-5378-8b8d-763b66cf840f",
+    "sense_order": 1,
+    "definition_en": "to finally agree to something after resisting it",
+    "example_en": "In the end, the boss gave in to their demands.",
+    "translations": [
+     {
+      "id": "86052579-08ae-5147-96e7-960bc3d39bfe",
+      "language_code": "fa",
+      "meaning": "تسلیم شدن؛ کوتاه آمدن",
+      "example": "در پایان رئیس به خواسته‌های آن‌ها تن داد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d19e79ae-b570-5bfc-8227-92c6cd7c8659",
+  "english": "go through",
+  "head_word_id": "57387f7b-0abb-585b-9c74-6d56048ce626",
+  "head_english": "go",
+  "frequency_rank": 2166,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡoʊ ˈθru",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/go-through.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "ef8bd11a-d7b1-5c29-942b-8e3d7fde80ce",
+    "sense_order": 1,
+    "definition_en": "to experience something difficult or unpleasant",
+    "example_en": "She went through a hard year.",
+    "translations": [
+     {
+      "id": "578a8c88-8e84-5224-9699-338136b10435",
+      "language_code": "fa",
+      "meaning": "از سر گذراندن؛ تجربه کردن (سختی)",
+      "example": "او سال سختی را از سر گذراند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "43de4c9d-68fe-5ba8-bb77-a41310d4c03f",
+  "english": "hand out",
+  "head_word_id": "76474f7b-eb53-5bc0-92bb-4f0e8856ef4b",
+  "head_english": "hand",
+  "frequency_rank": 2190,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "hænd ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/hand-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "4ba6d1e2-36ac-54ba-93f9-824177cfe40b",
+    "sense_order": 1,
+    "definition_en": "to give something to each person in a group",
+    "example_en": "The teacher will hand out the exam papers.",
+    "translations": [
+     {
+      "id": "36c3cfb6-3cfe-59d2-b729-def6577a395f",
+      "language_code": "fa",
+      "meaning": "پخش کردن؛ توزیع کردن",
+      "example": "معلم برگه‌های امتحان را پخش می‌کند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "6e6d8b9b-e9da-5300-88fc-d982f2fc3923",
+  "english": "help out",
+  "head_word_id": "9267da8c-7da2-5eb7-97b5-b6065a5a93d3",
+  "head_english": "help",
+  "frequency_rank": 2214,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "hɛlp ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/help-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "afed5f9c-7538-5451-b20d-72cee31f7f9b",
+    "sense_order": 1,
+    "definition_en": "to help someone by doing a job or giving money, especially in a difficult situation",
+    "example_en": "Can you help out with the cleaning?",
+    "translations": [
+     {
+      "id": "38c59fb3-413b-5235-812f-689a1ae4907a",
+      "language_code": "fa",
+      "meaning": "کمک کردن (در کار یا گرفتاری)",
+      "example": "می‌توانی در نظافت کمک کنی؟"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "5f82da55-df26-5546-ba9e-e3cb73269c3d",
+  "english": "keep up",
+  "head_word_id": "47b1c1d9-ba7b-5f0b-93b7-6cab74be9088",
+  "head_english": "keep",
+  "frequency_rank": 2238,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "kip ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/keep-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "da35f97c-7914-5001-8288-383f746d513f",
+    "sense_order": 1,
+    "definition_en": "to move or learn at the same speed as others; to continue something at the same level",
+    "example_en": "Walk slower, I cannot keep up.",
+    "translations": [
+     {
+      "id": "86f1bdae-4784-5aea-9d65-e9ce829f7441",
+      "language_code": "fa",
+      "meaning": "هم‌پا شدن؛ عقب نماندن",
+      "example": "آهسته‌تر راه برو، نمی‌توانم هم‌پایت بیایم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "14025975-a997-58ce-9c05-f301b1b4a902",
+  "english": "knock down",
+  "head_word_id": "d7ea9488-feab-54e1-82db-712714556232",
+  "head_english": "knock",
+  "frequency_rank": 2263,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "nɑk ˈdaʊn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/knock-down.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "16f1050f-ae14-59f8-a910-6fd6de23d47e",
+    "sense_order": 1,
+    "definition_en": "to hit someone or something so they fall to the ground; to destroy a building",
+    "example_en": "The old building will be knocked down.",
+    "translations": [
+     {
+      "id": "79a8b69a-92b2-593d-936e-423f16428b37",
+      "language_code": "fa",
+      "meaning": "زمین زدن؛ تخریب کردن",
+      "example": "ساختمان قدیمی تخریب خواهد شد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "9ec2fb5f-17a0-54b0-8d46-8d834a202adb",
+  "english": "knock over",
+  "head_word_id": "d7ea9488-feab-54e1-82db-712714556232",
+  "head_english": "knock",
+  "frequency_rank": 2287,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "nɑk ˈoʊvər",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/knock-over.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "bc8cfbb5-29ba-5d15-b047-4de8fcb8aaf9",
+    "sense_order": 1,
+    "definition_en": "to hit something so that it falls over",
+    "example_en": "Be careful not to knock over the glass.",
+    "translations": [
+     {
+      "id": "daf53b5f-7408-535a-ab3d-0b87d42674b6",
+      "language_code": "fa",
+      "meaning": "واژگون کردن؛ انداختن",
+      "example": "مواظب باش لیوان را واژگون نکنی."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "884b2bf9-1154-5bee-a84a-768b2ef1921a",
+  "english": "let down",
+  "head_word_id": "12066411-f196-51c5-9c46-95d018b6317e",
+  "head_english": "let",
+  "frequency_rank": 2311,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "lɛt ˈdaʊn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/let-down.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "da40cca4-afef-50f1-9991-a6d63a092f7a",
+    "sense_order": 1,
+    "definition_en": "to disappoint someone by not doing what they expected",
+    "example_en": "Do not let down your friends.",
+    "translations": [
+     {
+      "id": "ac9634a8-6ff7-5094-b86d-a4514ca91128",
+      "language_code": "fa",
+      "meaning": "ناامید کردن؛ کسی را تنها گذاشتن",
+      "example": "دوستانت را ناامید نکن."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "78a003ef-edac-58d1-8dde-d1ce8b96042a",
+  "english": "look forward to",
+  "head_word_id": "a1a3fd5d-e605-5bdf-b102-cc6247734e3c",
+  "head_english": "look",
+  "frequency_rank": 2335,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "lʊk ˈfɔrwərd ˌtu",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/look-forward-to.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "4e86464d-8c13-53ec-a0b1-089c0e2cc49c",
+    "sense_order": 1,
+    "definition_en": "to feel pleased and excited about something that is going to happen",
+    "example_en": "I look forward to the holidays.",
+    "translations": [
+     {
+      "id": "65444758-553d-5a7e-b04b-c9bd964aad57",
+      "language_code": "fa",
+      "meaning": "بی‌صبرانه منتظر بودن؛ مشتاق بودن",
+      "example": "بی‌صبرانه منتظر تعطیلاتم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a4b727f6-f8f3-5c14-96fe-3104d5491279",
+  "english": "look into",
+  "head_word_id": "a1a3fd5d-e605-5bdf-b102-cc6247734e3c",
+  "head_english": "look",
+  "frequency_rank": 2359,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "lʊk ˈɪntu",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/look-into.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "b120f8d5-90f8-5f01-897a-9499b3767a6a",
+    "sense_order": 1,
+    "definition_en": "to investigate or examine something carefully",
+    "example_en": "The police will look into the matter.",
+    "translations": [
+     {
+      "id": "bd4667ed-f9c9-516e-87ee-ff8229a0ee9a",
+      "language_code": "fa",
+      "meaning": "بررسی کردن؛ رسیدگی کردن",
+      "example": "پلیس به این موضوع رسیدگی می‌کند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "118e840d-cf49-5ffc-b51a-c9b25bc2eb7e",
+  "english": "look out",
+  "head_word_id": "a1a3fd5d-e605-5bdf-b102-cc6247734e3c",
+  "head_english": "look",
+  "frequency_rank": 2383,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "lʊk ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/look-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "14f4d5c5-b54e-5bdc-bd75-b9f0e6043c69",
+    "sense_order": 1,
+    "definition_en": "used to warn someone to be careful because of danger",
+    "example_en": "Look out! There is a car coming.",
+    "translations": [
+     {
+      "id": "3be3ace3-e539-59b8-a745-0ef02b70e4a0",
+      "language_code": "fa",
+      "meaning": "مواظب باش! (هشدار خطر)",
+      "example": "مواظب باش! یک ماشین دارد می‌آید."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "51db58f0-ef8b-523a-b25c-177e82b88d67",
+  "english": "look up",
+  "head_word_id": "a1a3fd5d-e605-5bdf-b102-cc6247734e3c",
+  "head_english": "look",
+  "frequency_rank": 2408,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "lʊk ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/look-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "7ac217a7-e846-5f20-a12f-f5844f1ab6ad",
+    "sense_order": 1,
+    "definition_en": "to search for information in a book or on a computer",
+    "example_en": "Look up the word in the dictionary.",
+    "translations": [
+     {
+      "id": "86c76fd3-9f9c-5340-94de-9737084a80d4",
+      "language_code": "fa",
+      "meaning": "جستجو کردن (در کتاب یا اینترنت)",
+      "example": "این کلمه را در فرهنگ لغت جستجو کن."
+     }
+    ]
+   },
+   {
+    "id": "eb3326b7-8ec5-5081-9666-e7a84df93b0d",
+    "sense_order": 2,
+    "definition_en": "to become better; to improve",
+    "example_en": "Things are looking up for our business.",
+    "translations": [
+     {
+      "id": "509b1bed-1b0c-5a1c-968d-f90048ef4835",
+      "language_code": "fa",
+      "meaning": "بهتر شدن؛ رو به بهبود رفتن",
+      "example": "اوضاع برای کسب‌وکار ما رو به بهبود است."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2716014a-efdd-593e-b842-38f984ac7c4d",
+  "english": "make up",
+  "head_word_id": "a19440ae-1de5-543f-8beb-f1007a93ebb2",
+  "head_english": "make",
+  "frequency_rank": 2432,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "meɪk ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/make-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "b7030a29-ee55-553d-8f7f-2ec730b3c9fb",
+    "sense_order": 1,
+    "definition_en": "to invent a story or excuse that is not true",
+    "example_en": "He made up an excuse for being late.",
+    "translations": [
+     {
+      "id": "d9148d69-a3fc-538b-9a5a-ddfbe04320bc",
+      "language_code": "fa",
+      "meaning": "از خود درآوردن؛ ساختن (داستان یا بهانه)",
+      "example": "او برای دیر آمدنش بهانه‌ای از خود درآورد."
+     }
+    ]
+   },
+   {
+    "id": "bd5cfd6e-045f-5ffe-bce0-9c56b24ae9f0",
+    "sense_order": 2,
+    "definition_en": "to become friends again after an argument",
+    "example_en": "They argued yesterday but made up today.",
+    "translations": [
+     {
+      "id": "fc198fee-ca6d-5ff6-8988-1f4a34da2e90",
+      "language_code": "fa",
+      "meaning": "آشتی کردن",
+      "example": "آن‌ها دیروز دعوا کردند ولی امروز آشتی کردند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "25ad6ce5-d541-5e24-95ab-339d85e1a51a",
+  "english": "move in",
+  "head_word_id": "72a64eaa-874c-595e-8c65-4015a32583e8",
+  "head_english": "move",
+  "frequency_rank": 2456,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "muv ˈɪn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/move-in.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "9b13d545-9f6f-5bc6-a2de-597d9d8d8d11",
+    "sense_order": 1,
+    "definition_en": "to start living in a new home",
+    "example_en": "We move in to the new flat next week.",
+    "translations": [
+     {
+      "id": "672318b1-6109-5649-b1f3-bd6296660dbf",
+      "language_code": "fa",
+      "meaning": "اسباب‌کشی کردن و ساکن شدن",
+      "example": "هفته بعد به آپارتمان جدید نقل مکان می‌کنیم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d87c67e7-3359-5356-9fe8-ca06d74c9b07",
+  "english": "move on",
+  "head_word_id": "72a64eaa-874c-595e-8c65-4015a32583e8",
+  "head_english": "move",
+  "frequency_rank": 2480,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "muv ˈɑn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/move-on.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "60adbd15-629b-5ea7-8d25-13676a6d2a6d",
+    "sense_order": 1,
+    "definition_en": "to leave a past situation behind and start something new",
+    "example_en": "It is time to move on and find a new job.",
+    "translations": [
+     {
+      "id": "5e3c8e42-1156-5d9e-bd2a-64422e3c7269",
+      "language_code": "fa",
+      "meaning": "گذشتن و ادامه دادن (بعد از یک دوره)",
+      "example": "وقت آن است که بگذری و کار تازه‌ای پیدا کنی."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "9c4d2407-2686-5420-899b-68f45a7afab2",
+  "english": "move out",
+  "head_word_id": "72a64eaa-874c-595e-8c65-4015a32583e8",
+  "head_english": "move",
+  "frequency_rank": 2504,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "muv ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/move-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "88553b97-9dee-5e90-8562-efcb26236af1",
+    "sense_order": 1,
+    "definition_en": "to leave a home permanently and take your things with you",
+    "example_en": "He will move out at the end of the month.",
+    "translations": [
+     {
+      "id": "159d584c-f189-5d3e-ac25-14de2144a5a3",
+      "language_code": "fa",
+      "meaning": "از خانه رفتن؛ تخلیه کردن",
+      "example": "او آخر ماه از خانه می‌رود."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "811511e5-07bc-557e-896c-49d0358e7f42",
+  "english": "pay off",
+  "head_word_id": "0a741e6a-9424-53d2-a81c-bf1085a3b00f",
+  "head_english": "pay",
+  "frequency_rank": 2529,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "peɪ ˈɔf",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/pay-off.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "f509794c-5182-5d95-814c-7ff20d45792a",
+    "sense_order": 1,
+    "definition_en": "to pay all the money you owe for something",
+    "example_en": "It took years to pay off the loan.",
+    "translations": [
+     {
+      "id": "a49b92ee-1933-56b4-bb8c-77a45bd85c53",
+      "language_code": "fa",
+      "meaning": "تسویه کردن (وام یا بدهی)",
+      "example": "تسویه وام سال‌ها طول کشید."
+     }
+    ]
+   },
+   {
+    "id": "b0b2cf99-c383-5be5-9fd8-53998b715ce0",
+    "sense_order": 2,
+    "definition_en": "to be successful and bring good results",
+    "example_en": "Hard work will pay off one day.",
+    "translations": [
+     {
+      "id": "0ad2ad4d-8823-51aa-9b4a-863184e445e7",
+      "language_code": "fa",
+      "meaning": "نتیجه دادن؛ به ثمر رسیدن",
+      "example": "سخت‌کوشی یک روز نتیجه می‌دهد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "43a61fa9-1a67-5626-aab5-50015c3a6ced",
+  "english": "plug in",
+  "head_word_id": "05e46901-4d04-5dc2-9186-eba39926f21a",
+  "head_english": "plug",
+  "frequency_rank": 2553,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "pləɡ ˈɪn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/plug-in.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "ceaf6aa3-12db-5392-aa12-d743c892e0c5",
+    "sense_order": 1,
+    "definition_en": "to connect an electrical device to the power supply or to another device",
+    "example_en": "Plug in your phone, the battery is low.",
+    "translations": [
+     {
+      "id": "797ce8a4-5597-5a9c-abb3-9ca2de49196a",
+      "language_code": "fa",
+      "meaning": "به برق زدن؛ وصل کردن",
+      "example": "گوشیت را به برق بزن، باتری‌اش کم است."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fa7f1f6a-7bce-5a8d-898b-d6cea39e0df1",
+  "english": "point out",
+  "head_word_id": "61133404-bd0c-5e9e-a88d-b0289d403422",
+  "head_english": "point",
+  "frequency_rank": 2577,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "pɔɪnt ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/point-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "2605322c-a830-584f-b444-260b22e25aaf",
+    "sense_order": 1,
+    "definition_en": "to show or mention something important to someone",
+    "example_en": "She pointed out my mistake politely.",
+    "translations": [
+     {
+      "id": "f4714356-6664-5ac6-8b4c-67707c0eb09f",
+      "language_code": "fa",
+      "meaning": "اشاره کردن؛ تذکر دادن",
+      "example": "او مؤدبانه به اشتباهم اشاره کرد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1f65d2b0-c215-5dc7-9c7d-c46be9c1a7d7",
+  "english": "print out",
+  "head_word_id": "ba3b4850-925c-5dec-9dc5-9679753567f9",
+  "head_english": "print",
+  "frequency_rank": 2601,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "prɪnt ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/print-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "a7f20a57-a7ea-55e8-b628-914feb8d0a10",
+    "sense_order": 1,
+    "definition_en": "to produce a paper copy of a computer document",
+    "example_en": "Print out two copies of the ticket.",
+    "translations": [
+     {
+      "id": "86f60bc2-60c8-5f18-8aa5-42bf0ba4b09a",
+      "language_code": "fa",
+      "meaning": "چاپ کردن؛ پرینت گرفتن",
+      "example": "دو نسخه از بلیط چاپ کن."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a6431795-4ce9-5816-adb5-92d61c5e1fdf",
+  "english": "put off",
+  "head_word_id": "66d275c1-560a-5e78-8285-e5b3671f1273",
+  "head_english": "put",
+  "frequency_rank": 2625,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "pʊt ˈɔf",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/put-off.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "0613d973-5413-50e9-885e-8981786b7c1d",
+    "sense_order": 1,
+    "definition_en": "to delay doing something until a later time",
+    "example_en": "Do not put off your homework until Sunday.",
+    "translations": [
+     {
+      "id": "adfde62a-a148-56ba-9074-377e7ae93b86",
+      "language_code": "fa",
+      "meaning": "به تعویق انداختن",
+      "example": "تکالیفت را تا یکشنبه به تعویق نینداز."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "682f9767-1123-56af-a147-b14f69bd39b0",
+  "english": "put out",
+  "head_word_id": "66d275c1-560a-5e78-8285-e5b3671f1273",
+  "head_english": "put",
+  "frequency_rank": 2649,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "pʊt ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/put-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "d049f4c1-5e88-5007-9806-ac1afb7d229f",
+    "sense_order": 1,
+    "definition_en": "to stop a fire or a cigarette from burning",
+    "example_en": "Firefighters put out the fire quickly.",
+    "translations": [
+     {
+      "id": "06a9772f-d9b3-573a-95e4-cd5725c47a0d",
+      "language_code": "fa",
+      "meaning": "خاموش کردن (آتش)",
+      "example": "آتش‌نشان‌ها آتش را سریع خاموش کردند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c0c063c7-4280-565e-8e9b-a28ded7ffb46",
+  "english": "put up with",
+  "head_word_id": "66d275c1-560a-5e78-8285-e5b3671f1273",
+  "head_english": "put",
+  "frequency_rank": 2674,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "pʊt ˈəp ˌwɪð",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/put-up-with.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "9d209db4-b564-53df-8e32-413344daccd2",
+    "sense_order": 1,
+    "definition_en": "to accept a bad situation or person without complaining",
+    "example_en": "I cannot put up with this noise.",
+    "translations": [
+     {
+      "id": "e5c56066-f96e-5e39-90bf-d3b92b874382",
+      "language_code": "fa",
+      "meaning": "تحمل کردن؛ ساختن با",
+      "example": "نمی‌توانم این سر و صدا را تحمل کنم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "703bf04c-6495-53cc-b42d-bed84b1e0124",
+  "english": "run out of",
+  "head_word_id": "41386154-9778-561b-9750-59c94351c705",
+  "head_english": "run",
+  "frequency_rank": 2698,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "rən ˈaʊt ˌəv",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/run-out-of.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "ab2d62a6-2e67-5006-bc8f-251d485439be",
+    "sense_order": 1,
+    "definition_en": "to use all of something so that there is none left",
+    "example_en": "We have run out of milk.",
+    "translations": [
+     {
+      "id": "94b50f00-0ab5-506f-b8f0-a9880f3a0226",
+      "language_code": "fa",
+      "meaning": "تمام شدن (چیزی برای کسی)",
+      "example": "شیرمان تمام شده است."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "8d8da386-2100-50e5-8f57-cb928a8128c0",
+  "english": "set off",
+  "head_word_id": "c17841ad-7365-5768-ba86-720e93d843dd",
+  "head_english": "set",
+  "frequency_rank": 2722,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "sɛt ˈɔf",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/set-off.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "38a2cac7-cfc0-529b-b523-a9f513452760",
+    "sense_order": 1,
+    "definition_en": "to start a journey",
+    "example_en": "We set off early in the morning.",
+    "translations": [
+     {
+      "id": "3310c8de-145b-5563-8edb-51ed00bf321e",
+      "language_code": "fa",
+      "meaning": "راه افتادن؛ عازم شدن",
+      "example": "ما صبح زود راه افتادیم."
+     }
+    ]
+   },
+   {
+    "id": "094dcae4-5713-570c-97ba-58b0cccc9b36",
+    "sense_order": 2,
+    "definition_en": "to cause something to start, such as an alarm or an explosion",
+    "example_en": "The smoke set off the fire alarm.",
+    "translations": [
+     {
+      "id": "d718288e-8527-57db-8cb9-f4ea13ff82cd",
+      "language_code": "fa",
+      "meaning": "به صدا درآوردن؛ باعث انفجار یا شروع شدن",
+      "example": "دود آژیر آتش را به صدا درآورد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f5ea910c-f214-5533-a9fd-6491b9b77cba",
+  "english": "set up",
+  "head_word_id": "c17841ad-7365-5768-ba86-720e93d843dd",
+  "head_english": "set",
+  "frequency_rank": 2746,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "sɛt ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/set-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "07b2586e-11d4-50eb-9a61-89b4db07de00",
+    "sense_order": 1,
+    "definition_en": "to start a company or organization; to prepare equipment so it is ready to use",
+    "example_en": "They set up a small online shop.",
+    "translations": [
+     {
+      "id": "04bca60b-11b4-5de4-990e-31dc05b0a590",
+      "language_code": "fa",
+      "meaning": "راه‌اندازی کردن؛ برپا کردن",
+      "example": "آن‌ها یک فروشگاه اینترنتی کوچک راه‌اندازی کردند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f5dcbc07-4ebf-5997-95f8-424a133d70fb",
+  "english": "show up",
+  "head_word_id": "f34bcde9-93a3-5ac7-a376-b838b48e24e2",
+  "head_english": "show",
+  "frequency_rank": 2770,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ʃoʊ ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/show-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "43c57f49-a928-5b9e-9fa6-9d265a8c3985",
+    "sense_order": 1,
+    "definition_en": "to arrive at a place, especially when others are waiting (informal)",
+    "example_en": "He did not show up to the meeting.",
+    "translations": [
+     {
+      "id": "26820cc8-8cc5-50a1-b87a-76a3f16c24f4",
+      "language_code": "fa",
+      "meaning": "حاضر شدن؛ پیداش شدن (غیررسمی)",
+      "example": "او در جلسه حاضر نشد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "7dd845c8-09ea-522a-bb73-8de87118973f",
+  "english": "sort out",
+  "head_word_id": "aaceba3e-014c-530f-9d55-7000ec09259c",
+  "head_english": "sort",
+  "frequency_rank": 2794,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "sɔrt ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/sort-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "36b9d92e-130c-5b16-ab20-baeb5b83777a",
+    "sense_order": 1,
+    "definition_en": "to organize or arrange things; to solve a problem",
+    "example_en": "We need to sort out this problem today.",
+    "translations": [
+     {
+      "id": "fbc28821-47ba-5aaa-be3b-1285a496e380",
+      "language_code": "fa",
+      "meaning": "مرتب کردن؛ حل و فصل کردن",
+      "example": "باید امروز این مشکل را حل و فصل کنیم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "7bc331bc-ab68-566c-bbcf-68d85af0ce5a",
+  "english": "stay up",
+  "head_word_id": "9b5fc3c4-afcb-5569-b3aa-7c79c9e28f17",
+  "head_english": "stay",
+  "frequency_rank": 2819,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "steɪ ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/stay-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "954ea2a4-c7de-5a15-8cb4-89b8d295f0a2",
+    "sense_order": 1,
+    "definition_en": "to go to bed later than usual",
+    "example_en": "We stay up late on weekends.",
+    "translations": [
+     {
+      "id": "917d9002-5673-590c-a1b0-ba0012ca1506",
+      "language_code": "fa",
+      "meaning": "بیدار ماندن تا دیر وقت",
+      "example": "آخر هفته‌ها تا دیر وقت بیدار می‌مانیم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b165d06e-b390-5970-97a3-a38ade5e3acc",
+  "english": "switch off",
+  "head_word_id": "723eebb5-a1ed-54f3-a602-0361702206f9",
+  "head_english": "switch",
+  "frequency_rank": 2843,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "swɪʧ ˈɔf",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/switch-off.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "bb8300e4-2448-5d5f-bb97-06e42fbc38e3",
+    "sense_order": 1,
+    "definition_en": "to turn off a device or machine",
+    "example_en": "Switch off your phones during the film.",
+    "translations": [
+     {
+      "id": "1ee91594-db3b-5ea7-bcce-290a4c64bcfd",
+      "language_code": "fa",
+      "meaning": "خاموش کردن",
+      "example": "در طول فیلم گوشی‌هایتان را خاموش کنید."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d81d1e2f-3713-505b-b18c-b5ed6c2b2618",
+  "english": "switch on",
+  "head_word_id": "723eebb5-a1ed-54f3-a602-0361702206f9",
+  "head_english": "switch",
+  "frequency_rank": 2867,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "swɪʧ ˈɑn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/switch-on.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "25663b1d-137d-528b-ab28-6ac7cfc59c7d",
+    "sense_order": 1,
+    "definition_en": "to turn on a device or machine",
+    "example_en": "Switch on the computer and wait a moment.",
+    "translations": [
+     {
+      "id": "5b47d442-b4b5-59bd-a348-07df431b1a56",
+      "language_code": "fa",
+      "meaning": "روشن کردن",
+      "example": "کامپیوتر را روشن کن و کمی صبر کن."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1d4db3d9-94b7-5428-a88f-a2be5f3dea16",
+  "english": "take back",
+  "head_word_id": "e656fb67-04b2-509b-a17d-bee8b4df775d",
+  "head_english": "take",
+  "frequency_rank": 2891,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "teɪk ˈbæk",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/take-back.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "d1698484-08d6-5be7-967d-92e17b9cb2e3",
+    "sense_order": 1,
+    "definition_en": "to return something to a shop; to admit that something you said was wrong",
+    "example_en": "Take back the shoes if they do not fit.",
+    "translations": [
+     {
+      "id": "7c79ab60-c405-5b63-a282-e6efbb63297d",
+      "language_code": "fa",
+      "meaning": "پس دادن (به فروشگاه)؛ پس گرفتن حرف",
+      "example": "اگر کفش‌ها اندازه نیست آن‌ها را پس بده."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d28f5389-1182-5d6b-b2cb-25b76d5ce21e",
+  "english": "take on",
+  "head_word_id": "e656fb67-04b2-509b-a17d-bee8b4df775d",
+  "head_english": "take",
+  "frequency_rank": 2915,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "teɪk ˈɑn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/take-on.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "8ae9a16c-c07e-5040-bede-278c96b0f8b7",
+    "sense_order": 1,
+    "definition_en": "to accept a job or responsibility",
+    "example_en": "Do not take on more work than you can do.",
+    "translations": [
+     {
+      "id": "e0e2c1aa-7b8e-5fd7-9418-5a4f69f3fe27",
+      "language_code": "fa",
+      "meaning": "پذیرفتن (کار یا مسئولیت)",
+      "example": "بیشتر از توانت کار قبول نکن."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3bf2e5fc-9230-52b9-8dfe-9e5c35b1fe97",
+  "english": "take over",
+  "head_word_id": "e656fb67-04b2-509b-a17d-bee8b4df775d",
+  "head_english": "take",
+  "frequency_rank": 2940,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "teɪk ˈoʊvər",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/take-over.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "f7b53dc3-2ee3-5d83-a6b7-edd623ec4c11",
+    "sense_order": 1,
+    "definition_en": "to take control of a company, country, or activity",
+    "example_en": "A big company took over the small shop.",
+    "translations": [
+     {
+      "id": "5743242d-4679-5ca8-b114-91af725f2c19",
+      "language_code": "fa",
+      "meaning": "به دست گرفتن؛ تصاحب کردن",
+      "example": "یک شرکت بزرگ فروشگاه کوچک را به دست گرفت."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3e7c48f7-c537-58e6-b86b-8835abc6171d",
+  "english": "take up",
+  "head_word_id": "e656fb67-04b2-509b-a17d-bee8b4df775d",
+  "head_english": "take",
+  "frequency_rank": 2964,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "teɪk ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/take-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "decece99-4eba-54a9-804a-827ca1c8bb3c",
+    "sense_order": 1,
+    "definition_en": "to start a new hobby or activity; to use space or time",
+    "example_en": "I want to take up swimming this summer.",
+    "translations": [
+     {
+      "id": "d0f019ce-ac87-554c-903b-a08a5c950424",
+      "language_code": "fa",
+      "meaning": "شروع کردن (سرگرمی یا کار تازه)؛ جا گرفتن",
+      "example": "می‌خواهم تابستان امسال شنا را شروع کنم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "935fcc88-3657-5043-823f-b1ed1c67c451",
+  "english": "think over",
+  "head_word_id": "439bfc22-6974-5ecc-a2c4-a7c317da370b",
+  "head_english": "think",
+  "frequency_rank": 2988,
+  "level": "B1",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "θɪŋk ˈoʊvər",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/think-over.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "04710332-bd87-5970-b6cc-c971f8e15038",
+    "sense_order": 1,
+    "definition_en": "to think carefully about something before making a decision",
+    "example_en": "Think over my offer before you answer.",
+    "translations": [
+     {
+      "id": "82bc85b4-a08c-5dde-afe0-66d0066211cd",
+      "language_code": "fa",
+      "meaning": "خوب فکر کردن؛ سبک‌سنگین کردن",
+      "example": "قبل از جواب دادن خوب به پیشنهادم فکر کن."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "68a09350-e1e8-5cc7-ba0c-e2b99aa4e59d",
+  "english": "bring about",
+  "head_word_id": "4e94d0cf-f718-5d8a-84a3-376782825880",
+  "head_english": "bring",
+  "frequency_rank": 3025,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "brɪŋ əˈbaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/bring-about.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "c5769985-bce4-58a5-bdb0-a25b54a6fc23",
+    "sense_order": 1,
+    "definition_en": "to cause something to happen",
+    "example_en": "The new law brought about many changes.",
+    "translations": [
+     {
+      "id": "1d9e90eb-fb20-5f45-9c67-765c313b15bc",
+      "language_code": "fa",
+      "meaning": "باعث شدن؛ موجب شدن",
+      "example": "قانون جدید تغییرات زیادی به وجود آورد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3323cd04-986b-5322-a784-1d28494110a7",
+  "english": "bring in",
+  "head_word_id": "4e94d0cf-f718-5d8a-84a3-376782825880",
+  "head_english": "bring",
+  "frequency_rank": 3074,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "brɪŋ ˈɪn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/bring-in.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "8b23e778-5d83-5190-80a7-a5c0f5ff312d",
+    "sense_order": 1,
+    "definition_en": "to introduce a new law or system; to earn money",
+    "example_en": "The shop brings in enough money to pay the rent.",
+    "translations": [
+     {
+      "id": "9db63869-f74d-5bd5-8b4b-139d9e507274",
+      "language_code": "fa",
+      "meaning": "به اجرا گذاشتن (قانون تازه)؛ درآمد داشتن",
+      "example": "فروشگاه به اندازه پرداخت اجاره درآمد دارد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "92a784c0-3d65-51cd-a978-47c9e8195d29",
+  "english": "bring out",
+  "head_word_id": "4e94d0cf-f718-5d8a-84a3-376782825880",
+  "head_english": "bring",
+  "frequency_rank": 3123,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "brɪŋ ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/bring-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "0d8e03fc-d54c-5a1a-a166-9521c5b9577c",
+    "sense_order": 1,
+    "definition_en": "to produce and sell a new product; to make a quality more noticeable",
+    "example_en": "The company will bring out a new phone in spring.",
+    "translations": [
+     {
+      "id": "ce36181e-22ba-50b0-ac9f-d587de9196e7",
+      "language_code": "fa",
+      "meaning": "عرضه کردن (محصول تازه)؛ آشکار کردن",
+      "example": "شرکت بهار یک گوشی جدید عرضه می‌کند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "acc8fc11-f43e-5e24-83e0-4f21bd9bec6d",
+  "english": "call off",
+  "head_word_id": "abb46da0-1b01-5d96-bc05-c7a7fa97b8fa",
+  "head_english": "call",
+  "frequency_rank": 3172,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "kɔl ˈɔf",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/call-off.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "cfb5ed92-0973-509c-a968-8d7913d716ca",
+    "sense_order": 1,
+    "definition_en": "to cancel an event or plan",
+    "example_en": "They called off the match because of the rain.",
+    "translations": [
+     {
+      "id": "e9b91548-6828-56a8-98eb-23d475c936f9",
+      "language_code": "fa",
+      "meaning": "لغو کردن",
+      "example": "آن‌ها مسابقه را به دلیل باران لغو کردند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d8c8308e-af19-56eb-a74c-b819c575d619",
+  "english": "come about",
+  "head_word_id": "50e52ab6-5583-5bb3-bfe1-0a70a7e0e7d8",
+  "head_english": "come",
+  "frequency_rank": 3220,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "kəm əˈbaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/come-about.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "696b8270-bd33-5937-8445-f2f234099054",
+    "sense_order": 1,
+    "definition_en": "to happen, usually by chance or as a result of other events",
+    "example_en": "How did this problem come about?",
+    "translations": [
+     {
+      "id": "fef8f227-0338-5cf1-bf61-08884a366423",
+      "language_code": "fa",
+      "meaning": "پیش آمدن؛ رخ دادن",
+      "example": "این مشکل چطور پیش آمد؟"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b529af5a-31d4-5e3a-83c9-28935d6a8b65",
+  "english": "come down with",
+  "head_word_id": "50e52ab6-5583-5bb3-bfe1-0a70a7e0e7d8",
+  "head_english": "come",
+  "frequency_rank": 3269,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "kəm ˈdaʊn ˌwɪð",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/come-down-with.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "ff230171-b18d-5283-b13f-03e7d322a887",
+    "sense_order": 1,
+    "definition_en": "to become ill with a disease, usually not a serious one",
+    "example_en": "I think I am coming down with the flu.",
+    "translations": [
+     {
+      "id": "2af21daa-35c4-51b0-917b-6fb7031f7a0f",
+      "language_code": "fa",
+      "meaning": "مبتلا شدن (به بیماری خفیف)",
+      "example": "فکر کنم دارم آنفولانزا می‌گیرم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d82fcdc2-97ac-505e-82f7-d2ee0d0816d2",
+  "english": "cut down on",
+  "head_word_id": "3e436d4c-bdd0-535c-881d-7396ab357c44",
+  "head_english": "cut",
+  "frequency_rank": 3318,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "kət ˈdaʊn ˌɑn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/cut-down-on.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "8e2dd1b0-6b33-5c4b-a91c-0e795f25ece6",
+    "sense_order": 1,
+    "definition_en": "to reduce the amount of something you eat, use, or do",
+    "example_en": "Try to cut down on sugar.",
+    "translations": [
+     {
+      "id": "7474472e-d0b8-51da-b782-1531c8ebbfba",
+      "language_code": "fa",
+      "meaning": "کم کردن (مصرف چیزی)",
+      "example": "سعی کن مصرف شکر را کم کنی."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "27abba3e-0ef4-53a5-a9df-3aae2f53fdd2",
+  "english": "cut off",
+  "head_word_id": "3e436d4c-bdd0-535c-881d-7396ab357c44",
+  "head_english": "cut",
+  "frequency_rank": 3367,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "kət ˈɔf",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/cut-off.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "56bcdc55-955b-5c0b-992e-1dd6a7dad48b",
+    "sense_order": 1,
+    "definition_en": "to remove something by cutting; to stop the supply of something",
+    "example_en": "They cut off the electricity for two hours.",
+    "translations": [
+     {
+      "id": "2d74aee4-01a5-5e01-97ab-70d5ead50394",
+      "language_code": "fa",
+      "meaning": "بریدن؛ قطع کردن (برق، آب، تلفن)",
+      "example": "آن‌ها برق را برای دو ساعت قطع کردند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d714619d-f811-5aa6-ad1b-f09637cf0496",
+  "english": "do without",
+  "head_word_id": "29c2daec-2ba6-5ea2-96cc-68c03a775f76",
+  "head_english": "do",
+  "frequency_rank": 3415,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "du wɪˈðaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/do-without.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "bad8dd07-dd9d-52f2-9044-0aa605e8c0f7",
+    "sense_order": 1,
+    "definition_en": "to manage to live or continue without something you would like to have",
+    "example_en": "We had to do without hot water for a day.",
+    "translations": [
+     {
+      "id": "e9b53e5a-f4c1-57bb-bd45-21e13c187557",
+      "language_code": "fa",
+      "meaning": "بدون چیزی سر کردن",
+      "example": "مجبور شدیم یک روز بدون آب گرم سر کنیم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "906fe881-770e-5878-87e3-c65b095335e9",
+  "english": "face up to",
+  "head_word_id": "fa46e4c7-6708-5d83-833a-8c507eff0d4c",
+  "head_english": "face",
+  "frequency_rank": 3464,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "feɪs ˈəp ˌtu",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/face-up-to.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "4dbe2193-b0e4-5824-a446-51fccfe62597",
+    "sense_order": 1,
+    "definition_en": "to accept and deal with a difficult fact or problem bravely",
+    "example_en": "You must face up to the truth.",
+    "translations": [
+     {
+      "id": "00e5a8fc-e64b-53ba-bd73-539cfe1f0f15",
+      "language_code": "fa",
+      "meaning": "با واقعیت روبه‌رو شدن؛ پذیرفتن",
+      "example": "باید با حقیقت روبه‌رو شوی."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "28993636-f27c-5325-aec7-994bc149fdb2",
+  "english": "fall out",
+  "head_word_id": "dc6f67f9-61f2-59f6-bc71-de4a06e488ef",
+  "head_english": "fall",
+  "frequency_rank": 3513,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "fɔl ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/fall-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "5104064e-628f-5ad5-9d87-35b28bd5362c",
+    "sense_order": 1,
+    "definition_en": "to argue with someone and stop being friendly with them",
+    "example_en": "The brothers fell out over money.",
+    "translations": [
+     {
+      "id": "fa03ae54-d86b-5465-9177-8beaf0741262",
+      "language_code": "fa",
+      "meaning": "با کسی به هم زدن؛ قهر کردن",
+      "example": "دو برادر سر پول با هم به هم زدند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2c224e33-9f8f-54a2-aea1-130abac577ab",
+  "english": "get ahead",
+  "head_word_id": "4d5f776c-4514-5dd1-b6bc-525eb3ce86f8",
+  "head_english": "get",
+  "frequency_rank": 3562,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡɛt əˈhɛd",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/get-ahead.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "e5d2b2d2-bf6f-57db-b330-8e02018c6e24",
+    "sense_order": 1,
+    "definition_en": "to be successful in your work or life and move forward",
+    "example_en": "Hard work helps you get ahead in your career.",
+    "translations": [
+     {
+      "id": "f626fec0-8705-5d4b-944c-a31aeb7551f0",
+      "language_code": "fa",
+      "meaning": "پیشرفت کردن؛ جلو افتادن",
+      "example": "سخت‌کوشی کمکت می‌کند در کارت پیشرفت کنی."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d4d39cf1-6b9f-50be-b94f-65d6deabfec4",
+  "english": "get along with",
+  "head_word_id": "4d5f776c-4514-5dd1-b6bc-525eb3ce86f8",
+  "head_english": "get",
+  "frequency_rank": 3610,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡɛt əˈlɔŋ ˌwɪð",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/get-along-with.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "ea9233b0-bb68-5a87-bd6d-581f1563ed9a",
+    "sense_order": 1,
+    "definition_en": "to have a friendly relationship with someone",
+    "example_en": "She gets along with everyone at work.",
+    "translations": [
+     {
+      "id": "336084aa-3a38-5743-b5cc-4e0ffba09c53",
+      "language_code": "fa",
+      "meaning": "با کسی رابطه خوب داشتن؛ کنار آمدن",
+      "example": "او با همه در محل کار رابطه خوبی دارد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "5ae861bc-5b64-5dd2-ba19-d49b96a439a3",
+  "english": "get around",
+  "head_word_id": "4d5f776c-4514-5dd1-b6bc-525eb3ce86f8",
+  "head_english": "get",
+  "frequency_rank": 3659,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡɛt əˈraʊnd",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/get-around.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "78438fc6-84e7-548d-aad9-7e65575a3f53",
+    "sense_order": 1,
+    "definition_en": "to travel to many places; to move from place to place",
+    "example_en": "He uses a bicycle to get around the city.",
+    "translations": [
+     {
+      "id": "b2e4da44-a8d3-5610-a255-be7726cd3ae4",
+      "language_code": "fa",
+      "meaning": "گشتن؛ رفت‌وآمد کردن",
+      "example": "او برای رفت‌وآمد در شهر از دوچرخه استفاده می‌کند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "7eec01f7-e404-55c1-ac53-0940b3feddda",
+  "english": "get away with",
+  "head_word_id": "4d5f776c-4514-5dd1-b6bc-525eb3ce86f8",
+  "head_english": "get",
+  "frequency_rank": 3708,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡɛt əˈweɪ ˌwɪð",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/get-away-with.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "dbc50b56-9700-5468-9b65-31b9cd22b26f",
+    "sense_order": 1,
+    "definition_en": "to do something wrong without being punished for it",
+    "example_en": "He cheated in the exam and got away with it.",
+    "translations": [
+     {
+      "id": "d1b500b3-64d8-5cf2-8575-7f61e20d3164",
+      "language_code": "fa",
+      "meaning": "بدون مجازات از کاری در رفتن؛ قسر در رفتن",
+      "example": "او در امتحان تقلب کرد و قسر در رفت."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cb7498ed-dce0-5db2-bd29-0302206dbe7d",
+  "english": "get on with",
+  "head_word_id": "4d5f776c-4514-5dd1-b6bc-525eb3ce86f8",
+  "head_english": "get",
+  "frequency_rank": 3757,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡɛt ˈɑn ˌwɪð",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/get-on-with.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "36ef3eba-84ab-508b-bab8-948d9e7701ec",
+    "sense_order": 1,
+    "definition_en": "to have a friendly relationship with someone; to continue doing a job",
+    "example_en": "I get on with my neighbours very well.",
+    "translations": [
+     {
+      "id": "a088f21d-9708-5764-9cd6-f09422f5f596",
+      "language_code": "fa",
+      "meaning": "با کسی کنار آمدن؛ ادامه دادن کار",
+      "example": "من با همسایه‌هایم خیلی خوب کنار می‌آیم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b6ba4b40-910f-5cdf-91c9-853f035d7051",
+  "english": "go ahead",
+  "head_word_id": "57387f7b-0abb-585b-9c74-6d56048ce626",
+  "head_english": "go",
+  "frequency_rank": 3805,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡoʊ əˈhɛd",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/go-ahead.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "7fdc9bee-7810-5554-8ef5-f8c1e1eabf67",
+    "sense_order": 1,
+    "definition_en": "to start or continue doing something, often after getting permission",
+    "example_en": "Go ahead and start without me.",
+    "translations": [
+     {
+      "id": "4a94b440-6673-52da-9793-bfc4e562014e",
+      "language_code": "fa",
+      "meaning": "شروع کردن؛ بفرمایید (اجازه دادن)",
+      "example": "بفرمایید و بدون من شروع کنید."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b6c66c69-8bc0-59e8-b943-767d219a481c",
+  "english": "go by",
+  "head_word_id": "57387f7b-0abb-585b-9c74-6d56048ce626",
+  "head_english": "go",
+  "frequency_rank": 3854,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡoʊ ˈbaɪ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/go-by.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "06f09f9b-519e-51ca-86cf-e48bae0fab9c",
+    "sense_order": 1,
+    "definition_en": "(of time) to pass",
+    "example_en": "As the years go by, the town changes.",
+    "translations": [
+     {
+      "id": "2709f5f4-3a06-5989-80ee-d9627b7634d6",
+      "language_code": "fa",
+      "meaning": "گذشتن (زمان)",
+      "example": "با گذشتن سال‌ها، شهر عوض می‌شود."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "415aa923-d155-5f60-9a5f-dc975366e740",
+  "english": "go in for",
+  "head_word_id": "57387f7b-0abb-585b-9c74-6d56048ce626",
+  "head_english": "go",
+  "frequency_rank": 3903,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡoʊ ˈɪn ˌfɔr",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/go-in-for.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "ab6e41d2-212a-53e8-bbd2-379a84e89bba",
+    "sense_order": 1,
+    "definition_en": "to take part in a competition or exam; to enjoy a particular activity",
+    "example_en": "She will go in for the national competition.",
+    "translations": [
+     {
+      "id": "077736d0-bb1a-54d5-b892-ece0e6014361",
+      "language_code": "fa",
+      "meaning": "در مسابقه شرکت کردن؛ به چیزی علاقه داشتن",
+      "example": "او در مسابقه کشوری شرکت می‌کند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d2419b0f-f247-5327-aab9-800ece0ba8ef",
+  "english": "go off",
+  "head_word_id": "57387f7b-0abb-585b-9c74-6d56048ce626",
+  "head_english": "go",
+  "frequency_rank": 3952,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "ɡoʊ ˈɔf",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/go-off.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "b43c26ba-8af6-5c9b-bddb-8b9999277bce",
+    "sense_order": 1,
+    "definition_en": "(of an alarm) to start making a noise; (of a bomb) to explode",
+    "example_en": "My alarm goes off at six every morning.",
+    "translations": [
+     {
+      "id": "ddb03d6d-ecf4-5aa4-8dcb-17ff22569bdf",
+      "language_code": "fa",
+      "meaning": "به صدا درآمدن (زنگ)؛ منفجر شدن",
+      "example": "زنگ ساعت من هر روز صبح ساعت شش به صدا درمی‌آید."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a34221b0-71ee-5ca8-b2e5-932b6b63afe6",
+  "english": "hold back",
+  "head_word_id": "a4050ef2-6832-5e52-8fbd-2bbd9a6fd740",
+  "head_english": "hold",
+  "frequency_rank": 4001,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "hoʊld ˈbæk",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/hold-back.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "cb0fdadc-23f5-5cf7-8df9-a3213eea02a8",
+    "sense_order": 1,
+    "definition_en": "to stop yourself from showing a feeling; to prevent something from moving forward",
+    "example_en": "She tried to hold back her tears.",
+    "translations": [
+     {
+      "id": "4d2c2aa6-e67d-5883-a28e-58481cb76d67",
+      "language_code": "fa",
+      "meaning": "خود را نگه داشتن؛ مانع شدن",
+      "example": "او سعی کرد اشک‌هایش را نگه دارد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "8c541282-e672-5302-a33b-ecf2ddf520cc",
+  "english": "hold up",
+  "head_word_id": "a4050ef2-6832-5e52-8fbd-2bbd9a6fd740",
+  "head_english": "hold",
+  "frequency_rank": 4049,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "hoʊld ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/hold-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "a4175240-73c6-57b0-b8e0-48b3c0bc61fa",
+    "sense_order": 1,
+    "definition_en": "to delay someone or something",
+    "example_en": "Traffic held up the delivery for an hour.",
+    "translations": [
+     {
+      "id": "9c6ba1e1-ee64-5e69-a9d4-fd390dbc772b",
+      "language_code": "fa",
+      "meaning": "معطل کردن؛ تأخیر انداختن",
+      "example": "ترافیک تحویل را یک ساعت معطل کرد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "9afac1a5-90c1-5dae-940a-0622712481ec",
+  "english": "live up to",
+  "head_word_id": "78b7c134-b175-599c-a205-c9a7339d59a2",
+  "head_english": "live",
+  "frequency_rank": 4098,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "lɪv ˈəp ˌtu",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/live-up-to.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "15284fdf-c3b3-5698-9305-162c2c5d1809",
+    "sense_order": 1,
+    "definition_en": "to be as good as people expected or hoped",
+    "example_en": "The film did not live up to my expectations.",
+    "translations": [
+     {
+      "id": "184bf783-84ed-5c63-bad5-886281386c47",
+      "language_code": "fa",
+      "meaning": "در حد انتظار بودن؛ برآوردن انتظار",
+      "example": "فیلم در حد انتظارم نبود."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1e074e5-9155-511e-b85c-c5f0534900e5",
+  "english": "look down on",
+  "head_word_id": "a1a3fd5d-e605-5bdf-b102-cc6247734e3c",
+  "head_english": "look",
+  "frequency_rank": 4147,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "lʊk ˈdaʊn ˌɑn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/look-down-on.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "de26d706-b651-54b9-bf5c-f3c2ab9fa971",
+    "sense_order": 1,
+    "definition_en": "to think that someone is less important or valuable than you",
+    "example_en": "He looks down on people with less money.",
+    "translations": [
+     {
+      "id": "2db9491a-e7ef-5f1e-9243-b830261fee65",
+      "language_code": "fa",
+      "meaning": "از بالا به کسی نگاه کردن؛ تحقیر کردن",
+      "example": "او به آدم‌های کم‌پول‌تر از بالا نگاه می‌کند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c7b5b43c-0bf4-5b01-a310-f569a74f388c",
+  "english": "look up to",
+  "head_word_id": "a1a3fd5d-e605-5bdf-b102-cc6247734e3c",
+  "head_english": "look",
+  "frequency_rank": 4196,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "lʊk ˈəp ˌtu",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/look-up-to.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "d6a2c4db-f780-5101-a390-01f13f1195c1",
+    "sense_order": 1,
+    "definition_en": "to respect and admire someone",
+    "example_en": "Many young players look up to her.",
+    "translations": [
+     {
+      "id": "d115b8ae-2a4b-5d37-97d6-c8416c4f283d",
+      "language_code": "fa",
+      "meaning": "احترام و تحسین داشتن؛ الگو دانستن",
+      "example": "بازیکنان جوان زیادی او را تحسین می‌کنند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "86de899a-50f3-5897-971b-5b7811336c63",
+  "english": "pass away",
+  "head_word_id": "0352629a-81cd-5480-83d2-66243da1a7c3",
+  "head_english": "pass",
+  "frequency_rank": 4244,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "pæs əˈweɪ",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/pass-away.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "9ad68dd4-f789-5453-8bc2-132d146f8b04",
+    "sense_order": 1,
+    "definition_en": "to die (a polite way of saying die)",
+    "example_en": "His grandfather passed away last year.",
+    "translations": [
+     {
+      "id": "5a46fe4f-dd81-515c-9e19-eab06b488fa1",
+      "language_code": "fa",
+      "meaning": "درگذشتن؛ فوت کردن (مؤدبانه)",
+      "example": "پدربزرگ او پارسال درگذشت."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "266a736c-c4fd-5985-93f5-0987e1603f9d",
+  "english": "pass out",
+  "head_word_id": "0352629a-81cd-5480-83d2-66243da1a7c3",
+  "head_english": "pass",
+  "frequency_rank": 4293,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "pæs ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/pass-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "243325a1-f163-5c0e-91f1-0a02a16f963e",
+    "sense_order": 1,
+    "definition_en": "to lose consciousness for a short time; to faint",
+    "example_en": "She felt dizzy and passed out.",
+    "translations": [
+     {
+      "id": "fd054839-42de-551d-8be7-1f03f1950c74",
+      "language_code": "fa",
+      "meaning": "غش کردن؛ از حال رفتن",
+      "example": "او سرگیجه گرفت و غش کرد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "00f5f1b2-6735-5122-aeff-f9a13cce2c57",
+  "english": "put down to",
+  "head_word_id": "66d275c1-560a-5e78-8285-e5b3671f1273",
+  "head_english": "put",
+  "frequency_rank": 4342,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "pʊt ˈdaʊn ˌtu",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/put-down-to.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "e07389fa-8b50-5c9e-b6f2-3e86182e6548",
+    "sense_order": 1,
+    "definition_en": "to explain something as the result of a cause",
+    "example_en": "I put my headache down to the hot weather.",
+    "translations": [
+     {
+      "id": "c4d0fc2a-1560-56f7-841b-36e87ed025c6",
+      "language_code": "fa",
+      "meaning": "به حساب چیزی گذاشتن؛ علت دانستن",
+      "example": "سردردم را به حساب هوای گرم می‌گذارم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2ba31e66-64d9-5f6c-b8c6-823bbf39cfff",
+  "english": "put forward",
+  "head_word_id": "66d275c1-560a-5e78-8285-e5b3671f1273",
+  "head_english": "put",
+  "frequency_rank": 4391,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "pʊt ˈfɔrwərd",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/put-forward.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "0bc4175f-221d-5330-bca6-5de16e751cce",
+    "sense_order": 1,
+    "definition_en": "to suggest an idea or plan for people to consider",
+    "example_en": "She put forward a new plan at the meeting.",
+    "translations": [
+     {
+      "id": "228646ad-e92c-5d2a-9c24-ee5e0e5e620f",
+      "language_code": "fa",
+      "meaning": "پیشنهاد دادن؛ مطرح کردن",
+      "example": "او در جلسه یک نقشه جدید مطرح کرد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "9bb4be0b-6d1d-59ac-88eb-8e0e685874ed",
+  "english": "run into",
+  "head_word_id": "41386154-9778-561b-9750-59c94351c705",
+  "head_english": "run",
+  "frequency_rank": 4439,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "rən ˈɪntu",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/run-into.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "6fee3bf7-91a3-5437-853f-69040b84ffbd",
+    "sense_order": 1,
+    "definition_en": "to meet someone by chance; to hit something with a vehicle",
+    "example_en": "I ran into an old friend at the market.",
+    "translations": [
+     {
+      "id": "b6d5f890-0d8b-564c-89e4-ae9852443b38",
+      "language_code": "fa",
+      "meaning": "اتفاقی کسی را دیدن؛ برخورد کردن",
+      "example": "در بازار اتفاقی یک دوست قدیمی را دیدم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "80070631-a684-52b9-aa69-526e82eba37f",
+  "english": "set aside",
+  "head_word_id": "c17841ad-7365-5768-ba86-720e93d843dd",
+  "head_english": "set",
+  "frequency_rank": 4488,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "sɛt əˈsaɪd",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/set-aside.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "e3c9995c-7115-581c-a229-c6c384679840",
+    "sense_order": 1,
+    "definition_en": "to save something, especially money or time, for a special purpose",
+    "example_en": "Set aside some money for the trip.",
+    "translations": [
+     {
+      "id": "5f70118f-e670-59f1-999f-1214adb71dae",
+      "language_code": "fa",
+      "meaning": "کنار گذاشتن (پول یا وقت)",
+      "example": "کمی پول برای سفر کنار بگذار."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3e1b6412-8bd3-5ed1-acc8-eafa42d4c6be",
+  "english": "set out",
+  "head_word_id": "c17841ad-7365-5768-ba86-720e93d843dd",
+  "head_english": "set",
+  "frequency_rank": 4537,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "sɛt ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/set-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "c8b6d23c-9ce5-5938-bcb6-bd68df9aaae9",
+    "sense_order": 1,
+    "definition_en": "to start a journey; to start doing something with a clear purpose",
+    "example_en": "They set out to build the best school in the city.",
+    "translations": [
+     {
+      "id": "b997cadc-c0f6-5935-b0ce-c52a935f213f",
+      "language_code": "fa",
+      "meaning": "راه افتادن؛ با هدفی شروع کردن",
+      "example": "آن‌ها با هدف ساختن بهترین مدرسه شهر شروع کردند."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "e192357f-f581-5f22-bc8b-4e649987162c",
+  "english": "stand for",
+  "head_word_id": "66000027-cdd4-512e-9c30-080c90c10ad6",
+  "head_english": "stand",
+  "frequency_rank": 4586,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "stænd ˈfɔr",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/stand-for.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "19f77d09-0703-56ec-b680-0a2b9298549f",
+    "sense_order": 1,
+    "definition_en": "to represent or mean something (for abbreviations); to support an idea",
+    "example_en": "What does the abbreviation stand for?",
+    "translations": [
+     {
+      "id": "b4c896cf-8632-5ae1-95fe-f1cf12d9d2e4",
+      "language_code": "fa",
+      "meaning": "مخفف چیزی بودن؛ طرفدار عقیده‌ای بودن",
+      "example": "این مخفف یعنی چه؟"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "05375d80-dd9c-561f-97a1-4c6326a883d8",
+  "english": "stand out",
+  "head_word_id": "66000027-cdd4-512e-9c30-080c90c10ad6",
+  "head_english": "stand",
+  "frequency_rank": 4634,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "stænd ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/stand-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "6c3dedd0-37e3-5788-b4ff-bb4dffd38a1b",
+    "sense_order": 1,
+    "definition_en": "to be easy to notice because of being different or better",
+    "example_en": "Her red dress made her stand out in the crowd.",
+    "translations": [
+     {
+      "id": "060ceb2b-f39f-552d-acd1-2abe474341e5",
+      "language_code": "fa",
+      "meaning": "به چشم آمدن؛ متمایز بودن",
+      "example": "پیراهن قرمزش او را در میان جمعیت به چشم می‌آورد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "45daa161-cf46-56cb-be74-821de395e595",
+  "english": "take after",
+  "head_word_id": "e656fb67-04b2-509b-a17d-bee8b4df775d",
+  "head_english": "take",
+  "frequency_rank": 4683,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "teɪk ˈæftər",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/take-after.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "ab84feff-012f-55f1-88c4-27303e4044f5",
+    "sense_order": 1,
+    "definition_en": "to be similar to an older member of your family in appearance or character",
+    "example_en": "She takes after her mother.",
+    "translations": [
+     {
+      "id": "faab60af-55a5-507e-b6a0-a4c39ba07fcd",
+      "language_code": "fa",
+      "meaning": "به کسی رفتن (از خانواده)",
+      "example": "او به مادرش رفته است."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c9fde620-3901-5c39-a153-afaaf7efd8a9",
+  "english": "take in",
+  "head_word_id": "e656fb67-04b2-509b-a17d-bee8b4df775d",
+  "head_english": "take",
+  "frequency_rank": 4732,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "teɪk ˈɪn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/take-in.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "bb869836-d07e-5a83-a9f5-7a6c1271c073",
+    "sense_order": 1,
+    "definition_en": "to understand and remember information; to let someone stay in your home",
+    "example_en": "There was too much information to take in at once.",
+    "translations": [
+     {
+      "id": "3c383608-17c9-5549-898f-fa6b5a414aa5",
+      "language_code": "fa",
+      "meaning": "فهمیدن و هضم کردن (اطلاعات)؛ پناه دادن",
+      "example": "اطلاعات آن‌قدر زیاد بود که نمی‌شد همه را یکجا هضم کرد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d5d0e593-fa90-56e7-900e-c3cb841feed4",
+  "english": "turn back",
+  "head_word_id": "a2b08fde-257f-5dcd-8f39-bec8bec34603",
+  "head_english": "turn",
+  "frequency_rank": 4781,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "tərn ˈbæk",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/turn-back.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "8c7d5a72-ea37-5026-b896-6ab0c81def27",
+    "sense_order": 1,
+    "definition_en": "to return in the direction you came from",
+    "example_en": "The road was closed, so we had to turn back.",
+    "translations": [
+     {
+      "id": "5520ce62-6e41-5086-9334-fc5273c64b3b",
+      "language_code": "fa",
+      "meaning": "از راه برگشتن",
+      "example": "جاده بسته بود، پس مجبور شدیم برگردیم."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "60bdcc67-8caa-5a3a-a915-7873386501c5",
+  "english": "turn down",
+  "head_word_id": "a2b08fde-257f-5dcd-8f39-bec8bec34603",
+  "head_english": "turn",
+  "frequency_rank": 4829,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "tərn ˈdaʊn",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/turn-down.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "0dfe5a97-1d84-5904-8854-2e6da0058e9a",
+    "sense_order": 1,
+    "definition_en": "to refuse an offer or request",
+    "example_en": "She turned down the job offer.",
+    "translations": [
+     {
+      "id": "2331c1a5-9b37-5644-a2ab-17dd78bf2683",
+      "language_code": "fa",
+      "meaning": "رد کردن (پیشنهاد)",
+      "example": "او پیشنهاد شغلی را رد کرد."
+     }
+    ]
+   },
+   {
+    "id": "3e92402d-591b-52d2-ac84-7a8a7ac738f9",
+    "sense_order": 2,
+    "definition_en": "to reduce the sound or heat of a device",
+    "example_en": "Turn down the music, please.",
+    "translations": [
+     {
+      "id": "5a57b9f7-9104-5dfb-b106-e0c0db3a3622",
+      "language_code": "fa",
+      "meaning": "کم کردن (صدا یا حرارت)",
+      "example": "لطفاً صدای موسیقی را کم کن."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f427a8c0-bb68-5dd7-94d6-1818fcff2a06",
+  "english": "turn into",
+  "head_word_id": "a2b08fde-257f-5dcd-8f39-bec8bec34603",
+  "head_english": "turn",
+  "frequency_rank": 4878,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "tərn ˈɪntu",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/turn-into.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "443f071e-dc87-55a1-bb3d-9682fbeef22f",
+    "sense_order": 1,
+    "definition_en": "to become something different; to change something into something else",
+    "example_en": "The small shop turned into a big company.",
+    "translations": [
+     {
+      "id": "a1dbdda7-1d5b-5678-bd6e-7bd60be75b70",
+      "language_code": "fa",
+      "meaning": "تبدیل شدن",
+      "example": "فروشگاه کوچک به یک شرکت بزرگ تبدیل شد."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a4289a7f-c969-56ff-b48c-18282a7cc627",
+  "english": "turn out",
+  "head_word_id": "a2b08fde-257f-5dcd-8f39-bec8bec34603",
+  "head_english": "turn",
+  "frequency_rank": 4927,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "tərn ˈaʊt",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/turn-out.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "e098a3b1-4d51-5e5e-9677-915c04350d75",
+    "sense_order": 1,
+    "definition_en": "to be discovered to be something in the end; to have a particular result",
+    "example_en": "The party turned out to be great fun.",
+    "translations": [
+     {
+      "id": "0bb80cc5-039b-568b-b27d-82f55fc55ac7",
+      "language_code": "fa",
+      "meaning": "از آب درآمدن؛ سرانجام شدن",
+      "example": "مهمانی در نهایت خیلی خوش گذشت."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "79b48ab8-ba25-5f08-9dea-33be76b13275",
+  "english": "turn up",
+  "head_word_id": "a2b08fde-257f-5dcd-8f39-bec8bec34603",
+  "head_english": "turn",
+  "frequency_rank": 4976,
+  "level": "B2",
+  "source_list": "curated",
+  "phonetics": [
+   {
+    "variant": "us",
+    "ipa": "tərn ˈəp",
+    "audio_url": "https://audio.openjam.amirj4m.com/us/turn-up.mp3"
+   }
+  ],
+  "senses": [
+   {
+    "id": "937efe6c-a12c-5ed4-952a-d9e5b8a075f0",
+    "sense_order": 1,
+    "definition_en": "to arrive or appear, often unexpectedly",
+    "example_en": "He turned up at the party without an invitation.",
+    "translations": [
+     {
+      "id": "ef2db038-0e0c-584a-abe3-abc108191153",
+      "language_code": "fa",
+      "meaning": "پیدا شدن؛ سر رسیدن",
+      "example": "او بدون دعوت در مهمانی پیدا شد."
+     }
+    ]
+   },
+   {
+    "id": "056031cf-6800-582a-8b9b-c3b0fa618235",
+    "sense_order": 2,
+    "definition_en": "to increase the sound or heat of a device",
+    "example_en": "Turn up the radio, I love this song.",
+    "translations": [
+     {
+      "id": "434f85cc-6aff-5dce-b9f7-921f993863e2",
+      "language_code": "fa",
+      "meaning": "زیاد کردن (صدا یا حرارت)",
+      "example": "صدای رادیو را زیاد کن، این آهنگ را دوست دارم."
+     }
+    ]
+   }
+  ]
+ }
+]

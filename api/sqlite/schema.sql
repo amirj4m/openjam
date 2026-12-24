@@ -165,3 +165,57 @@ CREATE TABLE IF NOT EXISTS dataset_meta (
     value       TEXT NOT NULL,
     updated_at  TEXT NOT NULL DEFAULT (datetime('now'))
 );
+
+-- ---------------------------------------------------------------------------
+-- Multiword expressions (stage 9, dataset 0.8.9): phrasal verbs and other
+-- multiword expressions. The dataset's lemma convention is single-token
+-- (words.english has no spaces), so expressions live in parallel tables
+-- with the same shape as the word tables and link to their head verb's
+-- words row via head_word_id. Existing tables and payloads are untouched.
+-- ---------------------------------------------------------------------------
+
+CREATE TABLE IF NOT EXISTS expressions (
+    id             TEXT PRIMARY KEY,
+    english        TEXT NOT NULL UNIQUE,
+    head_word_id   TEXT NOT NULL REFERENCES words(id),
+    frequency_rank INTEGER,
+    level          TEXT,
+    source_list    TEXT,
+    created_at     TEXT NOT NULL DEFAULT (datetime('now')),
+    updated_at     TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+CREATE TABLE IF NOT EXISTS expression_senses (
+    id            TEXT PRIMARY KEY,
+    expression_id TEXT NOT NULL REFERENCES expressions(id),
+    sense_order   INTEGER NOT NULL,
+    definition_en TEXT NOT NULL,
+    example_en    TEXT,
+    created_at    TEXT NOT NULL DEFAULT (datetime('now')),
+    updated_at    TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+CREATE TABLE IF NOT EXISTS expression_translations (
+    id            TEXT PRIMARY KEY,
+    sense_id      TEXT NOT NULL REFERENCES expression_senses(id),
+    language_code TEXT NOT NULL,
+    meaning       TEXT NOT NULL,
+    example       TEXT,
+    created_at    TEXT NOT NULL DEFAULT (datetime('now')),
+    updated_at    TEXT NOT NULL DEFAULT (datetime('now')),
+    UNIQUE (sense_id, language_code)
+);
+
+CREATE TABLE IF NOT EXISTS expression_phonetics (
+    expression_id TEXT NOT NULL REFERENCES expressions(id),
+    variant       TEXT NOT NULL,
+    ipa           TEXT,
+    audio_url     TEXT,
+    created_at    TEXT NOT NULL DEFAULT (datetime('now')),
+    PRIMARY KEY (expression_id, variant)
+);
+
+CREATE INDEX IF NOT EXISTS idx_expr_head  ON expressions (head_word_id);
+CREATE INDEX IF NOT EXISTS idx_expr_rank  ON expressions (frequency_rank);
+CREATE INDEX IF NOT EXISTS idx_esense_expr ON expression_senses (expression_id);
+CREATE INDEX IF NOT EXISTS idx_etrans_sense ON expression_translations (sense_id);

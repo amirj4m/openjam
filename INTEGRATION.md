@@ -16,19 +16,20 @@ The API is read-only. Data is refreshed at every release tag.
 
 ---
 
-## 1. Dataset at a glance (v0.8.8)
+## 1. Dataset at a glance (v0.8.9)
 
 | Resource | Count |
 |---|---|
-| English lemmas (words) | 20,763 |
-| Distinct senses (meanings) | 35,396 |
-| Persian (`fa`) translations | 35,396 |
+| English lemmas (words) | 20,950 |
+| Distinct senses (meanings) | 35,603 |
+| Persian (`fa`) translations | 35,603 |
 | Topical categories (flat) | 35 |
 | Topical groups (hierarchical, for UX) | 12 |
-| Word-category assignments | 41,659 |
+| Word-category assignments | 41,984 |
 | Inflected forms (ran→run, children→child, …) | 16,854 |
-| Audio MP3s (US Joanna, Polly Neural) | 20,602 files (URLs exist for all 20,763 words; the 161 newest words' files are pending generation) |
-| IPA pronunciations | 20,763 (100% coverage) |
+| Multiword expressions (phrasal verbs) | 151 (164 senses, all with `fa` translations and IPA) |
+| Audio MP3s (US Joanna, Polly Neural) | 20,602 files (URLs exist for all 20,950 words and 151 expressions; the 161 stage 3–4 words' files, the 187 stage-9 words' files, and the 151 expression files are pending generation) |
+| IPA pronunciations | 20,950 (100% coverage) + all 151 expressions |
 
 Per word you can ask for: senses, definitions (English), example
 sentences (English + target language), Persian translation, IPA,
@@ -235,6 +236,24 @@ sync (download once, store locally, refresh when dataset_version bumps).
 ### `GET /v1/bulk/category/:slug?lang=fa`
 Full category payload (all words + senses + translations) in a single
 response. Handy for "download this category for offline study".
+
+### `GET /v1/expressions?level=B1&limit=50&offset=0`
+Multiword expressions (phrasal verbs), paginated in frequency order.
+Each entry carries the phrase, its head verb (`head_word`), senses with
+definitions, examples and `fa` translations, phrase IPA, and the
+canonical audio URL. Expressions live in their own tables because
+`words.english` is single-token by dataset convention; they are **not**
+part of the word categories.
+
+### `GET /v1/expressions/:phrase`
+One expression in full, e.g. `GET /v1/expressions/look%20forward%20to`
+(underscores are accepted instead of spaces). The head verb's
+`GET /v1/words/:english` payload also lists its expressions in an
+additive `expressions` array. Note: an expression's `frequency_rank`
+is a *placement rank* — expressions are spread within their level band
+(A2/B1/B2) by pedagogical judgment so that `level` stays consistent
+with the word bands; it is not a corpus frequency measurement. The
+bulk manifest also lists `expressions.json` for offline sync.
 
 ### `GET /v1/books`
 List of curated vocabulary books (504 Essential, IELTS AWL, TOEFL, GRE).

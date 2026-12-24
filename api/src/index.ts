@@ -143,6 +143,8 @@ app.get("/", (c) =>
       "GET /v1/words/:english/audio?variant=us",
       "GET /v1/words/:english/translations/:lang",
       "GET /v1/lookup?q=ran  (form -> lemma)",
+      "GET /v1/expressions?level=B1&lang=fa&limit=100&offset=0",
+      "GET /v1/expressions/:phrase  (multiword expressions, e.g. phrasal verbs)",
       "GET /v1/random?level=B1&lang=fa&category=food",
       "GET /v1/categories/groups  (12 main groups -> 35 leaves, fa+en names)",
       "GET /v1/categories",
@@ -442,6 +444,21 @@ async function fetchWordPayload(db: D1Database, english: string) {
     .bind(word.id)
     .all<{ variant: string; ipa: string | null; audio_url: string | null }>();
 
+  // Multiword expressions headed by this word (stage 9; additive field --
+  // empty array for words that head no expression).
+  const { results: expressions } = await db
+    .prepare(
+      `SELECT id, english, frequency_rank, level FROM expressions
+       WHERE head_word_id = ? ORDER BY frequency_rank, english`,
+    )
+    .bind(word.id)
+    .all<{
+      id: string;
+      english: string;
+      frequency_rank: number | null;
+      level: string | null;
+    }>();
+
   return {
     ...word,
     senses: senses.map((s) => ({
@@ -450,6 +467,7 @@ async function fetchWordPayload(db: D1Database, english: string) {
     })),
     categories: cats,
     phonetics,
+    expressions,
   };
 }
 
@@ -486,6 +504,140 @@ app.get("/v1/words/:english", async (c) => {
     ...payload,
     resolved_from: { queried: queryWord, form_type: formMatch.form_type },
   });
+});
+
+// --- Multiword expressions (stage 9) -------------------------------------
+// Phrasal verbs and other multiword expressions live in parallel tables
+// (expressions / expression_senses / expression_translations /
+// expression_phonetics) linked to their head verb's words row, because
+// words.english is single-token by dataset convention. These endpoints
+// are purely additive: no existing payload changes shape except that
+// fetchWordPayload now also carries an `expressions` array (empty for
+// words that head no expression).
+
+async function fetchExpressionPayload(db: D1Database, phrase: string) {
+  const expr = await db
+    .prepare(
+      `SELECT e.id, e.english, e.frequency_rank, e.level, e.source_list,
+              w.id AS head_word_id, w.english AS head_english
+       FROM expressions e
+       JOIN words w ON w.id = e.head_word_id
+       WHERE e.english = ?`,
+    )
+    .bind(phrase)
+    .first<{
+      id: string;
+      english: string;
+      frequency_rank: number | null;
+      level: string | null;
+      source_list: string | null;
+      head_word_id: string;
+      head_english: string;
+    }>();
+  if (!expr) return null;
+
+  const { results: senses } = await db
+    .prepare(
+      `SELECT id, sense_order, definition_en, example_en
+       FROM expression_senses
+       WHERE expression_id = ?
+       ORDER BY sense_order, id`,
+    )
+    .bind(expr.id)
+    .all<{
+      id: string;
+      sense_order: number;
+      definition_en: string;
+      example_en: string | null;
+    }>();
+
+  let translationsBySense: Record<string, unknown[]> = {};
+  if (senses.length) {
+    const senseIds = senses.map((s) => s.id);
+    const ph = senseIds.map(() => "?").join(",");
+    const { results: trs } = await db
+      .prepare(
+        `SELECT sense_id, language_code, meaning, example
+         FROM expression_translations WHERE sense_id IN (${ph})`,
+      )
+      .bind(...senseIds)
+      .all<{
+        sense_id: string;
+        language_code: string;
+        meaning: string;
+        example: string | null;
+      }>();
+    translationsBySense = {};
+    for (const t of trs) {
+      (translationsBySense[t.sense_id] ??= []).push({
+        language_code: t.language_code,
+        meaning: t.meaning,
+        example: t.example,
+      });
+    }
+  }
+
+  const { results: phonetics } = await db
+    .prepare(
+      "SELECT variant, ipa, audio_url FROM expression_phonetics WHERE expression_id = ?",
+    )
+    .bind(expr.id)
+    .all<{ variant: string; ipa: string | null; audio_url: string | null }>();
+
+  const { head_word_id, head_english, ...rest } = expr;
+  return {
+    ...rest,
+    head_word: { id: head_word_id, english: head_english },
+    senses: senses.map((s) => ({
+      ...s,
+      translations: translationsBySense[s.id] ?? [],
+    })),
+    phonetics,
+  };
+}
+
+function normalizePhrase(raw: string): string {
+  return raw.toLowerCase().replace(/_/g, " ").replace(/\s+/g, " ").trim();
+}
+
+// --- /v1/expressions (list with filters) ---
+app.get("/v1/expressions", async (c) => {
+  const level = c.req.query("level");
+  const limit = Math.min(parseInt(c.req.query("limit") || "50", 10), 500);
+  const offset = parseInt(c.req.query("offset") || "0", 10);
+
+  const where = level ? "WHERE level = ?" : "";
+  const binds = level ? [level] : [];
+  const totalRow = await c.env.DB.prepare(
+    `SELECT COUNT(*) AS n FROM expressions ${where}`,
+  )
+    .bind(...binds)
+    .first<{ n: number }>();
+  const total = totalRow?.n ?? 0;
+
+  const { results } = await c.env.DB.prepare(
+    `SELECT english FROM expressions ${where}
+     ORDER BY frequency_rank, english LIMIT ? OFFSET ?`,
+  )
+    .bind(...binds, limit, offset)
+    .all<{ english: string }>();
+
+  const data = [];
+  for (const r of results) {
+    const payload = await fetchExpressionPayload(c.env.DB, r.english);
+    if (payload) data.push(payload);
+  }
+  return c.json({ data, meta: { total, limit, offset, filters: { level } } });
+});
+
+// --- /v1/expressions/:phrase (full expression) ---
+app.get("/v1/expressions/:phrase", async (c) => {
+  const phrase = normalizePhrase(c.req.param("phrase"));
+  const payload = await fetchExpressionPayload(c.env.DB, phrase);
+  if (!payload) {
+    return c.json({ error: "expression not found", queried: phrase }, 404);
+  }
+  return c.json(payload);
 });
 
 // --- /v1/lookup (form -> lemma, lightweight) ---
@@ -1072,6 +1224,7 @@ app.get("/v1/bulk/manifest", async (c) => {
       translations: {
         fa: `${ghRaw}/translations_fa.json`,
       },
+      expressions: `${ghRaw}/expressions.json`,
     },
     sync_strategy: {
       first_launch: "Fetch all files in `files`, store locally, record dataset_version.",
