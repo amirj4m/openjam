@@ -192,6 +192,15 @@ Response shape (abbreviated):
 }
 ```
 
+**Word levels (v0.8.12):** a word's `level` is a *measured* CEFR level
+where the CEFR-J Wordlist (Version 1.5, Tono Laboratory, TUFS) covers the
+word — 6,284 words, A1–B2 only; the dataset records this per word in
+`words.level_source = 'cefr-j'` (see `dataset_meta.level_measured_count`).
+Words CEFR-J does not cover keep a frequency band derived from
+`frequency_rank` (`level_source = 'frequency'`); a band is **not** a
+measured CEFR assessment, and C1/C2 values are always bands (no measured
+C-level source is openly licensed for redistribution).
+
 If queried with an inflected form:
 ```
 GET /v1/words/ran

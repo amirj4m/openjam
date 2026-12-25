@@ -10,6 +10,7 @@ CREATE TABLE IF NOT EXISTS words (
     english         TEXT NOT NULL UNIQUE,
     frequency_rank  INTEGER,
     level           TEXT CHECK (level IS NULL OR level IN ('A1','A2','B1','B2','C1','C2')),
+    level_source    TEXT CHECK (level_source IS NULL OR level_source IN ('cefr-j', 'frequency')),
     source_list     TEXT,
     created_at      TEXT NOT NULL DEFAULT (datetime('now')),
     updated_at      TEXT NOT NULL DEFAULT (datetime('now'))

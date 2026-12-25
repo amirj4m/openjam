@@ -117,12 +117,12 @@ def main() -> None:
     word_rows = [
         f"  ('{w['id']}', {lit(w['english'])}, "
         f"{w.get('frequency_rank') if w.get('frequency_rank') is not None else 'NULL'}, "
-        f"{lit(w.get('level'))}, {lit(w.get('source_list'))})"
+        f"{lit(w.get('level'))}, {lit(w.get('level_source'))}, {lit(w.get('source_list'))})"
         for w in words
     ]
     statements += batched_insert(
         word_rows,
-        "INSERT OR IGNORE INTO words (id, english, frequency_rank, level, source_list) VALUES",
+        "INSERT OR IGNORE INTO words (id, english, frequency_rank, level, level_source, source_list) VALUES",
     )
 
     # senses
@@ -304,15 +304,24 @@ def main() -> None:
             lc_counts[key] = lc_counts.get(key, 0) + 1
     meta = [
         ("schema_version", "1.0.0"),
-        ("dataset_version", "0.8.11"),
+        ("dataset_version", "0.8.12"),
         ("license", "MIT"),
         ("homepage", "https://github.com/amirj4m/openjam"),
         (
             "source_attribution",
-            "WordNet 3.1 (Princeton), wordfreq, AI translations (Claude)",
+            "WordNet 3.1 (Princeton), wordfreq, AI translations (Claude), "
+            "CEFR-J Wordlist 1.5 (Tono Laboratory, TUFS) for measured levels",
         ),
         ("word_count", str(len(words))),
         ("expression_count", str(len(expressions))),
+        (
+            "level_measured_count",
+            str(sum(1 for w in words if w.get("level_source") == "cefr-j")),
+        ),
+        (
+            "level_measured_source",
+            "CEFR-J Wordlist Version 1.5 (Tono Laboratory, Tokyo University of Foreign Studies)",
+        ),
     ] + [
         (f"level_count:{level}", str(count))
         for level, count in sorted(level_counts.items())
