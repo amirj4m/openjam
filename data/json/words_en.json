@@ -98368,7 +98368,7 @@
     "id": "d6e99ac1-27d6-5e8c-b0d3-136e355277da",
     "part_of_speech": "noun",
     "sense_order": 1,
-    "definition_en": "a member of an uncivilized people",
+    "definition_en": "(dated, offensive) a member of an uncivilized people",
     "example_en": "European explorers mistakenly called the indigenous people savages because they didn't understand their culture."
    },
    {
@@ -144779,8 +144779,8 @@
     "id": "3e00da8a-5dce-5ca0-bc05-94d8e64e064b",
     "part_of_speech": "noun",
     "sense_order": 1,
-    "definition_en": "a person with dark skin who comes from Africa (or whose ancestors came from Africa)",
-    "example_en": "The museum exhibit featured artifacts from negro communities across West Africa and the diaspora."
+    "definition_en": "(dated, now often offensive) a person with dark skin who comes from Africa (or whose ancestors came from Africa)",
+    "example_en": "The history book used the dated term negro for the communities of West Africa and the diaspora."
    }
   ]
  },
@@ -174608,7 +174608,7 @@
     "id": "fab56eeb-adb0-55be-8376-839b23015a97",
     "part_of_speech": "noun",
     "sense_order": 2,
-    "definition_en": "a member of a people with dark skin and hair who speak Romany and who traditionally live by seasonal work and fortunetelling; they are believed to have originated in northern India but now are living on all continents (but mostly in Europe, North Africa, and North America)",
+    "definition_en": "(often considered offensive) a member of a people with dark skin and hair who speak Romany and who traditionally live by seasonal work and fortunetelling; they are believed to have originated in northern India but now are living on all continents (but mostly in Europe, North Africa, and North America)",
     "example_en": "My grandmother was a Gypsy who traveled across Europe in a caravan."
    }
   ]
@@ -190453,8 +190453,8 @@
     "id": "e8b74d28-e86b-5583-b3d3-c760fd39fd70",
     "part_of_speech": "noun",
     "sense_order": 1,
-    "definition_en": "the state of being under the control of a force or influence or abstract power; he sought release from his bondage to Satana self freed from the bondage of time\"",
-    "example_en": "he was in bondage to fear:; "
+    "definition_en": "the state of being under the control of a force or influence or abstract power",
+    "example_en": "He struggled to free himself from his bondage to fear."
    },
    {
     "id": "d29d29d2-cb56-5cc8-928c-2a8c9f1725c8",
@@ -252189,10 +252189,10 @@
    },
    {
     "id": "e77af6ed-6022-560d-8d7c-97901874202c",
-    "part_of_speech": "noun",
-    "sense_order": 2,
-    "definition_en": "a strategically located monarchy on the southern and eastern coasts of the Arabian Peninsula; the economy is dominated by oil",
-    "example_en": "Omen is a monarchy on the coast of the Arabian Peninsula."
+    "part_of_speech": "verb",
+    "sense_order": 1,
+    "definition_en": "indicate by signs",
+    "example_en": "Dark clouds omen a coming storm."
    }
   ]
  },
@@ -272263,14 +272263,14 @@
     "id": "6b2f5787-4b67-56ce-a7c8-9add8baeb195",
     "part_of_speech": "noun",
     "sense_order": 1,
-    "definition_en": "a member of a people inhabiting the Arctic (northern Canada or Greenland or Alaska or eastern Siberia); the Algonquians called them Eskimo (`eaters of raw flesh') but they call themselves the Inuit (`the people')",
+    "definition_en": "(dated, often considered offensive) a member of a people inhabiting the Arctic (northern Canada or Greenland or Alaska or eastern Siberia); the Algonquians called them Eskimo (`eaters of raw flesh') but they call themselves the Inuit (`the people')",
     "example_en": "My grandmother was Eskimo and grew up in northern Alaska."
    },
    {
     "id": "f71cbe28-b8ee-5823-a403-ce355055a964",
     "part_of_speech": "noun",
     "sense_order": 2,
-    "definition_en": "the language spoken by the Eskimo",
+    "definition_en": "(dated, often considered offensive) the language spoken by the Eskimo",
     "example_en": "He studied Eskimo in college to better understand Arctic indigenous cultures."
    }
   ]
@@ -386634,7 +386634,7 @@
     "id": "18efda2e-e999-5e95-8316-0310ac0fd578",
     "part_of_speech": "adjective",
     "sense_order": 1,
-    "definition_en": "characteristic of people traditionally classified as the Negro race",
+    "definition_en": "(dated) characteristic of people traditionally classified as the Negro race",
     "example_en": "The old textbook described negroid features in outdated terms."
    }
   ]
@@ -401779,8 +401779,8 @@
     "id": "1301505b-9823-58ce-a8af-07acb58c920e",
     "part_of_speech": "noun",
     "sense_order": 1,
-    "definition_en": "the monotheistic religious system of Muslims founded in Arabia in the 7th century and based on the teachings of Muhammad as laid down in the Koran",
-    "example_en": "Mohammedanism teaches belief in one God and follows the Koran."
+    "definition_en": "(dated, often considered offensive) the monotheistic religious system of Muslims founded in Arabia in the 7th century and based on the teachings of Muhammad as laid down in the Koran",
+    "example_en": "Older books called Islam Mohammedanism, a term many Muslims consider offensive."
    }
   ]
  },
@@ -428371,16 +428371,9 @@
   "source_list": "book",
   "senses": [
    {
-    "id": "a631745d-606a-5912-8fd2-8d8387840cf0",
-    "part_of_speech": "noun",
-    "sense_order": 1,
-    "definition_en": "a very light colorless element that is one of the six inert gasses; the most difficult gas to liquefy; occurs in economically extractable amounts in certain natural gases (as those found in Texas and Kansas)",
-    "example_en": "The helium balloon floated high because he filled it with the lightweight inert gas."
-   },
-   {
     "id": "89073c87-3597-5394-b0cf-371934ee31b5",
     "part_of_speech": "noun",
-    "sense_order": 2,
+    "sense_order": 1,
     "definition_en": "the 5th letter of the Hebrew alphabet",
     "example_en": "In Hebrew class, he learned that he is the fifth letter of the alphabet."
    },
@@ -429330,11 +429323,11 @@
   "source_list": "book",
   "senses": [
    {
-    "id": "9b7360f5-2910-5578-9947-59b2b89eafad",
-    "part_of_speech": "noun",
+    "id": "aa362e0a-bd11-50cd-9528-24de0ceb89be",
+    "part_of_speech": "pronoun",
     "sense_order": 1,
-    "definition_en": "a state in New England",
-    "example_en": "We're driving to Me this weekend to visit my cousin in Portland."
+    "definition_en": "the object form of 'I'; used by a speaker to refer to himself or herself",
+    "example_en": "She gave the book to me."
    }
   ]
  },
@@ -429690,11 +429683,11 @@
   "source_list": "book",
   "senses": [
    {
-    "id": "8fe72894-796c-5b21-b971-d9ccb299d1f9",
-    "part_of_speech": "noun",
+    "id": "2bf24fbe-bdbe-585a-8a7c-47df28bb1fb7",
+    "part_of_speech": "interjection",
     "sense_order": 1,
-    "definition_en": "a midwestern state in north central United States in the Great Lakes region",
-    "example_en": "My grandparents have lived in OH for over thirty years now."
+    "definition_en": "used to express surprise, joy, pain, or agreement, or to introduce a comment",
+    "example_en": "Oh, I didn't see you there!"
    }
   ]
  },
@@ -429907,18 +429900,18 @@
   "source_list": "book",
   "senses": [
    {
-    "id": "1438387e-5e47-547a-8b48-bd5c2245621d",
-    "part_of_speech": "noun",
-    "sense_order": 1,
-    "definition_en": "a state in northwestern United States on the Pacific",
-    "example_en": "My family is planning a vacation to Or, so we're researching Portland and the coast."
-   },
-   {
     "id": "51d81a9f-2520-5ad1-a571-8d21c8204a49",
     "part_of_speech": "noun",
-    "sense_order": 2,
+    "sense_order": 1,
     "definition_en": "a room in a hospital equipped for the performance of surgical operations",
     "example_en": "The surgeons prepared the or before the operation began."
+   },
+   {
+    "id": "7a2b49d2-f803-5ad3-a6bd-6aaf14fa91ad",
+    "part_of_speech": "conjunction",
+    "sense_order": 1,
+    "definition_en": "used to connect words, phrases, or clauses that represent alternatives",
+    "example_en": "Do you want tea or coffee?"
    }
   ]
  },

@@ -16,13 +16,13 @@ The API is read-only. Data is refreshed at every release tag.
 
 ---
 
-## 1. Dataset at a glance (v0.8.9)
+## 1. Dataset at a glance (v0.8.10)
 
 | Resource | Count |
 |---|---|
 | English lemmas (words) | 20,950 |
-| Distinct senses (meanings) | 35,603 |
-| Persian (`fa`) translations | 35,603 |
+| Distinct senses (meanings) | 35,602 |
+| Persian (`fa`) translations | 35,602 |
 | Topical categories (flat) | 35 |
 | Topical groups (hierarchical, for UX) | 12 |
 | Word-category assignments | 41,984 |
