@@ -169,6 +169,7 @@ Response shape (abbreviated):
   "english": "run",
   "frequency_rank": 309,
   "level": "A1",
+  "level_source": "cefr-j",
   "senses": [
     {
       "part_of_speech": "verb",
@@ -199,7 +200,10 @@ word — 6,284 words, A1–B2 only; the dataset records this per word in
 Words CEFR-J does not cover keep a frequency band derived from
 `frequency_rank` (`level_source = 'frequency'`); a band is **not** a
 measured CEFR assessment, and C1/C2 values are always bands (no measured
-C-level source is openly licensed for redistribution).
+C-level source is openly licensed for redistribution). The API serves
+`level_source` next to `level` in the word payload and in every list
+that returns `level` (word lists, category words, search, book words,
+bulk category), so clients can make the same distinction.
 
 If queried with an inflected form:
 ```
@@ -246,11 +250,17 @@ sync (download once, store locally, refresh when dataset_version bumps).
 Full category payload (all words + senses + translations) in a single
 response. Handy for "download this category for offline study".
 
-### `GET /v1/expressions?level=B1&limit=50&offset=0`
+### `GET /v1/expressions?level=B1&limit=50&offset=0&detail=full|summary`
 Multiword expressions (phrasal verbs), paginated in frequency order.
-Each entry carries the phrase, its head verb (`head_word`), senses with
+`meta` reports `total`, `limit`, `offset`, `has_more` and `next_offset`
+(walk pages until `has_more` is false). With the default `detail=full`
+each entry carries the phrase, its head verb (`head_word`), senses with
 definitions, examples and `fa` translations, phrase IPA, and the
-canonical audio URL. Expressions live in their own tables because
+canonical audio URL. `detail=summary` returns index rows only
+(`id`, `english`, `frequency_rank`, `level`, `source_list`, `head_word`)
+with no senses/translations/phonetics — use it for pickers and sync
+indexes, and fetch `/v1/expressions/:phrase` for the entries you need.
+Expressions live in their own tables because
 `words.english` is single-token by dataset convention; they are **not**
 part of the word categories.
 

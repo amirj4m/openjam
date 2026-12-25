@@ -143,7 +143,7 @@ app.get("/", (c) =>
       "GET /v1/words/:english/audio?variant=us",
       "GET /v1/words/:english/translations/:lang",
       "GET /v1/lookup?q=ran  (form -> lemma)",
-      "GET /v1/expressions?level=B1&lang=fa&limit=100&offset=0",
+      "GET /v1/expressions?level=B1&limit=100&offset=0&detail=full|summary",
       "GET /v1/expressions/:phrase  (multiword expressions, e.g. phrasal verbs)",
       "GET /v1/random?level=B1&lang=fa&category=food",
       "GET /v1/categories/groups  (12 main groups -> 35 leaves, fa+en names)",
@@ -259,7 +259,7 @@ app.get("/v1/words", async (c) => {
     category && !level
       ? await c.env.DB
           .prepare(
-            `SELECT w.id, w.english, w.frequency_rank, w.level
+            `SELECT w.id, w.english, w.frequency_rank, w.level, w.level_source
              FROM word_categories wc
              JOIN words w ON w.id = wc.word_id
              WHERE wc.category_id =
@@ -273,11 +273,12 @@ app.get("/v1/words", async (c) => {
             english: string;
             frequency_rank: number | null;
             level: string | null;
+            level_source: string | null;
           }>()
       : category && level
         ? await c.env.DB
             .prepare(
-              `SELECT w.id, w.english, w.frequency_rank, w.level
+              `SELECT w.id, w.english, w.frequency_rank, w.level, w.level_source
                FROM word_categories wc
                JOIN words w ON w.id = wc.word_id
                WHERE wc.category_id =
@@ -293,10 +294,11 @@ app.get("/v1/words", async (c) => {
               english: string;
               frequency_rank: number | null;
               level: string | null;
+              level_source: string | null;
             }>()
         : await c.env.DB
             .prepare(
-              `SELECT w.id, w.english, w.frequency_rank, w.level
+              `SELECT w.id, w.english, w.frequency_rank, w.level, w.level_source
              ${from} ${whereSql}
              ORDER BY w.frequency_rank IS NULL, w.frequency_rank ASC
              LIMIT ? OFFSET ?`,
@@ -307,6 +309,7 @@ app.get("/v1/words", async (c) => {
               english: string;
               frequency_rank: number | null;
               level: string | null;
+              level_source: string | null;
             }>();
 
   // Optional: translations + categories per word when lang is given.
@@ -354,6 +357,7 @@ app.get("/v1/words", async (c) => {
     english: w.english,
     frequency_rank: w.frequency_rank,
     level: w.level,
+    level_source: w.level_source,
     ...(lang ? { translations: translationMap[w.id] ?? [] } : {}),
   }));
 
@@ -374,7 +378,7 @@ app.get("/v1/words", async (c) => {
 async function fetchWordPayload(db: D1Database, english: string) {
   const word = await db
     .prepare(
-      "SELECT id, english, frequency_rank, level, source_list FROM words WHERE english = ?",
+      "SELECT id, english, frequency_rank, level, level_source, source_list FROM words WHERE english = ?",
     )
     .bind(english)
     .first<{
@@ -382,6 +386,7 @@ async function fetchWordPayload(db: D1Database, english: string) {
       english: string;
       frequency_rank: number | null;
       level: string | null;
+      level_source: string | null;
       source_list: string | null;
     }>();
   if (!word) return null;
@@ -514,95 +519,168 @@ app.get("/v1/words/:english", async (c) => {
 // are purely additive: no existing payload changes shape except that
 // fetchWordPayload now also carries an `expressions` array (empty for
 // words that head no expression).
+//
+// Stage 14: the list endpoint paginates (limit/offset, as before) and the
+// page is hydrated with a constant number of batched queries instead of
+// 4 sequential queries per expression (151 expressions = ~600 round
+// trips, ~29 s live). `detail=summary` returns lightweight rows (no
+// senses/translations/phonetics) for clients that only need the index;
+// the default stays `detail=full` with the exact pre-stage-14 payload.
+
+type ExpressionRow = {
+  id: string;
+  english: string;
+  frequency_rank: number | null;
+  level: string | null;
+  source_list: string | null;
+  head_word_id: string;
+  head_english: string;
+};
+
+const EXPRESSION_ROW_SQL = `
+  SELECT e.id, e.english, e.frequency_rank, e.level, e.source_list,
+         w.id AS head_word_id, w.english AS head_english
+  FROM expressions e
+  JOIN words w ON w.id = e.head_word_id`;
+
+// Run `run` over id chunks of 90, keeping every statement under D1's
+// ~100 bound-parameter limit, and concatenate the rows in chunk order.
+async function inChunks<T>(
+  ids: string[],
+  run: (chunk: string[]) => Promise<T[]>,
+): Promise<T[]> {
+  const out: T[] = [];
+  for (let i = 0; i < ids.length; i += 90) {
+    out.push(...(await run(ids.slice(i, i + 90))));
+  }
+  return out;
+}
+
+// Assemble full expression payloads for already-fetched expression rows.
+// Batched equivalent of the old per-expression hydration: senses,
+// translations and phonetics for the whole page come back in a handful
+// of IN queries, and the assembled objects are identical in shape and
+// ordering to what fetchExpressionPayload produced one by one.
+async function hydrateExpressionPayloads(
+  db: D1Database,
+  rows: ExpressionRow[],
+) {
+  if (!rows.length) return [];
+
+  const ids = rows.map((r) => r.id);
+  const senses = await inChunks(ids, async (chunk) => {
+    const { results } = await db
+      .prepare(
+        `SELECT id, expression_id, sense_order, definition_en, example_en
+         FROM expression_senses
+         WHERE expression_id IN (${chunk.map(() => "?").join(",")})
+         ORDER BY expression_id, sense_order, id`,
+      )
+      .bind(...chunk)
+      .all<{
+        id: string;
+        expression_id: string;
+        sense_order: number;
+        definition_en: string;
+        example_en: string | null;
+      }>();
+    return results;
+  });
+
+  const senseIds = senses.map((s) => s.id);
+  const translations = senseIds.length
+    ? await inChunks(senseIds, async (chunk) => {
+        const { results } = await db
+          .prepare(
+            `SELECT sense_id, language_code, meaning, example
+             FROM expression_translations
+             WHERE sense_id IN (${chunk.map(() => "?").join(",")})`,
+          )
+          .bind(...chunk)
+          .all<{
+            sense_id: string;
+            language_code: string;
+            meaning: string;
+            example: string | null;
+          }>();
+        return results;
+      })
+    : [];
+
+  const phonetics = await inChunks(ids, async (chunk) => {
+    const { results } = await db
+      .prepare(
+        `SELECT expression_id, variant, ipa, audio_url
+         FROM expression_phonetics
+         WHERE expression_id IN (${chunk.map(() => "?").join(",")})`,
+      )
+      .bind(...chunk)
+      .all<{
+        expression_id: string;
+        variant: string;
+        ipa: string | null;
+        audio_url: string | null;
+      }>();
+    return results;
+  });
+
+  const translationsBySense = new Map<string, unknown[]>();
+  for (const t of translations) {
+    const { sense_id, ...rest } = t;
+    const arr = translationsBySense.get(sense_id) ?? [];
+    arr.push(rest);
+    translationsBySense.set(sense_id, arr);
+  }
+  const sensesByExpression = new Map<string, unknown[]>();
+  for (const s of senses) {
+    const { expression_id, ...rest } = s;
+    const arr = sensesByExpression.get(expression_id) ?? [];
+    arr.push({ ...rest, translations: translationsBySense.get(s.id) ?? [] });
+    sensesByExpression.set(expression_id, arr);
+  }
+  const phoneticsByExpression = new Map<string, unknown[]>();
+  for (const p of phonetics) {
+    const { expression_id, ...rest } = p;
+    const arr = phoneticsByExpression.get(expression_id) ?? [];
+    arr.push(rest);
+    phoneticsByExpression.set(expression_id, arr);
+  }
+
+  return rows.map((r) => ({
+    id: r.id,
+    english: r.english,
+    frequency_rank: r.frequency_rank,
+    level: r.level,
+    source_list: r.source_list,
+    head_word: { id: r.head_word_id, english: r.head_english },
+    senses: sensesByExpression.get(r.id) ?? [],
+    phonetics: phoneticsByExpression.get(r.id) ?? [],
+  }));
+}
 
 async function fetchExpressionPayload(db: D1Database, phrase: string) {
   const expr = await db
-    .prepare(
-      `SELECT e.id, e.english, e.frequency_rank, e.level, e.source_list,
-              w.id AS head_word_id, w.english AS head_english
-       FROM expressions e
-       JOIN words w ON w.id = e.head_word_id
-       WHERE e.english = ?`,
-    )
+    .prepare(`${EXPRESSION_ROW_SQL} WHERE e.english = ?`)
     .bind(phrase)
-    .first<{
-      id: string;
-      english: string;
-      frequency_rank: number | null;
-      level: string | null;
-      source_list: string | null;
-      head_word_id: string;
-      head_english: string;
-    }>();
+    .first<ExpressionRow>();
   if (!expr) return null;
-
-  const { results: senses } = await db
-    .prepare(
-      `SELECT id, sense_order, definition_en, example_en
-       FROM expression_senses
-       WHERE expression_id = ?
-       ORDER BY sense_order, id`,
-    )
-    .bind(expr.id)
-    .all<{
-      id: string;
-      sense_order: number;
-      definition_en: string;
-      example_en: string | null;
-    }>();
-
-  let translationsBySense: Record<string, unknown[]> = {};
-  if (senses.length) {
-    const senseIds = senses.map((s) => s.id);
-    const ph = senseIds.map(() => "?").join(",");
-    const { results: trs } = await db
-      .prepare(
-        `SELECT sense_id, language_code, meaning, example
-         FROM expression_translations WHERE sense_id IN (${ph})`,
-      )
-      .bind(...senseIds)
-      .all<{
-        sense_id: string;
-        language_code: string;
-        meaning: string;
-        example: string | null;
-      }>();
-    translationsBySense = {};
-    for (const t of trs) {
-      (translationsBySense[t.sense_id] ??= []).push({
-        language_code: t.language_code,
-        meaning: t.meaning,
-        example: t.example,
-      });
-    }
-  }
-
-  const { results: phonetics } = await db
-    .prepare(
-      "SELECT variant, ipa, audio_url FROM expression_phonetics WHERE expression_id = ?",
-    )
-    .bind(expr.id)
-    .all<{ variant: string; ipa: string | null; audio_url: string | null }>();
-
-  const { head_word_id, head_english, ...rest } = expr;
-  return {
-    ...rest,
-    head_word: { id: head_word_id, english: head_english },
-    senses: senses.map((s) => ({
-      ...s,
-      translations: translationsBySense[s.id] ?? [],
-    })),
-    phonetics,
-  };
+  const [payload] = await hydrateExpressionPayloads(db, [expr]);
+  return payload;
 }
 
 function normalizePhrase(raw: string): string {
   return raw.toLowerCase().replace(/_/g, " ").replace(/\s+/g, " ").trim();
 }
 
-// --- /v1/expressions (list with filters) ---
+// --- /v1/expressions (list with filters, paginated) ---
+// Pages with limit (default 50, max 500) + offset; meta carries
+// has_more/next_offset so clients can walk the whole list. The default
+// detail=full returns the full payload per expression (batched
+// hydration, same shape as the single-expression endpoint);
+// detail=summary returns index rows only and skips hydration entirely.
 app.get("/v1/expressions", async (c) => {
   const level = c.req.query("level");
+  const detail = c.req.query("detail") === "summary" ? "summary" : "full";
   const limit = Math.min(parseInt(c.req.query("limit") || "50", 10), 500);
   const offset = parseInt(c.req.query("offset") || "0", 10);
 
@@ -616,18 +694,37 @@ app.get("/v1/expressions", async (c) => {
   const total = totalRow?.n ?? 0;
 
   const { results } = await c.env.DB.prepare(
-    `SELECT english FROM expressions ${where}
-     ORDER BY frequency_rank, english LIMIT ? OFFSET ?`,
+    `${EXPRESSION_ROW_SQL} ${level ? "WHERE e.level = ?" : ""}
+     ORDER BY e.frequency_rank, e.english LIMIT ? OFFSET ?`,
   )
     .bind(...binds, limit, offset)
-    .all<{ english: string }>();
+    .all<ExpressionRow>();
 
-  const data = [];
-  for (const r of results) {
-    const payload = await fetchExpressionPayload(c.env.DB, r.english);
-    if (payload) data.push(payload);
-  }
-  return c.json({ data, meta: { total, limit, offset, filters: { level } } });
+  const data =
+    detail === "summary"
+      ? results.map((r) => ({
+          id: r.id,
+          english: r.english,
+          frequency_rank: r.frequency_rank,
+          level: r.level,
+          source_list: r.source_list,
+          head_word: { id: r.head_word_id, english: r.head_english },
+        }))
+      : await hydrateExpressionPayloads(c.env.DB, results);
+
+  const hasMore = offset + data.length < total;
+  return c.json({
+    data,
+    meta: {
+      total,
+      limit,
+      offset,
+      detail,
+      has_more: hasMore,
+      next_offset: hasMore ? offset + data.length : null,
+      filters: { level },
+    },
+  });
 });
 
 // --- /v1/expressions/:phrase (full expression) ---
@@ -1010,7 +1107,7 @@ app.get("/v1/categories/:slug/words", async (c) => {
   // ~offset+limit index rows instead of the whole category.
   const { results: wordRows } = await c.env.DB
     .prepare(
-      `SELECT w.id, w.english, w.frequency_rank, w.level
+      `SELECT w.id, w.english, w.frequency_rank, w.level, w.level_source
        FROM word_categories wc
        JOIN words w ON w.id = wc.word_id
        WHERE wc.category_id =
@@ -1024,6 +1121,7 @@ app.get("/v1/categories/:slug/words", async (c) => {
       english: string;
       frequency_rank: number | null;
       level: string | null;
+      level_source: string | null;
     }>();
 
   let translationMap: Record<string, unknown[]> = {};
@@ -1060,6 +1158,7 @@ app.get("/v1/categories/:slug/words", async (c) => {
     english: w.english,
     frequency_rank: w.frequency_rank,
     level: w.level,
+    level_source: w.level_source,
     ...(lang ? { translations: translationMap[w.id] ?? [] } : {}),
   }));
 
@@ -1106,7 +1205,7 @@ app.get("/v1/search", async (c) => {
             : [`%${ql}%`];
     const { results } = await c.env.DB
       .prepare(
-        `SELECT english, frequency_rank, level
+        `SELECT english, frequency_rank, level, level_source
          FROM words
          WHERE ${where}
          ORDER BY frequency_rank IS NULL, frequency_rank ASC
@@ -1129,7 +1228,7 @@ app.get("/v1/search", async (c) => {
     // scan's tie order, so results are identical.
     const { results } = await c.env.DB
       .prepare(
-        `SELECT DISTINCT w.english, w.frequency_rank, w.level,
+        `SELECT DISTINCT w.english, w.frequency_rank, w.level, w.level_source,
                 t.meaning AS matched_meaning,
                 s.part_of_speech, s.definition_en
          FROM sense_translations_fts
@@ -1157,7 +1256,7 @@ app.get("/v1/search", async (c) => {
     mode === "exact" ? [q] : mode === "prefix" ? [lo, hi] : [`%${q}%`];
   const { results } = await c.env.DB
     .prepare(
-      `SELECT DISTINCT w.english, w.frequency_rank, w.level,
+      `SELECT DISTINCT w.english, w.frequency_rank, w.level, w.level_source,
               t.meaning AS matched_meaning,
               s.part_of_speech, s.definition_en
        FROM sense_translations t
@@ -1248,7 +1347,7 @@ app.get("/v1/bulk/category/:slug", async (c) => {
   const { results: rows } = await c.env.DB
     .prepare(
       `SELECT
-         w.id AS word_id, w.english, w.frequency_rank, w.level,
+         w.id AS word_id, w.english, w.frequency_rank, w.level, w.level_source,
          s.id AS sense_id, s.part_of_speech, s.sense_order,
          s.definition_en, s.example_en,
          t.meaning, t.example
@@ -1267,6 +1366,7 @@ app.get("/v1/bulk/category/:slug", async (c) => {
       english: string;
       frequency_rank: number | null;
       level: string | null;
+      level_source: string | null;
       sense_id: string;
       part_of_speech: string;
       sense_order: number;
@@ -1282,6 +1382,7 @@ app.get("/v1/bulk/category/:slug", async (c) => {
     english: string;
     frequency_rank: number | null;
     level: string | null;
+    level_source: string | null;
     senses: Map<string, {
       id: string;
       part_of_speech: string;
@@ -1300,6 +1401,7 @@ app.get("/v1/bulk/category/:slug", async (c) => {
         english: r.english,
         frequency_rank: r.frequency_rank,
         level: r.level,
+        level_source: r.level_source,
         senses: new Map(),
       };
       wordMap.set(r.word_id, w);
@@ -1326,6 +1428,7 @@ app.get("/v1/bulk/category/:slug", async (c) => {
     english: w.english,
     frequency_rank: w.frequency_rank,
     level: w.level,
+    level_source: w.level_source,
     senses: Array.from(w.senses.values()),
   }));
 
@@ -1406,7 +1509,7 @@ app.get("/v1/books/:slug/words", async (c) => {
   const { results } = await c.env.DB
     .prepare(
       `SELECT blw.english, blw.group_name, blw.sort_order,
-              w.id AS word_id, w.frequency_rank, w.level
+              w.id AS word_id, w.frequency_rank, w.level, w.level_source
        FROM book_list_words blw
        LEFT JOIN words w ON w.id = blw.word_id
        WHERE blw.book_slug = ?${whereGroup}
@@ -1421,6 +1524,7 @@ app.get("/v1/books/:slug/words", async (c) => {
       word_id: string | null;
       frequency_rank: number | null;
       level: string | null;
+      level_source: string | null;
     }>();
 
   // If lang is requested, hydrate translations for every word in the page.
@@ -1485,6 +1589,7 @@ app.get("/v1/books/:slug/words", async (c) => {
     in_openjam: r.word_id != null,
     frequency_rank: r.frequency_rank,
     level: r.level,
+    level_source: r.level_source,
     ...(lang && r.word_id
       ? {
           translations: translationsByWord[r.word_id] ?? [],
