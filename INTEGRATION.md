@@ -16,20 +16,20 @@ The API is read-only. Data is refreshed at every release tag.
 
 ---
 
-## 1. Dataset at a glance (v0.8.10)
+## 1. Dataset at a glance (v0.8.11)
 
 | Resource | Count |
 |---|---|
-| English lemmas (words) | 20,950 |
-| Distinct senses (meanings) | 35,602 |
-| Persian (`fa`) translations | 35,602 |
+| English lemmas (words) | 22,781 |
+| Distinct senses (meanings) | 38,087 |
+| Persian (`fa`) translations | 38,087 |
 | Topical categories (flat) | 35 |
 | Topical groups (hierarchical, for UX) | 12 |
-| Word-category assignments | 41,984 |
-| Inflected forms (ran→run, children→child, …) | 16,854 |
+| Word-category assignments | 45,129 |
+| Inflected forms (ran→run, children→child, …) | 18,458 |
 | Multiword expressions (phrasal verbs) | 151 (164 senses, all with `fa` translations and IPA) |
-| Audio MP3s (US Joanna, Polly Neural) | 20,602 files (URLs exist for all 20,950 words and 151 expressions; the 161 stage 3–4 words' files, the 187 stage-9 words' files, and the 151 expression files are pending generation) |
-| IPA pronunciations | 20,950 (100% coverage) + all 151 expressions |
+| Audio MP3s (US Joanna, Polly Neural) | 22,932 files (one per word — 22,781 — plus all 151 expressions) |
+| IPA pronunciations | 22,781 (100% coverage) + all 151 expressions |
 
 Per word you can ask for: senses, definitions (English), example
 sentences (English + target language), Persian translation, IPA,
