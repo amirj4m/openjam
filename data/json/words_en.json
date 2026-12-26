@@ -20,6 +20,13 @@
     "sense_order": 2,
     "definition_en": "be identical to; be someone or something",
     "example_en": "The president of the company is John Smith."
+   },
+   {
+    "id": "a196d991-b799-526a-afca-28ebc7610650",
+    "part_of_speech": "verb",
+    "sense_order": 3,
+    "definition_en": "used with another verb to make continuous tenses and passive forms",
+    "example_en": "The house is being built."
    }
   ]
  },
@@ -44,6 +51,13 @@
     "sense_order": 2,
     "definition_en": "have as a feature",
     "example_en": "Our new apartment has a small balcony and a bright kitchen."
+   },
+   {
+    "id": "ed1bd02e-0d1a-52f8-8a2b-de29ed41c513",
+    "part_of_speech": "verb",
+    "sense_order": 3,
+    "definition_en": "used with a past participle to make perfect tenses",
+    "example_en": "I have finished my work."
    }
   ]
  },
@@ -85,6 +99,13 @@
     "sense_order": 2,
     "definition_en": "in a manner that facilitates",
     "example_en": "he observed the snakes so he could describe their behavior."
+   },
+   {
+    "id": "757eb0dc-7cba-5f99-9bc7-bd2406287e33",
+    "part_of_speech": "conjunction",
+    "sense_order": 1,
+    "definition_en": "and therefore; with the result that",
+    "example_en": "I was tired, so I went to bed."
    }
   ]
  },
@@ -97,16 +118,23 @@
   "source_list": "wordfreq+wordnet",
   "senses": [
    {
-    "id": "1f100bad-c828-53f0-8ee6-c9a08572dce8",
+    "id": "cab3233d-0c05-5d3d-8294-b4284036aecd",
     "part_of_speech": "verb",
     "sense_order": 1,
+    "definition_en": "used to show that someone is able to do something, or that something is possible",
+    "example_en": "She can speak three languages."
+   },
+   {
+    "id": "1f100bad-c828-53f0-8ee6-c9a08572dce8",
+    "part_of_speech": "verb",
+    "sense_order": 2,
     "definition_en": "preserve in a can or tin",
     "example_en": "Every autumn, my grandmother cans the tomatoes from her garden."
    },
    {
     "id": "045d908e-7f1b-512b-a2c5-653ced04fe8c",
     "part_of_speech": "verb",
-    "sense_order": 2,
+    "sense_order": 3,
     "definition_en": "terminate the employment of; discharge from an office or position",
     "example_en": "The boss canned two workers for stealing money from the shop."
    }
@@ -121,16 +149,23 @@
   "source_list": "wordfreq+wordnet",
   "senses": [
    {
-    "id": "faffdcef-71ec-52bd-ba86-4319918a329d",
+    "id": "f5b5a25a-0f0a-527d-bc8f-e4a7c3c4cea8",
     "part_of_speech": "verb",
     "sense_order": 1,
+    "definition_en": "used to talk about the future, or to say what someone is willing to do",
+    "example_en": "We will travel tomorrow."
+   },
+   {
+    "id": "faffdcef-71ec-52bd-ba86-4319918a329d",
+    "part_of_speech": "verb",
+    "sense_order": 2,
     "definition_en": "decree or ordain",
     "example_en": "The old law willed that the land stay with the village."
    },
    {
     "id": "c9857b5a-8fe9-568d-8a31-1b0c9623d847",
     "part_of_speech": "verb",
-    "sense_order": 2,
+    "sense_order": 3,
     "definition_en": "determine by choice",
     "example_en": "This action was willed and intended."
    }
@@ -219,6 +254,13 @@
     "sense_order": 2,
     "definition_en": "carry out or perform an action",
     "example_en": "John did the painting, the weeding, and he cleaned out the gutters."
+   },
+   {
+    "id": "f7ea4f90-1875-52a5-a637-24ac7f8afb3e",
+    "part_of_speech": "verb",
+    "sense_order": 3,
+    "definition_en": "used to make questions and negative sentences, and to add emphasis",
+    "example_en": "Do you speak English?"
    }
   ]
  },
@@ -344,16 +386,23 @@
   "source_list": "wordfreq+wordnet",
   "senses": [
    {
-    "id": "10ee5415-9b90-53fb-ba89-c7705cd184a1",
+    "id": "e42a1ec1-41a3-5f8b-9930-2f682df5c140",
     "part_of_speech": "adverb",
     "sense_order": 1,
+    "definition_en": "at the present time; at this moment",
+    "example_en": "I am busy now."
+   },
+   {
+    "id": "10ee5415-9b90-53fb-ba89-c7705cd184a1",
+    "part_of_speech": "adverb",
+    "sense_order": 2,
     "definition_en": "in the historical present; at this point in the narration of a series of past events",
     "example_en": "President Kennedy now calls in the National Guard."
    },
    {
     "id": "4984b9f7-8995-5c58-b230-96edcb592b97",
     "part_of_speech": "adverb",
-    "sense_order": 2,
+    "sense_order": 3,
     "definition_en": "in these times",
     "example_en": "Now, most families buy their food at big supermarkets."
    }
@@ -3222,9 +3271,16 @@
    {
     "id": "4aa57acb-2db9-5c2b-b70a-6bd0f1321e58",
     "part_of_speech": "noun",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "a quantity of no importance",
     "example_en": "it looked like nothing I had ever seen before."
+   },
+   {
+    "id": "703a21a2-c3f9-5da2-bfff-e48be7b4aee3",
+    "part_of_speech": "pronoun",
+    "sense_order": 1,
+    "definition_en": "not anything; no thing",
+    "example_en": "There is nothing in the box."
    }
   ]
  },
@@ -3493,6 +3549,13 @@
     "sense_order": 2,
     "definition_en": "used in negative statement to describe a situation that has existed up to this point or up to the present time",
     "example_en": "The train has not arrived yet, so we must wait."
+   },
+   {
+    "id": "9c98d2a4-45d2-59d2-b2dd-d1b493da9ce4",
+    "part_of_speech": "conjunction",
+    "sense_order": 1,
+    "definition_en": "but at the same time; in spite of that",
+    "example_en": "She is small, yet very strong."
    }
   ]
  },
@@ -6527,6 +6590,20 @@
   "source_list": "wordfreq+wordnet",
   "senses": [
    {
+    "id": "47ce75a2-d29c-503f-9906-8eb08351ae5d",
+    "part_of_speech": "adjective",
+    "sense_order": 1,
+    "definition_en": "earlier than the present time; no longer current",
+    "example_en": "During the past week, we finished all the work."
+   },
+   {
+    "id": "649f820e-63d4-50f1-84e4-b6626387c65a",
+    "part_of_speech": "adjective",
+    "sense_order": 2,
+    "definition_en": "of a person who has held and relinquished a position or office",
+    "example_en": "The past president still visits the club every week."
+   },
+   {
     "id": "1a6bab0a-f16a-5f5f-a0b9-afb2bc28c289",
     "part_of_speech": "noun",
     "sense_order": 1,
@@ -6541,18 +6618,11 @@
     "example_en": "reporters dug into the candidate's past."
    },
    {
-    "id": "47ce75a2-d29c-503f-9906-8eb08351ae5d",
-    "part_of_speech": "adjective",
+    "id": "d11ad9bf-1b69-5172-bb87-3724748c5004",
+    "part_of_speech": "preposition",
     "sense_order": 1,
-    "definition_en": "earlier than the present time; no longer current",
-    "example_en": "During the past week, we finished all the work."
-   },
-   {
-    "id": "649f820e-63d4-50f1-84e4-b6626387c65a",
-    "part_of_speech": "adjective",
-    "sense_order": 2,
-    "definition_en": "of a person who has held and relinquished a position or office",
-    "example_en": "The past president still visits the club every week."
+    "definition_en": "beyond a place or time; going near something and then beyond it",
+    "example_en": "We drove past the school."
    }
   ]
  },
@@ -12652,20 +12722,6 @@
   "source_list": "wordfreq+wordnet",
   "senses": [
    {
-    "id": "a61cc5a6-873e-5496-bda9-9633cac1ba96",
-    "part_of_speech": "noun",
-    "sense_order": 1,
-    "definition_en": "a charge of ammunition for a single shot",
-    "example_en": "The rifle fired one round before the mechanism jammed."
-   },
-   {
-    "id": "18eefe0c-957a-5d06-9747-62dd96f28374",
-    "part_of_speech": "noun",
-    "sense_order": 2,
-    "definition_en": "an interval during which a recurring sequence of events occurs",
-    "example_en": "The next round of talks will begin early next month."
-   },
-   {
     "id": "3384ef5a-f08e-557a-b780-1f6c20c0be0a",
     "part_of_speech": "adjective",
     "sense_order": 1,
@@ -12685,6 +12741,27 @@
     "sense_order": 1,
     "definition_en": "from beginning to end; throughout",
     "example_en": "It rains all year round on Skye."
+   },
+   {
+    "id": "a61cc5a6-873e-5496-bda9-9633cac1ba96",
+    "part_of_speech": "noun",
+    "sense_order": 1,
+    "definition_en": "a charge of ammunition for a single shot",
+    "example_en": "The rifle fired one round before the mechanism jammed."
+   },
+   {
+    "id": "18eefe0c-957a-5d06-9747-62dd96f28374",
+    "part_of_speech": "noun",
+    "sense_order": 2,
+    "definition_en": "an interval during which a recurring sequence of events occurs",
+    "example_en": "The next round of talks will begin early next month."
+   },
+   {
+    "id": "2c9ed0c2-0a07-5dc1-90f7-ac9951878539",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "around something; on all sides of something (British)",
+    "example_en": "They sat round the table."
    }
   ]
  },
@@ -21011,9 +21088,16 @@
    {
     "id": "8260bf3f-b28d-570b-8f72-1200e2a7ccec",
     "part_of_speech": "noun",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "a person of no influence",
     "example_en": "He was a nobody in Hollywood until his breakout role last year."
+   },
+   {
+    "id": "8fb846c5-9ac7-5a63-8c65-d07120fca346",
+    "part_of_speech": "pronoun",
+    "sense_order": 1,
+    "definition_en": "no person; not anyone",
+    "example_en": "Nobody was at home."
    }
   ]
  },
@@ -22103,16 +22187,23 @@
    {
     "id": "e1633d03-5ec7-56e1-ab1b-801ec683b437",
     "part_of_speech": "noun",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "a canonical hour that is the ninth hour of the day counting from sunrise",
     "example_en": "The monks gathered for none, the ninth hour of their day."
    },
    {
     "id": "566ba7db-3220-5cc8-b2d8-6035fbf7641a",
     "part_of_speech": "noun",
-    "sense_order": 2,
+    "sense_order": 3,
     "definition_en": "a service in the Roman Catholic Church formerly read or chanted at 3 PM (the ninth hour counting from sunrise) but now somewhat earlier",
     "example_en": "She attended none, the afternoon prayer service at her parish church."
+   },
+   {
+    "id": "30e6079a-bf47-5c1f-b4d5-cfcc3c6c9c46",
+    "part_of_speech": "pronoun",
+    "sense_order": 1,
+    "definition_en": "not any of something; not one",
+    "example_en": "None of the students passed."
    }
   ]
  },
@@ -41307,6 +41398,13 @@
     "sense_order": 2,
     "definition_en": "of leaves etc; growing in pairs on either side of a stem",
     "example_en": "This plant has opposite leaves growing in pairs along the stem."
+   },
+   {
+    "id": "1f9792cc-8572-5035-a9fa-9c4e0872604e",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "facing someone or something; across from",
+    "example_en": "She sat opposite me."
    }
   ]
  },
@@ -74984,9 +75082,16 @@
    {
     "id": "5959b93a-9ca8-5a13-b27d-d4afd8024202",
     "part_of_speech": "adverb",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "where in the world",
     "example_en": "Wherever you go in the world, you'll find people enjoying coffee."
+   },
+   {
+    "id": "ea4d6be9-3b67-5049-9c21-3d95f88b8a64",
+    "part_of_speech": "conjunction",
+    "sense_order": 1,
+    "definition_en": "in every place that; in any place that",
+    "example_en": "Sit wherever you like."
    }
   ]
  },
@@ -89478,6 +89583,13 @@
     "sense_order": 2,
     "definition_en": "on first or second or third base",
     "example_en": "Their second homer with Bob Allison aboard."
+   },
+   {
+    "id": "497db51f-4ad8-54e1-a6be-2ae76272b8c5",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "on or into a ship, train, plane, or other vehicle",
+    "example_en": "They went aboard the ship."
    }
   ]
  },
@@ -421542,16 +421654,23 @@
    {
     "id": "0bd96228-db31-5e83-ae49-95bdc9bbc858",
     "part_of_speech": "noun",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "lack of respect accompanied by a feeling of intense dislike",
     "example_en": "He treated his rival with open despite daily."
    },
    {
     "id": "84da4bf6-0ba3-5e93-a668-f91f68250b73",
     "part_of_speech": "noun",
-    "sense_order": 2,
+    "sense_order": 3,
     "definition_en": "contemptuous disregard",
     "example_en": "she wanted neither favor nor despite."
+   },
+   {
+    "id": "af59c3be-e81a-563b-a315-83fc6af1524d",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "without being affected by something; in spite of",
+    "example_en": "Despite the rain, we went out."
    }
   ]
  },
@@ -447280,6 +447399,20 @@
   "source_list": "book",
   "senses": [
    {
+    "id": "30913f68-d622-5ced-843c-e18db651e4cb",
+    "part_of_speech": "adjective",
+    "sense_order": 1,
+    "definition_en": "on the positive side or higher end of a scale",
+    "example_en": "The plus side of the battery faces upward."
+   },
+   {
+    "id": "e1d2b8c5-65ef-5289-829f-d1a9f26cb14c",
+    "part_of_speech": "adjective",
+    "sense_order": 2,
+    "definition_en": "involving advantage or good",
+    "example_en": "a plus (or positive) factor."
+   },
+   {
     "id": "6000a5c3-a7fb-56e2-85fc-f2dfe58170b4",
     "part_of_speech": "noun",
     "sense_order": 1,
@@ -447294,18 +447427,11 @@
     "example_en": "Plus is the operation we use for addition."
    },
    {
-    "id": "30913f68-d622-5ced-843c-e18db651e4cb",
-    "part_of_speech": "adjective",
+    "id": "62791d95-20d4-5328-a75b-e6ee677bf3a2",
+    "part_of_speech": "preposition",
     "sense_order": 1,
-    "definition_en": "on the positive side or higher end of a scale",
-    "example_en": "The plus side of the battery faces upward."
-   },
-   {
-    "id": "e1d2b8c5-65ef-5289-829f-d1a9f26cb14c",
-    "part_of_speech": "adjective",
-    "sense_order": 2,
-    "definition_en": "involving advantage or good",
-    "example_en": "a plus (or positive) factor."
+    "definition_en": "with something added; and also",
+    "example_en": "Two plus two is four."
    }
   ]
  },
@@ -447395,23 +447521,30 @@
    {
     "id": "11e469ab-8203-5862-ad5c-aef40867fb22",
     "part_of_speech": "adjective",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "on the move",
     "example_en": "After his illness, he is up and about again."
    },
    {
     "id": "438186e6-cb03-5f7f-8ea8-0bd1eb21714e",
     "part_of_speech": "adverb",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "(of quantities) imprecise but fairly close to correct",
     "example_en": "The trip takes about three hours by bus."
    },
    {
     "id": "0153a997-4484-52e4-9c2f-e1568b088465",
     "part_of_speech": "adverb",
-    "sense_order": 2,
+    "sense_order": 3,
     "definition_en": "all around or on all sides",
     "example_en": "dirty clothes lying around (or about)"
+   },
+   {
+    "id": "fc2ef7bc-b4bb-5dc0-9e7c-24e6b7cc5364",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "used to talk about a subject or person; on the subject of",
+    "example_en": "We talked about the film."
    }
   ]
  },
@@ -447423,13 +447556,6 @@
   "level_source": "cefr-j",
   "source_list": "book",
   "senses": [
-   {
-    "id": "310b9b89-f3bf-5271-aad4-c2e46f120aff",
-    "part_of_speech": "noun",
-    "sense_order": 1,
-    "definition_en": "an earlier section of a written text",
-    "example_en": "for instructions refer to the above."
-   },
    {
     "id": "677a1e06-e3cc-5fe1-9dc5-266ca8815893",
     "part_of_speech": "adjective",
@@ -447450,6 +447576,20 @@
     "sense_order": 2,
     "definition_en": "in or to a place that is higher",
     "example_en": "The bird flew above the trees and disappeared into the clouds."
+   },
+   {
+    "id": "310b9b89-f3bf-5271-aad4-c2e46f120aff",
+    "part_of_speech": "noun",
+    "sense_order": 1,
+    "definition_en": "an earlier section of a written text",
+    "example_en": "for instructions refer to the above."
+   },
+   {
+    "id": "0760dc75-a964-50e2-8327-ac2a0ae3d513",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "in or to a higher place than something; over",
+    "example_en": "The picture hangs above the sofa."
    }
   ]
  },
@@ -447512,6 +447652,13 @@
     "sense_order": 2,
     "definition_en": "transversely",
     "example_en": "the marble slabs were cut across."
+   },
+   {
+    "id": "8429059d-adc7-5bfc-8029-f9cfc95abbf6",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "from one side of something to the other side",
+    "example_en": "We walked across the bridge."
    }
   ]
  },
@@ -447564,23 +447711,37 @@
    {
     "id": "7f0dafc5-c249-5906-a957-6606f2960429",
     "part_of_speech": "adjective",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "located farther aft",
     "example_en": "The after deck of the ship is where the captain's quarters are located."
    },
    {
     "id": "d3140f79-ef58-5c3b-b7f8-c45037706ecb",
     "part_of_speech": "adverb",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "happening at a time subsequent to a reference time",
     "example_en": "He arrived soon after and joined the meeting."
    },
    {
     "id": "c90b2325-11bf-5de9-8f1c-db19b83db66f",
     "part_of_speech": "adverb",
-    "sense_order": 2,
+    "sense_order": 3,
     "definition_en": "behind or in the rear",
     "example_en": "and Jill came tumbling after."
+   },
+   {
+    "id": "b47b8b69-88b8-5bdd-961c-704e1f55a8ec",
+    "part_of_speech": "conjunction",
+    "sense_order": 1,
+    "definition_en": "following the time when something happens; later than",
+    "example_en": "Call me after you arrive."
+   },
+   {
+    "id": "8374570f-af62-5b1c-a1bb-021411737e94",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "following someone or something in time or place; later than",
+    "example_en": "We left after lunch."
    }
   ]
  },
@@ -447636,6 +447797,13 @@
     "sense_order": 2,
     "definition_en": "in accompaniment or as a companion",
     "example_en": "his little sister came along to the movies."
+   },
+   {
+    "id": "b4e21dfe-64a1-50d9-b24c-ef7d5cacf952",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "through the length of something; from one end to the other of a road, river, etc.",
+    "example_en": "We walked along the river."
    }
   ]
  },
@@ -447701,6 +447869,13 @@
     "sense_order": 2,
     "definition_en": "by a circular or circuitous route",
     "example_en": "He came all the way around the base."
+   },
+   {
+    "id": "cd29132e-476d-51a0-9efe-304c7788c30a",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "surrounding something; on all sides of something",
+    "example_en": "Trees grow around the house."
    }
   ]
  },
@@ -447715,16 +447890,37 @@
    {
     "id": "7e0df99e-5f15-5219-99d6-baa96296e5d8",
     "part_of_speech": "adverb",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "earlier in time; previously",
     "example_en": "I had known her before."
    },
    {
     "id": "4a4c12c8-bf88-5eb1-a5f1-d80285814e80",
     "part_of_speech": "adverb",
-    "sense_order": 2,
+    "sense_order": 3,
     "definition_en": "at or in the front",
     "example_en": "The leader walked before and the others followed behind."
+   },
+   {
+    "id": "91a24b00-9bdc-5696-88ff-64a80c88239f",
+    "part_of_speech": "conjunction",
+    "sense_order": 1,
+    "definition_en": "earlier than the time when something happens",
+    "example_en": "Think before you speak."
+   },
+   {
+    "id": "c647a5b7-7a3f-5e34-9bb6-ac64958b6679",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "in front of someone or something",
+    "example_en": "She stood before the class."
+   },
+   {
+    "id": "c773e342-932d-5a59-b795-0a7d9642f006",
+    "part_of_speech": "preposition",
+    "sense_order": 2,
+    "definition_en": "earlier than a particular time or event",
+    "example_en": "Finish it before Friday."
    }
   ]
  },
@@ -447736,13 +447932,6 @@
   "level_source": "cefr-j",
   "source_list": "book",
   "senses": [
-   {
-    "id": "c243dda3-fc5a-5836-9d73-b9f5b4a65844",
-    "part_of_speech": "noun",
-    "sense_order": 1,
-    "definition_en": "the fleshy part of the human body that you sit on",
-    "example_en": "He fell down and landed on his behind."
-   },
    {
     "id": "200a79f8-45d5-587b-9d64-6ed56c13afa3",
     "part_of_speech": "adjective",
@@ -447763,6 +447952,20 @@
     "sense_order": 2,
     "definition_en": "remaining in a place or condition that has been left or departed from",
     "example_en": "when he died he left much unfinished work behind."
+   },
+   {
+    "id": "c243dda3-fc5a-5836-9d73-b9f5b4a65844",
+    "part_of_speech": "noun",
+    "sense_order": 1,
+    "definition_en": "the fleshy part of the human body that you sit on",
+    "example_en": "He fell down and landed on his behind."
+   },
+   {
+    "id": "6e484ff4-73b8-5b21-9be8-c0303620ed12",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "at or to the back of someone or something",
+    "example_en": "The garden is behind the house."
    }
   ]
  },
@@ -447787,6 +447990,13 @@
     "sense_order": 2,
     "definition_en": "at a later place",
     "example_en": "See the diagram below for more details here."
+   },
+   {
+    "id": "8a345bac-0200-5f18-9d98-5d71d77d7dc0",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "in a lower place than something; under",
+    "example_en": "The valley lies below the hills."
    }
   ]
  },
@@ -447801,16 +448011,23 @@
    {
     "id": "00527dd6-4545-501d-be15-b76ebca2e197",
     "part_of_speech": "adverb",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "in the interval",
     "example_en": "dancing all the dances with little rest between."
    },
    {
     "id": "8236d225-6c81-519d-b6d4-f4fb77b2ab2b",
     "part_of_speech": "adverb",
-    "sense_order": 2,
+    "sense_order": 3,
     "definition_en": "in between",
     "example_en": "two houses with a tree between."
+   },
+   {
+    "id": "cc527062-d1c8-515f-9cd9-788bbad25e15",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "in the space that separates two people, things, or places",
+    "example_en": "The town lies between two hills."
    }
   ]
  },
@@ -447835,6 +448052,13 @@
     "sense_order": 2,
     "definition_en": "on the farther side from the observer",
     "example_en": "a pond with a hayfield beyond."
+   },
+   {
+    "id": "e5d45e79-e98b-59fb-b7b0-f986ca4dd4fd",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "on the other side of something; past a place",
+    "example_en": "The village is beyond the river."
    }
   ]
  },
@@ -447949,9 +448173,16 @@
    {
     "id": "e510d427-776a-5787-812d-c67388a301d7",
     "part_of_speech": "adverb",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "and nothing more",
     "example_en": "He is but a child in this world."
+   },
+   {
+    "id": "ffa177dd-ee74-5524-b6df-2e7dc9b70186",
+    "part_of_speech": "conjunction",
+    "sense_order": 1,
+    "definition_en": "used to introduce a word or phrase that contrasts with what was said before",
+    "example_en": "I like tea, but I prefer coffee."
    }
   ]
  },
@@ -448064,34 +448295,6 @@
   "source_list": "book",
   "senses": [
    {
-    "id": "32570ffa-2d74-57cb-bfd4-f03cea9b0760",
-    "part_of_speech": "noun",
-    "sense_order": 1,
-    "definition_en": "soft fine feathers",
-    "example_en": "The pillow is filled with soft goose down for maximum comfort."
-   },
-   {
-    "id": "8777a078-63c7-53bb-8025-b30329e44086",
-    "part_of_speech": "noun",
-    "sense_order": 2,
-    "definition_en": "(American football) a complete play to advance the football",
-    "example_en": "you have four downs to gain ten yards."
-   },
-   {
-    "id": "02543e0c-b7e7-50e3-9ac2-882c74e4756a",
-    "part_of_speech": "verb",
-    "sense_order": 1,
-    "definition_en": "drink down entirely",
-    "example_en": "He downed three martinis before dinner."
-   },
-   {
-    "id": "a8a2d617-4259-59fa-bda5-0b6a4146c78a",
-    "part_of_speech": "verb",
-    "sense_order": 2,
-    "definition_en": "eat immoderately",
-    "example_en": "Some people can down a pound of meat in the course of one meal."
-   },
-   {
     "id": "51853ad7-98e5-5199-bfd1-fbc628181e25",
     "part_of_speech": "adjective",
     "sense_order": 1,
@@ -448118,6 +448321,41 @@
     "sense_order": 2,
     "definition_en": "away from a more central or a more northerly place",
     "example_en": "was sent down to work at the regional office."
+   },
+   {
+    "id": "32570ffa-2d74-57cb-bfd4-f03cea9b0760",
+    "part_of_speech": "noun",
+    "sense_order": 1,
+    "definition_en": "soft fine feathers",
+    "example_en": "The pillow is filled with soft goose down for maximum comfort."
+   },
+   {
+    "id": "8777a078-63c7-53bb-8025-b30329e44086",
+    "part_of_speech": "noun",
+    "sense_order": 2,
+    "definition_en": "(American football) a complete play to advance the football",
+    "example_en": "you have four downs to gain ten yards."
+   },
+   {
+    "id": "4cca6a23-29e4-5d53-989d-df799b136c57",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "along the length of something from a higher to a lower place",
+    "example_en": "She ran down the hill."
+   },
+   {
+    "id": "02543e0c-b7e7-50e3-9ac2-882c74e4756a",
+    "part_of_speech": "verb",
+    "sense_order": 1,
+    "definition_en": "drink down entirely",
+    "example_en": "He downed three martinis before dinner."
+   },
+   {
+    "id": "a8a2d617-4259-59fa-bda5-0b6a4146c78a",
+    "part_of_speech": "verb",
+    "sense_order": 2,
+    "definition_en": "eat immoderately",
+    "example_en": "Some people can down a pound of meat in the course of one meal."
    }
   ]
  },
@@ -448187,9 +448425,16 @@
    {
     "id": "ce0f8c30-3474-5d53-a768-87cd61ac9bda",
     "part_of_speech": "adverb",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "after a negative statement used as an intensive meaning something like `likewise' or `also'",
     "example_en": "he isn't stupid, but he isn't exactly a genius either."
+   },
+   {
+    "id": "9352f650-7736-52f5-99cd-7aed052512a1",
+    "part_of_speech": "determiner",
+    "sense_order": 1,
+    "definition_en": "one or the other of two people or things",
+    "example_en": "You can sit on either side."
    }
   ]
  },
@@ -448498,6 +448743,20 @@
   "source_list": "book",
   "senses": [
    {
+    "id": "1c105a32-56d5-5c1e-ba65-7aaca76877b9",
+    "part_of_speech": "adjective",
+    "sense_order": 1,
+    "definition_en": "about to be mentioned or specified",
+    "example_en": "Please read the following instructions very carefully now."
+   },
+   {
+    "id": "6367cc2c-fa49-5cd6-8d41-beec886c3967",
+    "part_of_speech": "adjective",
+    "sense_order": 2,
+    "definition_en": "immediately following in time or order",
+    "example_en": "He left the following day without saying goodbye."
+   },
+   {
     "id": "c8052a50-2dd2-551d-8594-735cc540e567",
     "part_of_speech": "noun",
     "sense_order": 1,
@@ -448512,6 +448771,13 @@
     "example_en": "The following of the suspect took two hours."
    },
    {
+    "id": "c86fb4c0-8b55-530b-9631-cf22a1cfa953",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "after something; as a result of something",
+    "example_en": "Following the meeting, we had lunch."
+   },
+   {
     "id": "d45ad49c-282a-5105-a92d-1af5c945f000",
     "part_of_speech": "verb",
     "sense_order": 1,
@@ -448524,20 +448790,6 @@
     "sense_order": 2,
     "definition_en": "be later in time",
     "example_en": "Spring is following winter, bringing warmer weather soon."
-   },
-   {
-    "id": "1c105a32-56d5-5c1e-ba65-7aaca76877b9",
-    "part_of_speech": "adjective",
-    "sense_order": 1,
-    "definition_en": "about to be mentioned or specified",
-    "example_en": "Please read the following instructions very carefully now."
-   },
-   {
-    "id": "6367cc2c-fa49-5cd6-8d41-beec886c3967",
-    "part_of_speech": "adjective",
-    "sense_order": 2,
-    "definition_en": "immediately following in time or order",
-    "example_en": "He left the following day without saying goodbye."
    }
   ]
  },
@@ -448852,7 +449104,7 @@
    {
     "id": "89073c87-3597-5394-b0cf-371934ee31b5",
     "part_of_speech": "noun",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "the 5th letter of the Hebrew alphabet",
     "example_en": "In Hebrew class, he learned that he is the fifth letter of the alphabet."
    },
@@ -448953,39 +449205,46 @@
   "source_list": "book",
   "senses": [
    {
-    "id": "1936e5d6-60a5-5410-8590-ede7f74ca0b2",
-    "part_of_speech": "noun",
-    "sense_order": 1,
-    "definition_en": "a unit of length equal to one twelfth of a foot",
-    "example_en": "The ruler showed that the board was exactly twelve inches in length."
-   },
-   {
-    "id": "a45a1749-f5d9-5b4a-b3fc-ff2e96e7a497",
-    "part_of_speech": "noun",
-    "sense_order": 2,
-    "definition_en": "a rare soft silvery metallic element; occurs in small quantities in sphalerite",
-    "example_en": "Indium is a soft metal that appears in some zinc ore deposits."
-   },
-   {
     "id": "1cfa4480-f407-518b-b158-a73be132f540",
     "part_of_speech": "adjective",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "holding office",
     "example_en": "The in party won the election again last year."
    },
    {
     "id": "65f4088d-8e97-5268-9dfb-a855b6ebe251",
     "part_of_speech": "adjective",
-    "sense_order": 2,
+    "sense_order": 3,
     "definition_en": "directed or bound inward",
     "example_en": "The in train arrives at platform two very soon."
    },
    {
     "id": "36dd25f9-8102-561a-8e2e-3ffeab34157b",
     "part_of_speech": "adverb",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "to or toward the inside of",
     "example_en": "She opened the door and stepped in quickly."
+   },
+   {
+    "id": "1936e5d6-60a5-5410-8590-ede7f74ca0b2",
+    "part_of_speech": "noun",
+    "sense_order": 2,
+    "definition_en": "a unit of length equal to one twelfth of a foot",
+    "example_en": "The ruler showed that the board was exactly twelve inches in length."
+   },
+   {
+    "id": "a45a1749-f5d9-5b4a-b3fc-ff2e96e7a497",
+    "part_of_speech": "noun",
+    "sense_order": 3,
+    "definition_en": "a rare soft silvery metallic element; occurs in small quantities in sphalerite",
+    "example_en": "Indium is a soft metal that appears in some zinc ore deposits."
+   },
+   {
+    "id": "1bb885f1-1d48-56a6-91cc-a505ae2b4a17",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "inside a place, container, or period of time; within",
+    "example_en": "She lives in Athens."
    }
   ]
  },
@@ -448997,6 +449256,13 @@
   "level_source": "cefr-j",
   "source_list": "book",
   "senses": [
+   {
+    "id": "170d57d0-b789-52a8-ad47-d30165b9bafa",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "and also; counting in as part of a group",
+    "example_en": "The price, including tax, is fifty euros."
+   },
    {
     "id": "ba61b182-4ebf-545a-b2c1-c6ea4a3919c4",
     "part_of_speech": "verb",
@@ -449021,20 +449287,6 @@
   "level_source": "cefr-j",
   "source_list": "book",
   "senses": [
-   {
-    "id": "9ae31ac8-5ea3-5900-a03e-7c90ae3eef00",
-    "part_of_speech": "noun",
-    "sense_order": 1,
-    "definition_en": "the region that is inside of something",
-    "example_en": "The inside of the old house was surprisingly clean and well-maintained."
-   },
-   {
-    "id": "bb84dd1a-0ee4-5198-be46-ffe4942ae44d",
-    "part_of_speech": "noun",
-    "sense_order": 2,
-    "definition_en": "the inner or enclosed surface of something",
-    "example_en": "She painted the inside of the cabinet a bright white color."
-   },
    {
     "id": "cae1de99-5d9e-570e-9853-74aade29f0ce",
     "part_of_speech": "adjective",
@@ -449062,6 +449314,27 @@
     "sense_order": 2,
     "definition_en": "on the inside",
     "example_en": "inside, the car is a mess."
+   },
+   {
+    "id": "9ae31ac8-5ea3-5900-a03e-7c90ae3eef00",
+    "part_of_speech": "noun",
+    "sense_order": 1,
+    "definition_en": "the region that is inside of something",
+    "example_en": "The inside of the old house was surprisingly clean and well-maintained."
+   },
+   {
+    "id": "bb84dd1a-0ee4-5198-be46-ffe4942ae44d",
+    "part_of_speech": "noun",
+    "sense_order": 2,
+    "definition_en": "the inner or enclosed surface of something",
+    "example_en": "She painted the inside of the cabinet a bright white color."
+   },
+   {
+    "id": "395c4606-1529-5bd7-864f-f2d7b4d56984",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "in or into the inner part of something",
+    "example_en": "Put the letter inside the envelope."
    }
   ]
  },
@@ -449224,9 +449497,16 @@
    {
     "id": "5d28bb74-70e3-5610-b039-c7115fbdcddf",
     "part_of_speech": "noun",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "the branch of engineering that deals with the use of computers and telecommunications to retrieve and store and transmit information",
     "example_en": "She studied IT in college because she loved working with computers and networks."
+   },
+   {
+    "id": "1c1e5eb3-c9da-55e3-9273-a07c01ec0f53",
+    "part_of_speech": "pronoun",
+    "sense_order": 1,
+    "definition_en": "used to refer to a thing, animal, or idea that has already been mentioned, as the subject or object of a verb",
+    "example_en": "I bought a book and read it in one day."
    }
   ]
  },
@@ -449436,6 +449716,27 @@
   "source_list": "book",
   "senses": [
    {
+    "id": "213bb96b-6812-583a-9d75-ee115e528da4",
+    "part_of_speech": "adjective",
+    "sense_order": 1,
+    "definition_en": "resembling or similar; having the same or some of the same characteristics; often used in combination",
+    "example_en": "People of like minds often become close friends."
+   },
+   {
+    "id": "cbf7c1a6-060c-5866-bc06-59e5049bef60",
+    "part_of_speech": "adjective",
+    "sense_order": 2,
+    "definition_en": "equal in amount or value",
+    "example_en": "The two bags are of like weight today."
+   },
+   {
+    "id": "1d7521bc-b5bf-5961-9dc8-087846fc6b0c",
+    "part_of_speech": "conjunction",
+    "sense_order": 1,
+    "definition_en": "in the same way as (informal)",
+    "example_en": "Do it like I showed you."
+   },
+   {
     "id": "75c996d9-4af8-5d21-a5ec-19d8d85e3a6f",
     "part_of_speech": "noun",
     "sense_order": 1,
@@ -449450,6 +449751,13 @@
     "example_en": "We'll not see his like again."
    },
    {
+    "id": "ecb0c2b1-a7cb-5b16-b794-2ee559f0bfbc",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "similar to someone or something; in the same way as",
+    "example_en": "She looks like her mother."
+   },
+   {
     "id": "7638f101-1326-560c-b2c4-1ac2c7fdb125",
     "part_of_speech": "verb",
     "sense_order": 1,
@@ -449462,20 +449770,6 @@
     "sense_order": 2,
     "definition_en": "find enjoyable or agreeable",
     "example_en": "I really like swimming in the warm sea."
-   },
-   {
-    "id": "213bb96b-6812-583a-9d75-ee115e528da4",
-    "part_of_speech": "adjective",
-    "sense_order": 1,
-    "definition_en": "resembling or similar; having the same or some of the same characteristics; often used in combination",
-    "example_en": "People of like minds often become close friends."
-   },
-   {
-    "id": "cbf7c1a6-060c-5866-bc06-59e5049bef60",
-    "part_of_speech": "adjective",
-    "sense_order": 2,
-    "definition_en": "equal in amount or value",
-    "example_en": "The two bags are of like weight today."
    }
   ]
  },
@@ -449808,16 +450102,23 @@
    {
     "id": "cb92e820-0939-5e00-9531-a95dc0654eef",
     "part_of_speech": "noun",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "the month following April and preceding June",
     "example_en": "We're planning our wedding for May next year when the weather is warmer."
    },
    {
     "id": "810bcca8-dad8-55ba-8b7e-fd5252746c0a",
     "part_of_speech": "noun",
-    "sense_order": 2,
+    "sense_order": 3,
     "definition_en": "thorny Eurasian shrub of small tree having dense clusters of white to scarlet flowers followed by deep red berries; established as an escape in eastern North America",
     "example_en": "The hawthorn may tree in their yard blooms with beautiful white flowers every spring."
+   },
+   {
+    "id": "91a2d101-bf13-56be-a45d-722d6982b51e",
+    "part_of_speech": "verb",
+    "sense_order": 1,
+    "definition_en": "used to show that something is possible, or to ask for or give permission",
+    "example_en": "You may come in."
    }
   ]
  },
@@ -449904,9 +450205,16 @@
    {
     "id": "3e039ad3-b627-55c9-b613-91a442ae1ecb",
     "part_of_speech": "noun",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "physical strength",
     "example_en": "The wrestler's might allowed him to lift his opponent easily off the ground."
+   },
+   {
+    "id": "4a541d99-396e-528d-9e77-0a434ca55499",
+    "part_of_speech": "verb",
+    "sense_order": 1,
+    "definition_en": "used to show that something is possible, but not certain",
+    "example_en": "It might rain today."
    }
   ]
  },
@@ -449952,28 +450260,35 @@
    {
     "id": "83a40945-a0c7-5eb2-9984-7cff143d5f7a",
     "part_of_speech": "noun",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "excavation in the earth from which ores and minerals are extracted",
     "example_en": "The coal mine in West Virginia employs hundreds of local workers."
    },
    {
     "id": "aa566aa7-e543-5500-8b87-90c9d07c26b9",
     "part_of_speech": "noun",
-    "sense_order": 2,
+    "sense_order": 3,
     "definition_en": "explosive device that explodes on contact; designed to destroy vehicles or ships or to kill or maim personnel",
     "example_en": "The naval mine exploded when the ship passed directly over it."
    },
    {
+    "id": "a2c02377-a220-5e22-a8e1-cb0dc98cc6db",
+    "part_of_speech": "pronoun",
+    "sense_order": 1,
+    "definition_en": "the thing that belongs to me",
+    "example_en": "This book is mine."
+   },
+   {
     "id": "09c09179-e716-504c-adfa-3ffb7f4fd570",
     "part_of_speech": "verb",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "get from the earth by excavation",
     "example_en": "Workers mine coal deep under the ground here."
    },
    {
     "id": "d9f11a1d-3fc4-5eed-add1-f6f602007015",
     "part_of_speech": "verb",
-    "sense_order": 2,
+    "sense_order": 3,
     "definition_en": "lay mines",
     "example_en": "The army will mine the bridge before dawn."
    }
@@ -449988,25 +450303,32 @@
   "source_list": "book",
   "senses": [
    {
+    "id": "e0b36d99-fe33-5212-a233-1ed125b2c52a",
+    "part_of_speech": "adjective",
+    "sense_order": 2,
+    "definition_en": "highly recommended",
+    "example_en": "a book that is must reading."
+   },
+   {
     "id": "20e19781-96b7-503a-91c6-a6897f3db3cc",
     "part_of_speech": "noun",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "a necessary or essential thing",
     "example_en": "seat belts are an absolute must."
    },
    {
     "id": "b257696f-6e66-5c8a-ac17-69ee773ecbb3",
     "part_of_speech": "noun",
-    "sense_order": 2,
+    "sense_order": 3,
     "definition_en": "grape juice before or during fermentation",
     "example_en": "The winery fermented the fresh must in large oak barrels for several weeks."
    },
    {
-    "id": "e0b36d99-fe33-5212-a233-1ed125b2c52a",
-    "part_of_speech": "adjective",
+    "id": "cee948cd-6bdc-59ad-921c-5e420844a6f1",
+    "part_of_speech": "verb",
     "sense_order": 1,
-    "definition_en": "highly recommended",
-    "example_en": "a book that is must reading."
+    "definition_en": "used to say that something is necessary or very important to do",
+    "example_en": "You must wear a helmet."
    }
   ]
  },
@@ -450018,13 +450340,6 @@
   "level_source": "cefr-j",
   "source_list": "book",
   "senses": [
-   {
-    "id": "eb836560-7dd6-5715-a916-16336aeb1836",
-    "part_of_speech": "verb",
-    "sense_order": 1,
-    "definition_en": "move towards",
-    "example_en": "We near the city as the sun sets."
-   },
    {
     "id": "b1a61a73-b210-5bec-a2a6-038603f04046",
     "part_of_speech": "adjective",
@@ -450052,6 +450367,20 @@
     "sense_order": 2,
     "definition_en": "(of actions or states) slightly short of or not quite accomplished; all but",
     "example_en": "The work is near done after long hours."
+   },
+   {
+    "id": "d53c6d8b-e60e-59bc-ae4f-9a62e4680aa5",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "not far from a place or person; close to",
+    "example_en": "They live near the sea."
+   },
+   {
+    "id": "eb836560-7dd6-5715-a916-16336aeb1836",
+    "part_of_speech": "verb",
+    "sense_order": 1,
+    "definition_en": "move towards",
+    "example_en": "We near the city as the sun sets."
    }
   ]
  },
@@ -450157,13 +450486,6 @@
   "source_list": "book",
   "senses": [
    {
-    "id": "4554f7e4-27f5-558b-adae-46023fbbe0c3",
-    "part_of_speech": "verb",
-    "sense_order": 1,
-    "definition_en": "kill intentionally and with premeditation",
-    "example_en": "The gangster threatened to off his hated rival."
-   },
-   {
     "id": "5b413882-febf-5708-8c04-0e4045777320",
     "part_of_speech": "adjective",
     "sense_order": 1,
@@ -450190,6 +450512,20 @@
     "sense_order": 2,
     "definition_en": "at a distance in space or time",
     "example_en": "the boat was 5 miles off (or away)"
+   },
+   {
+    "id": "4cd076b2-a0ee-57f7-a143-80a511f2e8ce",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "down from or away from something; no longer on something",
+    "example_en": "He fell off the ladder."
+   },
+   {
+    "id": "4554f7e4-27f5-558b-adae-46023fbbe0c3",
+    "part_of_speech": "verb",
+    "sense_order": 1,
+    "definition_en": "kill intentionally and with premeditation",
+    "example_en": "The gangster threatened to off his hated rival."
    }
   ]
  },
@@ -450259,30 +450595,37 @@
    {
     "id": "083639a8-3e53-5df6-ab2f-4759034eb3cc",
     "part_of_speech": "adjective",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "in operation or operational",
     "example_en": "The lights are on in the kitchen tonight."
    },
    {
     "id": "18fc286d-64cb-52c5-86a3-6523f9860bfd",
     "part_of_speech": "adjective",
-    "sense_order": 2,
+    "sense_order": 3,
     "definition_en": "(of events) planned or scheduled",
     "example_en": "the picnic is on, rain or shine."
    },
    {
     "id": "956c9932-cf46-54f4-9be1-5b6133d6b3d6",
     "part_of_speech": "adverb",
-    "sense_order": 1,
+    "sense_order": 2,
     "definition_en": "with a forward motion",
     "example_en": "The soldiers marched on toward the distant hills."
    },
    {
     "id": "8152995f-9abb-5c86-b4e4-6dde4203e2b8",
     "part_of_speech": "adverb",
-    "sense_order": 2,
+    "sense_order": 3,
     "definition_en": "indicates continuity or persistence or concentration",
     "example_en": "He worked on through the night without stopping."
+   },
+   {
+    "id": "6401af51-49b6-5558-b2fe-41cfdbd0520f",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "touching the surface of something, or held up by it",
+    "example_en": "The book is on the table."
    }
   ]
  },
@@ -450533,20 +450876,6 @@
   "source_list": "book",
   "senses": [
    {
-    "id": "1d17ddd1-1a5c-5555-a63e-d77c6739b1f1",
-    "part_of_speech": "noun",
-    "sense_order": 1,
-    "definition_en": "the region that is outside of something",
-    "example_en": "The kids were playing outside while their parents watched from the porch."
-   },
-   {
-    "id": "4ebce485-dbd0-51e4-bb0e-6c8c966bfc63",
-    "part_of_speech": "noun",
-    "sense_order": 2,
-    "definition_en": "the outer side or surface of something",
-    "example_en": "The outside of the old house was painted a faded blue color."
-   },
-   {
     "id": "de1ed7e3-8ac5-5804-91c1-cad68ef2bd90",
     "part_of_speech": "adjective",
     "sense_order": 1,
@@ -450573,6 +450902,27 @@
     "sense_order": 2,
     "definition_en": "on the outside",
     "example_en": "outside, the box is black."
+   },
+   {
+    "id": "1d17ddd1-1a5c-5555-a63e-d77c6739b1f1",
+    "part_of_speech": "noun",
+    "sense_order": 1,
+    "definition_en": "the region that is outside of something",
+    "example_en": "The kids were playing outside while their parents watched from the porch."
+   },
+   {
+    "id": "4ebce485-dbd0-51e4-bb0e-6c8c966bfc63",
+    "part_of_speech": "noun",
+    "sense_order": 2,
+    "definition_en": "the outer side or surface of something",
+    "example_en": "The outside of the old house was painted a faded blue color."
+   },
+   {
+    "id": "bf49cd84-9c5c-5c0e-a801-f41baf1abe73",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "on the outer side of something; beyond the limits of a place",
+    "example_en": "They waited outside the door."
    }
   ]
  },
@@ -450584,13 +450934,6 @@
   "level_source": "cefr-j",
   "source_list": "book",
   "senses": [
-   {
-    "id": "f56b30e8-4b2c-59e8-ad3f-2bff12fd3cc7",
-    "part_of_speech": "noun",
-    "sense_order": 1,
-    "definition_en": "(cricket) the division of play during which six balls are bowled at the batsman by one player from the other team from the same end of the pitch",
-    "example_en": "The bowler delivered three good balls in that over before the batsman hit a six."
-   },
    {
     "id": "cf429f09-f905-574a-84c5-30e23912a9e2",
     "part_of_speech": "adjective",
@@ -450611,6 +450954,20 @@
     "sense_order": 2,
     "definition_en": "throughout an area",
     "example_en": "he is known the world over."
+   },
+   {
+    "id": "f56b30e8-4b2c-59e8-ad3f-2bff12fd3cc7",
+    "part_of_speech": "noun",
+    "sense_order": 1,
+    "definition_en": "(cricket) the division of play during which six balls are bowled at the batsman by one player from the other team from the same end of the pitch",
+    "example_en": "The bowler delivered three good balls in that over before the batsman hit a six."
+   },
+   {
+    "id": "169e7296-bd1d-52e5-965d-4f9df95a8296",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "in a position above something, but not touching it",
+    "example_en": "A lamp hangs over the table."
    }
   ]
  },
@@ -451774,6 +452131,13 @@
     "sense_order": 1,
     "definition_en": "in or to a place that is lower",
     "example_en": "The cat is hiding beneath the table where nobody can see it."
+   },
+   {
+    "id": "5c5c9196-2372-547c-9655-c439bee14834",
+    "part_of_speech": "preposition",
+    "sense_order": 1,
+    "definition_en": "under something; in a lower place than something",
+    "example_en": "He hid the key beneath the mat."
    }
   ]
  },

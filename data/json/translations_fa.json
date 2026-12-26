@@ -266607,5 +266607,369 @@
   "language_code": "fa",
   "meaning": "پانامایی",
   "example": "کشتی‌های پانامایی هر روز از کانال می‌گذرند."
+ },
+ {
+  "id": "1844dbb4-ed50-5630-9434-bd0008a3bfc8",
+  "sense_id": "fc2ef7bc-b4bb-5dc0-9e7c-24e6b7cc5364",
+  "language_code": "fa",
+  "meaning": "درباره؛ در مورد",
+  "example": "ما درباره فیلم صحبت کردیم."
+ },
+ {
+  "id": "2f8e8f84-5738-5dca-92c8-bf7b42e13d17",
+  "sense_id": "0760dc75-a964-50e2-8327-ac2a0ae3d513",
+  "language_code": "fa",
+  "meaning": "بالای؛ بالاتر از",
+  "example": "عکس بالای مبل آویزان است."
+ },
+ {
+  "id": "3cf503fe-3c9d-5ce4-80bc-41f6c53733c8",
+  "sense_id": "8429059d-adc7-5bfc-8029-f9cfc95abbf6",
+  "language_code": "fa",
+  "meaning": "از روی؛ از یک سو به سوی دیگر",
+  "example": "ما از روی پل رد شدیم."
+ },
+ {
+  "id": "eba16e89-dde5-5b06-8b49-6f4faebff923",
+  "sense_id": "b4e21dfe-64a1-50d9-b24c-ef7d5cacf952",
+  "language_code": "fa",
+  "meaning": "در امتداد؛ در طول",
+  "example": "ما در امتداد رودخانه قدم زدیم."
+ },
+ {
+  "id": "46e05e5d-5c8a-5bca-bef9-be46b0b9e5f1",
+  "sense_id": "cd29132e-476d-51a0-9efe-304c7788c30a",
+  "language_code": "fa",
+  "meaning": "دور؛ اطراف",
+  "example": "دور خانه درخت رشد می‌کند."
+ },
+ {
+  "id": "872e8d82-1e0e-560e-860e-c1d4a897e138",
+  "sense_id": "c647a5b7-7a3f-5e34-9bb6-ac64958b6679",
+  "language_code": "fa",
+  "meaning": "جلو؛ پیشِ روی",
+  "example": "او جلوی کلاس ایستاد."
+ },
+ {
+  "id": "18e5b05d-8cfa-538a-9976-c7f1eac9440e",
+  "sense_id": "c773e342-932d-5a59-b795-0a7d9642f006",
+  "language_code": "fa",
+  "meaning": "قبل از؛ پیش از",
+  "example": "آن را قبل از جمعه تمام کن."
+ },
+ {
+  "id": "a28d20f2-deea-54e3-8eac-b21ea259f0d3",
+  "sense_id": "91a24b00-9bdc-5696-88ff-64a80c88239f",
+  "language_code": "fa",
+  "meaning": "قبل از اینکه؛ پیش از آنکه",
+  "example": "قبل از حرف زدن فکر کن."
+ },
+ {
+  "id": "e4059a87-c264-5045-a400-c50fd044d833",
+  "sense_id": "6e484ff4-73b8-5b21-9be8-c0303620ed12",
+  "language_code": "fa",
+  "meaning": "پشت",
+  "example": "باغ پشت خانه است."
+ },
+ {
+  "id": "8621d6aa-387c-5d00-8ce2-dcd33f46a61e",
+  "sense_id": "8a345bac-0200-5f18-9d98-5d71d77d7dc0",
+  "language_code": "fa",
+  "meaning": "زیر؛ پایین‌تر از",
+  "example": "دره پایین تپه‌هاست."
+ },
+ {
+  "id": "42a63fe0-e5da-531a-89b6-03b3456962ca",
+  "sense_id": "5c5c9196-2372-547c-9655-c439bee14834",
+  "language_code": "fa",
+  "meaning": "زیر",
+  "example": "کلید را زیر پادری قایم کرد."
+ },
+ {
+  "id": "c7f52048-f429-5f4c-9f0c-d1a2b87ec458",
+  "sense_id": "cc527062-d1c8-515f-9cd9-788bbad25e15",
+  "language_code": "fa",
+  "meaning": "بین؛ میان",
+  "example": "شهر بین دو تپه قرار دارد."
+ },
+ {
+  "id": "2da9d907-ac85-5e4e-b004-fd6aae553266",
+  "sense_id": "e5d45e79-e98b-59fb-b7b0-f986ca4dd4fd",
+  "language_code": "fa",
+  "meaning": "آن سوی؛ فراتر از",
+  "example": "روستا آن سوی رودخانه است."
+ },
+ {
+  "id": "e698c561-5808-5b3c-9a78-4aae05e217ca",
+  "sense_id": "af59c3be-e81a-563b-a315-83fc6af1524d",
+  "language_code": "fa",
+  "meaning": "با وجود؛ علی‌رغم",
+  "example": "با وجود باران، بیرون رفتیم."
+ },
+ {
+  "id": "4af7ef83-1462-52b9-b7c1-d4066489da20",
+  "sense_id": "4cca6a23-29e4-5d53-989d-df799b136c57",
+  "language_code": "fa",
+  "meaning": "پایینِ (در امتداد)",
+  "example": "او از تپه پایین دوید."
+ },
+ {
+  "id": "ffcef297-8c7f-5b15-a126-7d9016b4dd57",
+  "sense_id": "c86fb4c0-8b55-530b-9631-cf22a1cfa953",
+  "language_code": "fa",
+  "meaning": "پس از؛ در پی",
+  "example": "پس از جلسه، ناهار خوردیم."
+ },
+ {
+  "id": "5d70ee86-3dca-58f4-9030-3c6412d18978",
+  "sense_id": "1bb885f1-1d48-56a6-91cc-a505ae2b4a17",
+  "language_code": "fa",
+  "meaning": "در؛ داخل",
+  "example": "او در آتن زندگی می‌کند."
+ },
+ {
+  "id": "90fdef34-30b8-5531-a406-a349068e5c21",
+  "sense_id": "395c4606-1529-5bd7-864f-f2d7b4d56984",
+  "language_code": "fa",
+  "meaning": "داخل",
+  "example": "نامه را داخل پاکت بگذار."
+ },
+ {
+  "id": "89b73081-14ed-5a53-a9c8-420bbbc3c3ed",
+  "sense_id": "170d57d0-b789-52a8-ad47-d30165b9bafa",
+  "language_code": "fa",
+  "meaning": "از جمله؛ شامل",
+  "example": "قیمت، با احتساب مالیات، پنجاه یورو است."
+ },
+ {
+  "id": "8390f24c-d17e-5525-b1ec-66167545d7c3",
+  "sense_id": "d53c6d8b-e60e-59bc-ae4f-9a62e4680aa5",
+  "language_code": "fa",
+  "meaning": "نزدیک",
+  "example": "آن‌ها نزدیک دریا زندگی می‌کنند."
+ },
+ {
+  "id": "9eefb3e0-be53-5008-8f80-70590d7d8f04",
+  "sense_id": "4cd076b2-a0ee-57f7-a143-80a511f2e8ce",
+  "language_code": "fa",
+  "meaning": "از روی؛ پایین از",
+  "example": "او از نردبان افتاد."
+ },
+ {
+  "id": "08c551dc-ae90-566e-994a-519e0ea87912",
+  "sense_id": "6401af51-49b6-5558-b2fe-41cfdbd0520f",
+  "language_code": "fa",
+  "meaning": "روی؛ بر",
+  "example": "کتاب روی میز است."
+ },
+ {
+  "id": "42a7c95d-01d4-5b3b-9281-e80146ad4c06",
+  "sense_id": "1f9792cc-8572-5035-a9fa-9c4e0872604e",
+  "language_code": "fa",
+  "meaning": "روبه‌روی",
+  "example": "او روبه‌روی من نشست."
+ },
+ {
+  "id": "8dbe6a6c-5381-5e9b-b953-c8d6cebc94b0",
+  "sense_id": "bf49cd84-9c5c-5c0e-a801-f41baf1abe73",
+  "language_code": "fa",
+  "meaning": "بیرونِ؛ خارج از",
+  "example": "آن‌ها بیرون در منتظر ماندند."
+ },
+ {
+  "id": "cdf0d112-04cf-53ff-8894-0de92c92c6f0",
+  "sense_id": "169e7296-bd1d-52e5-965d-4f9df95a8296",
+  "language_code": "fa",
+  "meaning": "بالای؛ بر فراز",
+  "example": "چراغ بالای میز آویزان است."
+ },
+ {
+  "id": "f9c2ac6f-2228-5922-a486-3b1a93f520f2",
+  "sense_id": "d11ad9bf-1b69-5172-bb87-3724748c5004",
+  "language_code": "fa",
+  "meaning": "از کنارِ ... گذشته؛ بعد از",
+  "example": "ما از کنار مدرسه رد شدیم."
+ },
+ {
+  "id": "60f86574-ba14-5ce2-b551-a7a9d6c7b003",
+  "sense_id": "62791d95-20d4-5328-a75b-e6ee677bf3a2",
+  "language_code": "fa",
+  "meaning": "به علاوه؛ باضافه",
+  "example": "دو به علاوه دو می‌شود چهار."
+ },
+ {
+  "id": "b4095c3b-24d5-5ead-ac86-4815dc93e412",
+  "sense_id": "2c9ed0c2-0a07-5dc1-90f7-ac9951878539",
+  "language_code": "fa",
+  "meaning": "دور؛ گرد",
+  "example": "آن‌ها دور میز نشستند."
+ },
+ {
+  "id": "9e6c34e1-421e-57aa-926f-7c24efabc158",
+  "sense_id": "497db51f-4ad8-54e1-a6be-2ae76272b8c5",
+  "language_code": "fa",
+  "meaning": "سوار بر؛ داخل (کشتی، قطار، هواپیما)",
+  "example": "آن‌ها سوار کشتی شدند."
+ },
+ {
+  "id": "1a45cd25-6eb7-5b5e-93da-5501f29522d8",
+  "sense_id": "8374570f-af62-5b1c-a1bb-021411737e94",
+  "language_code": "fa",
+  "meaning": "بعد از؛ پس از",
+  "example": "ما بعد از ناهار رفتیم."
+ },
+ {
+  "id": "c0803da3-250a-595f-8120-268ba03eb237",
+  "sense_id": "b47b8b69-88b8-5bdd-961c-704e1f55a8ec",
+  "language_code": "fa",
+  "meaning": "بعد از اینکه؛ پس از آنکه",
+  "example": "بعد از اینکه رسیدی به من زنگ بزن."
+ },
+ {
+  "id": "e65e09c4-2715-5238-9ae5-5333c4878960",
+  "sense_id": "ffa177dd-ee74-5524-b6df-2e7dc9b70186",
+  "language_code": "fa",
+  "meaning": "اما؛ ولی",
+  "example": "من چای دوست دارم، اما قهوه را ترجیح می‌دهم."
+ },
+ {
+  "id": "637d131d-5e36-5656-891d-3dfcb2633553",
+  "sense_id": "ecb0c2b1-a7cb-5b16-b794-2ee559f0bfbc",
+  "language_code": "fa",
+  "meaning": "مثل؛ مانند",
+  "example": "او مثل مادرش است."
+ },
+ {
+  "id": "d3e075b8-30d0-579d-81e5-b2e4d826a4e3",
+  "sense_id": "1d7521bc-b5bf-5961-9dc8-087846fc6b0c",
+  "language_code": "fa",
+  "meaning": "همان‌طور که؛ مثل اینکه (غیررسمی)",
+  "example": "همان‌طور که نشانت دادم انجامش بده."
+ },
+ {
+  "id": "af60093e-3fd4-50f3-a834-1033db4a0f68",
+  "sense_id": "757eb0dc-7cba-5f99-9bc7-bd2406287e33",
+  "language_code": "fa",
+  "meaning": "پس؛ بنابراین",
+  "example": "خسته بودم، پس رفتم بخوابم."
+ },
+ {
+  "id": "208b30d3-d37b-598d-bc23-43b425146d66",
+  "sense_id": "ea4d6be9-3b67-5049-9c21-3d95f88b8a64",
+  "language_code": "fa",
+  "meaning": "هرجا که",
+  "example": "هرجا که دوست داری بنشین."
+ },
+ {
+  "id": "275bd8e1-218a-5871-875f-580c526323c4",
+  "sense_id": "9c98d2a4-45d2-59d2-b2dd-d1b493da9ce4",
+  "language_code": "fa",
+  "meaning": "اما؛ با این حال",
+  "example": "او کوچک است، اما خیلی قوی است."
+ },
+ {
+  "id": "3a86b904-dfbb-50f1-a0ae-b865be810ffc",
+  "sense_id": "1c1e5eb3-c9da-55e3-9273-a07c01ec0f53",
+  "language_code": "fa",
+  "meaning": "آن؛ او (برای اشیا و حیوانات)",
+  "example": "یک کتاب خریدم و آن را در یک روز خواندم."
+ },
+ {
+  "id": "c4eae8ee-cdb0-5384-8872-a767ad665a21",
+  "sense_id": "a2c02377-a220-5e22-a8e1-cb0dc98cc6db",
+  "language_code": "fa",
+  "meaning": "مال من",
+  "example": "این کتاب مال من است."
+ },
+ {
+  "id": "432d2dc5-14e4-5113-a153-70f5d35c08d4",
+  "sense_id": "8fb846c5-9ac7-5a63-8c65-d07120fca346",
+  "language_code": "fa",
+  "meaning": "هیچ‌کس",
+  "example": "هیچ‌کس خانه نبود."
+ },
+ {
+  "id": "efa86185-b17f-5e96-8a21-133408f9a30e",
+  "sense_id": "30e6079a-bf47-5c1f-b4d5-cfcc3c6c9c46",
+  "language_code": "fa",
+  "meaning": "هیچ‌یک؛ هیچ‌کدام",
+  "example": "هیچ‌یک از دانش‌آموزان قبول نشدند."
+ },
+ {
+  "id": "f2f3dcc6-50a4-5940-aeec-eace01441a09",
+  "sense_id": "703a21a2-c3f9-5da2-bfff-e48be7b4aee3",
+  "language_code": "fa",
+  "meaning": "هیچ‌چیز",
+  "example": "هیچ‌چیز در جعبه نیست."
+ },
+ {
+  "id": "b779c52d-f91e-5543-a6f3-045c0c7daf6c",
+  "sense_id": "9352f650-7736-52f5-99cd-7aed052512a1",
+  "language_code": "fa",
+  "meaning": "هر یک از دو؛ هر کدام از دو",
+  "example": "می‌توانی در هر یک از دو طرف بنشینی."
+ },
+ {
+  "id": "68a9abb5-de43-55ac-9e45-17effb337601",
+  "sense_id": "cab3233d-0c05-5d3d-8294-b4284036aecd",
+  "language_code": "fa",
+  "meaning": "توانستن؛ می‌تواند",
+  "example": "او می‌تواند به سه زبان صحبت کند."
+ },
+ {
+  "id": "417c92af-a08f-5b03-b91a-322af42bd756",
+  "sense_id": "91a2d101-bf13-56be-a45d-722d6982b51e",
+  "language_code": "fa",
+  "meaning": "ممکن است؛ می‌توان (اجازه)",
+  "example": "می‌توانید داخل بیایید."
+ },
+ {
+  "id": "bfb5654b-ea78-5f0d-bb9c-7eb259c0965f",
+  "sense_id": "4a541d99-396e-528d-9e77-0a434ca55499",
+  "language_code": "fa",
+  "meaning": "شاید؛ ممکن است",
+  "example": "شاید امروز باران ببارد."
+ },
+ {
+  "id": "5e2d9bc6-f251-50b8-bc19-e41fce064548",
+  "sense_id": "cee948cd-6bdc-59ad-921c-5e420844a6f1",
+  "language_code": "fa",
+  "meaning": "باید",
+  "example": "باید کلاه ایمنی بگذاری."
+ },
+ {
+  "id": "cc0f79cd-fda1-50c8-8be2-ebc6267e48eb",
+  "sense_id": "f5b5a25a-0f0a-527d-bc8f-e4a7c3c4cea8",
+  "language_code": "fa",
+  "meaning": "(نشانه آینده) خواهد",
+  "example": "ما فردا سفر خواهیم کرد."
+ },
+ {
+  "id": "d0ae5963-60b8-5000-aba8-0fa2b96f8830",
+  "sense_id": "a196d991-b799-526a-afca-28ebc7610650",
+  "language_code": "fa",
+  "meaning": "(فعل کمکی برای استمراری و مجهول)",
+  "example": "خانه در حال ساخته شدن است."
+ },
+ {
+  "id": "41424e6c-aebc-5696-9ac4-b9425a9862b6",
+  "sense_id": "f7ea4f90-1875-52a5-a637-24ac7f8afb3e",
+  "language_code": "fa",
+  "meaning": "(فعل کمکی برای سؤال و منفی)",
+  "example": "آیا انگلیسی صحبت می‌کنی؟"
+ },
+ {
+  "id": "744fa222-3d74-525c-a87d-6a216f3c7d99",
+  "sense_id": "ed1bd02e-0d1a-52f8-8a2b-de29ed41c513",
+  "language_code": "fa",
+  "meaning": "(فعل کمکی برای زمان کامل)",
+  "example": "من کارم را تمام کرده‌ام."
+ },
+ {
+  "id": "c76ccbe4-91dd-5e57-bb5f-b2a0d4d903d3",
+  "sense_id": "e42a1ec1-41a3-5f8b-9930-2f682df5c140",
+  "language_code": "fa",
+  "meaning": "حالا؛ اکنون",
+  "example": "من حالا مشغولم."
  }
 ]
