@@ -146627,7 +146627,7 @@
  {
   "id": "716b263a-5a80-5f00-8ce4-a0e1ea3a60fe",
   "english": "teaching",
-  "frequency_rank": 10294,
+  "frequency_rank": 1969,
   "level": "B1",
   "level_source": "cefr-j",
   "source_list": "wordfreq+wordnet",
@@ -154922,7 +154922,7 @@
  {
   "id": "6af77ad9-ede1-58bc-aca6-e08c24f9bb71",
   "english": "opening",
-  "frequency_rank": 11082,
+  "frequency_rank": 1229,
   "level": "B1",
   "level_source": "cefr-j",
   "source_list": "wordfreq+wordnet",
@@ -159083,7 +159083,7 @@
  {
   "id": "3c5fd4fd-8928-5866-8880-47db8ee853b3",
   "english": "shooting",
-  "frequency_rank": 11462,
+  "frequency_rank": 1737,
   "level": "B2",
   "level_source": "cefr-j",
   "source_list": "wordfreq+wordnet",
@@ -196196,8 +196196,8 @@
  {
   "id": "b8b2903f-8085-5821-97bc-f7813b0e7847",
   "english": "n",
-  "frequency_rank": 15458,
-  "level": "C2",
+  "frequency_rank": 737,
+  "level": "A2",
   "level_source": "frequency",
   "source_list": "wordfreq+wordnet",
   "senses": [
@@ -215649,7 +215649,7 @@
  {
   "id": "f679c441-1712-53e6-9e89-35f7ec554fe7",
   "english": "working",
-  "frequency_rank": 17747,
+  "frequency_rank": 342,
   "level": "B1",
   "level_source": "cefr-j",
   "source_list": "wordfreq+wordnet",
@@ -242429,8 +242429,8 @@
  {
   "id": "163d8440-54c7-5d99-bd0d-fa60b50e85d6",
   "english": "winning",
-  "frequency_rank": 21425,
-  "level": "C2",
+  "frequency_rank": 1132,
+  "level": "A2",
   "level_source": "frequency",
   "source_list": "wordfreq+wordnet",
   "senses": [
@@ -254944,8 +254944,8 @@
  {
   "id": "8f875a4a-2b75-56a5-8858-269bc98e3738",
   "english": "saying",
-  "frequency_rank": 23383,
-  "level": "C2",
+  "frequency_rank": 426,
+  "level": "A1",
   "level_source": "frequency",
   "source_list": "wordfreq+wordnet",
   "senses": [
@@ -266464,8 +266464,8 @@
  {
   "id": "f839fbcf-0c3e-5158-82bf-53b44a504130",
   "english": "happening",
-  "frequency_rank": 25401,
-  "level": "C2",
+  "frequency_rank": 1661,
+  "level": "B1",
   "level_source": "frequency",
   "source_list": "wordfreq+wordnet",
   "senses": [
@@ -294836,8 +294836,8 @@
  {
   "id": "4986dbdb-093f-5ce4-bb9d-2d419e807809",
   "english": "going",
-  "frequency_rank": 31192,
-  "level": "C2",
+  "frequency_rank": 122,
+  "level": "A1",
   "level_source": "frequency",
   "source_list": "wordfreq+wordnet",
   "senses": [
@@ -304217,8 +304217,8 @@
  {
   "id": "6cfbdcaa-4eee-5a85-abb6-bce3d8485b67",
   "english": "showing",
-  "frequency_rank": 33417,
-  "level": "C2",
+  "frequency_rank": 1409,
+  "level": "A2",
   "level_source": "frequency",
   "source_list": "wordfreq+wordnet",
   "senses": [
@@ -320023,7 +320023,7 @@
  {
   "id": "e6c56193-f5b3-5040-bf91-dd56e22ba92b",
   "english": "better",
-  "frequency_rank": 37824,
+  "frequency_rank": 168,
   "level": "A1",
   "level_source": "cefr-j",
   "source_list": "wordfreq+wordnet",
@@ -323428,8 +323428,8 @@
  {
   "id": "0e6b7da4-6976-5188-9705-49efe0d3681c",
   "english": "making",
-  "frequency_rank": 38953,
-  "level": "C2",
+  "frequency_rank": 264,
+  "level": "A1",
   "level_source": "frequency",
   "source_list": "wordfreq+wordnet",
   "senses": [
@@ -335955,8 +335955,8 @@
  {
   "id": "91ef9415-6699-5990-9b62-228c03dcbaad",
   "english": "taking",
-  "frequency_rank": 43405,
-  "level": "C2",
+  "frequency_rank": 406,
+  "level": "A1",
   "level_source": "frequency",
   "source_list": "wordfreq+wordnet",
   "senses": [
@@ -343341,8 +343341,8 @@
  {
   "id": "0ee71658-1fd5-53ef-b244-8ab9da9a0c87",
   "english": "coming",
-  "frequency_rank": 46385,
-  "level": "C2",
+  "frequency_rank": 383,
+  "level": "A1",
   "level_source": "frequency",
   "source_list": "wordfreq+wordnet",
   "senses": [
@@ -352884,8 +352884,8 @@
  {
   "id": "974a6faf-af08-55b9-bdec-bc323e50862e",
   "english": "sitting",
-  "frequency_rank": 50803,
-  "level": "C2",
+  "frequency_rank": 1469,
+  "level": "A2",
   "level_source": "frequency",
   "source_list": "wordfreq+wordnet",
   "senses": [
@@ -406758,8 +406758,8 @@
  {
   "id": "326d2f0a-3519-53ab-a45a-8fcff13d39f6",
   "english": "leaving",
-  "frequency_rank": 116007,
-  "level": "C2",
+  "frequency_rank": 1123,
+  "level": "A2",
   "level_source": "frequency",
   "source_list": "wordfreq+wordnet",
   "senses": [
@@ -431700,8 +431700,8 @@
  {
   "id": "f00b64a5-3837-5bc1-ace2-6465cebb4a52",
   "english": "harry",
-  "frequency_rank": 101565,
-  "level": "C2",
+  "frequency_rank": 1943,
+  "level": "B1",
   "level_source": "frequency",
   "source_list": "book",
   "senses": [
@@ -441873,8 +441873,8 @@
  {
   "id": "b25cc6bb-1f94-5ec4-8cf7-494a759b2d52",
   "english": "spent",
-  "frequency_rank": 102727,
-  "level": "C2",
+  "frequency_rank": 1029,
+  "level": "A2",
   "level_source": "frequency",
   "source_list": "book",
   "senses": [
@@ -442973,8 +442973,8 @@
  {
   "id": "f8660e9f-8660-5bb0-8d9e-263127522d3f",
   "english": "telling",
-  "frequency_rank": 102886,
-  "level": "C2",
+  "frequency_rank": 1288,
+  "level": "A2",
   "level_source": "frequency",
   "source_list": "book",
   "senses": [
@@ -447249,7 +447249,7 @@
  {
   "id": "f72f9c5e-4cce-5dec-bb2a-f222885ec7d8",
   "english": "media",
-  "frequency_rank": 103726,
+  "frequency_rank": 505,
   "level": "B2",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -447596,8 +447596,8 @@
  {
   "id": "4c5dc029-0727-50e6-a419-e52f835d88b7",
   "english": "according",
-  "frequency_rank": 103852,
-  "level": "C2",
+  "frequency_rank": 523,
+  "level": "A2",
   "level_source": "frequency",
   "source_list": "book",
   "senses": [
@@ -447665,7 +447665,7 @@
  {
   "id": "6b13a645-13d8-5627-b5c6-24dafcac3d11",
   "english": "advanced",
-  "frequency_rank": 103869,
+  "frequency_rank": 1980,
   "level": "A2",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -448103,8 +448103,8 @@
  {
   "id": "a837ef46-b473-5b64-acb6-0b4c941e73ea",
   "english": "born",
-  "frequency_rank": 104027,
-  "level": "C2",
+  "frequency_rank": 843,
+  "level": "A2",
   "level_source": "frequency",
   "source_list": "book",
   "senses": [
@@ -448220,7 +448220,7 @@
  {
   "id": "d5aaafcb-22d3-5ff7-9724-c47a140f76b7",
   "english": "concerned",
-  "frequency_rank": 104159,
+  "frequency_rank": 1815,
   "level": "B1",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -448465,7 +448465,7 @@
  {
   "id": "be5dfbaf-d3c5-5876-903c-a93b8c1e70d3",
   "english": "engineering",
-  "frequency_rank": 104412,
+  "frequency_rank": 1659,
   "level": "B1",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -448568,7 +448568,7 @@
  {
   "id": "b9a84282-8d4a-5304-b1ff-02704d6b60fd",
   "english": "existing",
-  "frequency_rank": 104468,
+  "frequency_rank": 1823,
   "level": "B2",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -448982,8 +448982,8 @@
  {
   "id": "43976b56-4d45-5864-bf45-b6d32ec701a8",
   "english": "greatest",
-  "frequency_rank": 104675,
-  "level": "C2",
+  "frequency_rank": 1694,
+  "level": "B1",
   "level_source": "frequency",
   "source_list": "book",
   "senses": [
@@ -449006,7 +449006,7 @@
  {
   "id": "4a0c5721-d67e-5be7-9531-103ca23a1499",
   "english": "growing",
-  "frequency_rank": 104680,
+  "frequency_rank": 1223,
   "level": "B2",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -449341,7 +449341,7 @@
  {
   "id": "a525bea1-700d-5bf4-bbe1-5a3a9a06ae00",
   "english": "interested",
-  "frequency_rank": 104856,
+  "frequency_rank": 1192,
   "level": "A1",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -449379,7 +449379,7 @@
  {
   "id": "18ad5647-7b8b-50dc-ac4e-1ecadedd6393",
   "english": "internet",
-  "frequency_rank": 104859,
+  "frequency_rank": 928,
   "level": "A1",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -449396,7 +449396,7 @@
  {
   "id": "d6c759dc-963c-519c-9881-ebdaf70f63f1",
   "english": "involved",
-  "frequency_rank": 104873,
+  "frequency_rank": 829,
   "level": "B1",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -449513,7 +449513,7 @@
  {
   "id": "d69cecf0-bc8d-5343-a626-98ef16543c95",
   "english": "latest",
-  "frequency_rank": 104934,
+  "frequency_rank": 1275,
   "level": "A2",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -449544,7 +449544,7 @@
  {
   "id": "a07a99d5-0466-53f2-a59b-a071f9d89bd3",
   "english": "leading",
-  "frequency_rank": 104948,
+  "frequency_rank": 1087,
   "level": "B1",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -449596,7 +449596,7 @@
  {
   "id": "6fe5d6b5-82cf-51a1-a2e7-f73c09b85044",
   "english": "learning",
-  "frequency_rank": 104953,
+  "frequency_rank": 1276,
   "level": "B2",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -449634,7 +449634,7 @@
  {
   "id": "1f08a420-140c-5ca4-a766-e51e9873700d",
   "english": "left",
-  "frequency_rank": 104957,
+  "frequency_rank": 215,
   "level": "A1",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -449776,7 +449776,7 @@
  {
   "id": "d8453401-09e8-5de9-b777-9e6cbd762a9a",
   "english": "limited",
-  "frequency_rank": 104981,
+  "frequency_rank": 1021,
   "level": "B1",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -449821,7 +449821,7 @@
  {
   "id": "6563eefe-7445-5378-953d-c274fe25ead0",
   "english": "living",
-  "frequency_rank": 104991,
+  "frequency_rank": 503,
   "level": "A1",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -449890,7 +449890,7 @@
  {
   "id": "249a2165-7856-5a27-80c1-fc37d521c5fb",
   "english": "lost",
-  "frequency_rank": 105003,
+  "frequency_rank": 400,
   "level": "A2",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -449935,8 +449935,8 @@
  {
   "id": "97c8326b-3d79-5b75-aa9c-00bce0313181",
   "english": "lots",
-  "frequency_rank": 105005,
-  "level": "C2",
+  "frequency_rank": 1399,
+  "level": "A2",
   "level_source": "frequency",
   "source_list": "book",
   "senses": [
@@ -450011,7 +450011,7 @@
  {
   "id": "dda5dc6e-85e5-5122-89eb-7cda6402953e",
   "english": "marketing",
-  "frequency_rank": 105042,
+  "frequency_rank": 1729,
   "level": "B2",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -450049,7 +450049,7 @@
  {
   "id": "1f00fe47-9f54-5251-8098-5c355accd13f",
   "english": "married",
-  "frequency_rank": 105044,
+  "frequency_rank": 994,
   "level": "A2",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -450142,7 +450142,7 @@
  {
   "id": "b6074a03-4678-5e8f-aaa7-34deb2b7aa17",
   "english": "means",
-  "frequency_rank": 105061,
+  "frequency_rank": 349,
   "level": "B2",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -450670,7 +450670,7 @@
  {
   "id": "7238637a-ba10-5ec9-91d7-d2eb44bc7c9e",
   "english": "online",
-  "frequency_rank": 105227,
+  "frequency_rank": 659,
   "level": "A2",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -450694,8 +450694,8 @@
  {
   "id": "fd197519-a459-5e93-b135-c8e76788aef7",
   "english": "operating",
-  "frequency_rank": 105235,
-  "level": "C2",
+  "frequency_rank": 1833,
+  "level": "B1",
   "level_source": "frequency",
   "source_list": "book",
   "senses": [
@@ -451119,7 +451119,7 @@
  {
   "id": "57ac52ed-4f40-56a7-8b34-33dbb574d04a",
   "english": "planning",
-  "frequency_rank": 105365,
+  "frequency_rank": 1349,
   "level": "B2",
   "level_source": "cefr-j",
   "source_list": "book",
@@ -451157,7 +451157,7 @@
  {
   "id": "c7289dd4-c907-57f7-adf0-2c8d97cf766a",
   "english": "prepared",
-  "frequency_rank": 105422,
+  "frequency_rank": 1875,
   "level": "B1",
   "level_source": "cefr-j",
   "source_list": "book",
