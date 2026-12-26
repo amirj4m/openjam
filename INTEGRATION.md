@@ -28,7 +28,7 @@ The API is read-only. Data is refreshed at every release tag.
 | Word-category assignments | 45,129 |
 | Inflected forms (ran→run, children→child, …) | 18,458 |
 | Multiword expressions (phrasal verbs) | 151 (164 senses, all with `fa` translations and IPA) |
-| Audio MP3s (US Joanna, Polly Neural) | 22,932 files (one per word — 22,781 — plus all 151 expressions) |
+| Audio MP3s (US Joanna, Polly Neural) | 22,934 audio files, covering every word and all 151 expressions |
 | IPA pronunciations | 22,781 (100% coverage) + all 151 expressions |
 
 Per word you can ask for: senses, definitions (English), example
@@ -193,7 +193,7 @@ Response shape (abbreviated):
 }
 ```
 
-**Word levels (v0.8.12):** a word's `level` is a *measured* CEFR level
+**Word levels (v0.8.15):** a word's `level` is a *measured* CEFR level
 where the CEFR-J Wordlist (Version 1.5, Tono Laboratory, TUFS) covers the
 word — 6,284 words, A1–B2 only; the dataset records this per word in
 `words.level_source = 'cefr-j'` (see `dataset_meta.level_measured_count`).

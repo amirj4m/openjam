@@ -8,14 +8,14 @@ study books and standardized tests.
 > and the matching D1 tables (`book_lists`, `book_list_words`) without
 > affecting anything in `data/` or the rest of the API.
 
-## What's here (v0.8.0)
+## What's here (v0.8.15)
 
 | Book / list | Slug | Words | Notes |
 |---|---|---|---|
 | ۵۰۴ Essential Words for the GRE / TOEFL | `504-essential` | 504 | Classic Persian-Iranian study book. Foundational B1-B2 vocab. |
-| IELTS Academic Word List (AWL) + general | `ielts` | ~600 | Coxhead's AWL plus common IELTS prep additions. |
-| TOEFL high-frequency | `toefl` | ~1000 | Common TOEFL vocabulary, overlaps with IELTS. |
-| GRE high-frequency | `gre` | ~800 | Curated GRE word list, advanced vocabulary. |
+| IELTS Academic Word List (AWL) + general | `ielts` | 570 | Coxhead's AWL plus common IELTS prep additions. |
+| TOEFL high-frequency | `toefl` | 2,632 | Common TOEFL vocabulary, overlaps with IELTS. |
+| GRE high-frequency | `gre` | 3,036 | Curated GRE word list, advanced vocabulary. |
 
 ## Why isolated?
 
