@@ -85,7 +85,7 @@ Openjam's seed data is built only from openly licensed or original sources, so t
 
 - **Word list & senses**: [Princeton WordNet 3.1](https://wordnet.princeton.edu/) (permissive, MIT-compatible)
 - **Frequency ranks**: derived from openly licensed corpora
-- **CEFR levels**: factual classification (uncopyrightable) cross-referenced with multiple public lists
+- **CEFR levels**: measured levels from the CEFR-J Wordlist 1.5 for the 6,284 words it covers (A1–B2, recorded per word as `level_source = 'cefr-j'`); every other word carries a frequency-band estimate (`level_source = 'frequency'`), which is not a CEFR assessment — see [ATTRIBUTION.md](ATTRIBUTION.md)
 - **Translations**: AI-generated (Claude, GPT) with human review by the community — original work, MIT-licensed
 - **Phonetics**: open IPA sources
 
