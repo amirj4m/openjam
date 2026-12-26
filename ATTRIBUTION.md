@@ -2,7 +2,7 @@
 
 Openjam is MIT-licensed. To keep that promise, every external source we incorporate is openly licensed and compatible with MIT redistribution. This file tracks what is actually used in the dataset.
 
-## Current dataset (v0.8.13; updated 2026-12-25)
+## Current dataset (v0.8.14; updated 2026-12-26)
 
 | Source | Used for | License | Notes |
 |---|---|---|---|
@@ -32,5 +32,6 @@ Openjam is MIT-licensed. To keep that promise, every external source we incorpor
 
 - v0.1.0–v0.8.3: sources as tabled above. Earlier versions of this file listed frequency ranks and audio as "TBD"; both were resolved (wordfreq; generated Polly audio) and are now recorded here.
 - v0.8.4–v0.8.9 (2026-12-23/24): data-quality repair stages and the stage-9 expansion (187 curated modern words; 151 phrasal-verb expressions in their own tables). No new external sources; all added content is AI-generated under the maintainer's direction, with wordfreq ranks for the new words.
+- v0.8.14 (2026-12-26): stage-15 micro-flags closure — part-of-speech retags for three senses whose tag contradicted their meaning (someone/somebody "a human being" noun → pronoun; once "as soon as" adverb → conjunction, renumbered to order 1 of its new group), and the frequency_rank of half corrected 104,692 → 374 from wordfreq (its CEFR-J measured level A1 is unchanged). No new external sources.
 - v0.8.13 (2026-12-25): stage-13 function-word completion — 52 primary closed-class senses added in curated style (missing preposition/conjunction/pronoun/determiner senses of core function words, modal senses of can/may/might/must/will, auxiliary senses of be/do/have), each with a Persian translation; 46 sense_order renumberings so each function word's grammatical sense leads its API payload. No new external sources; all added content is AI-generated under the maintainer's direction.
 - v0.8.12 (2026-12-25): stage-11 real CEFR re-levelling — 6,284 words received measured CEFR-J Wordlist 1.5 levels (5,164 level values changed); all other words keep frequency bands, now explicitly marked `level_source = 'frequency'`. First external level source; license evaluation (EVP / NGSL / Octanove rejected) recorded in the stage-11 report.

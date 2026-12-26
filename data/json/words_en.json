@@ -2480,7 +2480,7 @@
   "senses": [
    {
     "id": "9504c0d2-3f1e-5f8c-af86-e702aba4cf06",
-    "part_of_speech": "noun",
+    "part_of_speech": "pronoun",
     "sense_order": 1,
     "definition_en": "a human being",
     "example_en": "Someone is knocking at the door, please go and open it."
@@ -3676,8 +3676,8 @@
    },
    {
     "id": "03970fa2-dca8-55b7-9f75-17b65763bc0c",
-    "part_of_speech": "adverb",
-    "sense_order": 2,
+    "part_of_speech": "conjunction",
+    "sense_order": 1,
     "definition_en": "as soon as",
     "example_en": "once we are home, we can rest."
    }
@@ -29516,7 +29516,7 @@
   "senses": [
    {
     "id": "49c2f04a-1162-5483-acf6-b9e10136543b",
-    "part_of_speech": "noun",
+    "part_of_speech": "pronoun",
     "sense_order": 1,
     "definition_en": "a human being",
     "example_en": "Somebody left a bag of food outside our front door."
@@ -449051,7 +449051,7 @@
  {
   "id": "62db65d8-a534-58fa-87c8-87e29f7a8da8",
   "english": "half",
-  "frequency_rank": 104692,
+  "frequency_rank": 374,
   "level": "A1",
   "level_source": "cefr-j",
   "source_list": "book",
